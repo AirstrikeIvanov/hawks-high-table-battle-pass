@@ -47,45 +47,7 @@ public sealed partial class JohnWick
                 throw new InvalidOperationException(string.Join(", ", result.Errors));
             return templates.Items[item.Id].Properties!;
         }
-        TraderAssort Shop(string key) =>
-            deltaTraders
-                .GetTrader(
-                    bowItems.ContainsKey(key) || key.StartsWith("arrow")
-                        ? "54cb50c76803fa8b248b4571"
-                        : "58330581ace78e27b8b10cee"
-                )!
-                .Assort;
         MongoId Key(string name) => Id("delta_" + name);
-        void Offer(string key, int price, string? slot = null, string? part = null)
-        {
-            var shop = Shop(key);
-            var sale = Key("offer/" + key);
-            shop.Items.Add(
-                new Item
-                {
-                    Id = sale,
-                    Template = Key(key),
-                    ParentId = "hideout",
-                    SlotId = "hideout",
-                    Upd = new() { UnlimitedCount = true, StackObjectsCount = 999999 },
-                }
-            );
-            if (part != null)
-                shop.Items.Add(
-                    new Item
-                    {
-                        Id = Key("child/" + key),
-                        Template = Key(part),
-                        ParentId = sale,
-                        SlotId = slot,
-                    }
-                );
-            shop.BarterScheme[sale] =
-            [
-                [new() { Template = "5449016a4bdc2d6f028b456f", Count = price }],
-            ];
-            shop.LoyalLevelItems[sale] = 1;
-        }
         TemplateItemProperties Clone(
             string key,
             MongoId donor,
@@ -163,7 +125,7 @@ public sealed partial class JohnWick
             List<Item> build = [];
             Add(build, "delta_" + key, null, null, id);
             Add(build, "delta_" + part, "delta_" + key, slot, Key(part));
-            // Page 3 grants the assembled bow offer. Parts and arrows remain available.
+            // The bow, its components and all arrow types use the same pass card.
             foreach (var (mount, child) in additions)
                 Add(build, "delta_" + child, "delta_" + key, mount.Name, Key(child));
             PresetFor("delta_" + key, title, build);
@@ -242,7 +204,7 @@ public sealed partial class JohnWick
                 arrow.BuckshotBullets = 3;
                 arrow.AmmoType = "buckshot";
             }
-            Offer(key, price);
+            arrow.CanSellOnRagfair = true;
         }
         Arrow(
             "arrow",
@@ -302,7 +264,6 @@ public sealed partial class JohnWick
             "Standard bow limbs for compound archery.",
             14500
         );
-        Offer("limbs", 14500);
         Create(
             "power",
             "5b5f75c686f774094242f19f",
@@ -311,7 +272,6 @@ public sealed partial class JohnWick
             "Reinforced bow limbs for compound archery.",
             22000
         );
-        Offer("power", 22000);
         Create(
             "dex",
             "5b5f75c686f774094242f19f",
@@ -320,7 +280,6 @@ public sealed partial class JohnWick
             "Agility bow limbs for compound archery.",
             18500
         );
-        Offer("dex", 18500);
         Create(
             "bowgrip",
             "5b5f755f86f77447ec5d770e",
@@ -329,7 +288,6 @@ public sealed partial class JohnWick
             "Standard bow grip for compound archery.",
             1700
         );
-        Offer("bowgrip", 1700);
         Create(
             "stable",
             "5b5f755f86f77447ec5d770e",
@@ -338,7 +296,6 @@ public sealed partial class JohnWick
             "Stability bow grip for compound archery.",
             3800
         );
-        Offer("stable", 3800);
         Create(
             "speed",
             "5b5f755f86f77447ec5d770e",
@@ -347,7 +304,6 @@ public sealed partial class JohnWick
             "Speed bow grip for compound archery.",
             4100
         );
-        Offer("speed", 4100);
         Create(
             "string",
             "5b5f755f86f77447ec5d770e",
@@ -356,7 +312,6 @@ public sealed partial class JohnWick
             "Standard cam and string set for compound archery.",
             3600
         );
-        Offer("string", 3600);
         Create(
             "enhanced",
             "5b5f755f86f77447ec5d770e",
@@ -365,7 +320,6 @@ public sealed partial class JohnWick
             "Reinforced cam and string set for compound archery.",
             6800
         );
-        Offer("enhanced", 6800);
         Create(
             "rest",
             "5b5f755f86f77447ec5d770e",
@@ -374,7 +328,6 @@ public sealed partial class JohnWick
             "Standard arrow rest for compound archery.",
             1900
         );
-        Offer("rest", 1900);
         Create(
             "lock",
             "5b5f755f86f77447ec5d770e",
@@ -383,7 +336,6 @@ public sealed partial class JohnWick
             "Locking arrow rest for compound archery.",
             3300
         );
-        Offer("lock", 3300);
         Create(
             "rx8",
             "5b5f755f86f77447ec5d770e",
@@ -392,7 +344,6 @@ public sealed partial class JohnWick
             "RX8 riser for compound archery.",
             6200
         );
-        Offer("rx8", 6200);
         Create(
             "mag6",
             "5b5f754a86f774094242f19b",
@@ -401,7 +352,6 @@ public sealed partial class JohnWick
             "RX8 six-arrow magazine for compound archery.",
             9700
         );
-        Offer("mag6", 9700);
         Create(
             "release",
             "5b5f755f86f77447ec5d770e",
@@ -410,7 +360,6 @@ public sealed partial class JohnWick
             "Standard bow release for compound archery.",
             2600
         );
-        Offer("release", 2600);
         Create(
             "bowmatch",
             "5b5f755f86f77447ec5d770e",
@@ -419,7 +368,6 @@ public sealed partial class JohnWick
             "Competition bow release for compound archery.",
             4400
         );
-        Offer("bowmatch", 4400);
         Create(
             "rod",
             "5b5f755f86f77447ec5d770e",
@@ -428,7 +376,6 @@ public sealed partial class JohnWick
             "Bow stabilizer for compound archery.",
             3300
         );
-        Offer("rod", 3300);
         Create(
             "heavy",
             "5b5f755f86f77447ec5d770e",
@@ -437,7 +384,6 @@ public sealed partial class JohnWick
             "Heavy bow stabilizer for compound archery.",
             5100
         );
-        Offer("heavy", 5100);
         Create(
             "side",
             "5b5f755f86f77447ec5d770e",
@@ -446,7 +392,6 @@ public sealed partial class JohnWick
             "Side stabilizer for compound archery.",
             4600
         );
-        Offer("side", 4600);
         Create(
             "pin",
             "5b5f755f86f77447ec5d770e",
@@ -455,7 +400,6 @@ public sealed partial class JohnWick
             "Bow pin sight for compound archery.",
             1100
         );
-        Offer("pin", 1100);
         Create(
             "smart",
             "5b5f755f86f77447ec5d770e",
@@ -464,7 +408,6 @@ public sealed partial class JohnWick
             "Smart bow red dot 1x for compound archery.",
             14600
         );
-        Offer("smart", 14600);
         Create(
             "zoom",
             "5b5f755f86f77447ec5d770e",
@@ -473,7 +416,6 @@ public sealed partial class JohnWick
             "Smart bow sight 2-4x for compound archery.",
             26400
         );
-        Offer("zoom", 26400);
         Create(
             "opticrx",
             "5b5f755f86f77447ec5d770e",
@@ -482,7 +424,6 @@ public sealed partial class JohnWick
             "RX8 frameless bow sight for compound archery.",
             24800
         );
-        Offer("opticrx", 24800);
         var bow = Create(
             "bow",
             "5b5f79eb86f77447ed5636b7",

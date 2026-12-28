@@ -4,7 +4,7 @@ A second, four-page battle pass for SPT 5.0.0. Collect Continental coins in raid
 
 ## Rewards
 
-Weapon rewards unlock trader offers. Weapons are excluded from flea sales by default, and other mods can override that setting. Tarcoin rewards go to the player balance.
+Claiming a weapon card unlocks the corresponding weapon and compatible High Table parts at Peacekeeper loyalty level 1. Shared parts unlock with the first compatible weapon you claim. The compound bow unlocks all five arrow types, and the HK Mark 23 unlocks .45 Super. Arrows and .45 Super remain tradable on the flea market regardless of pass progress. Weapons are excluded from flea sales by default, and other mods can override that setting. Tarcoin rewards go to the player balance.
 
 | Page | Weapons |
 | --- | --- |

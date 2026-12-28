@@ -17,9 +17,7 @@ public sealed partial class JohnWick
             handle = "5caf1691ae92152ac412efb9";
         const string mount = "5c61a40d2e2216001403158d",
             light = "69fa0168e72acd254602c64a";
-        var shop = deltaTraders.GetTrader("58330581ace78e27b8b10cee")!.Assort;
         MongoId Key(string key) => Id("delta_" + key);
-        MongoId Sale(string key) => Key("offer/" + key);
         Slot Port(
             string owner,
             string name,
@@ -101,24 +99,6 @@ public sealed partial class JohnWick
             p.Recoil = 0;
             p.Accuracy = 0;
             p.Ergonomics = 0;
-            if (key == "qbz")
-                return p;
-            var sale = Sale(key);
-            shop.Items.Add(
-                new Item
-                {
-                    Id = sale,
-                    Template = id,
-                    ParentId = "hideout",
-                    SlotId = "hideout",
-                    Upd = new() { UnlimitedCount = true, StackObjectsCount = 999999 },
-                }
-            );
-            shop.BarterScheme[sale] =
-            [
-                [new() { Template = "5449016a4bdc2d6f028b456f", Count = price }],
-            ];
-            shop.LoyalLevelItems[sale] = 1;
             return p;
         }
         Slot Tactical(string owner, int i) =>

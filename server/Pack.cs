@@ -19,7 +19,6 @@ public sealed partial class JohnWick(
     TemplateTable templates,
     GlobalTable globals,
     LocaleTable locales,
-    TradersTable deltaTraders,
     BotTable deltaBots
 ) : IOnLoad
 {

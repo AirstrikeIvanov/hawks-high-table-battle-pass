@@ -57,30 +57,7 @@ public sealed partial class JohnWick
         ammo.InitialSpeed = 375;
         ammo.BulletMassGram = 12.96;
 
-        // Ordinary Peacekeeper inventory, independent of battle pass claims.
-        const string usd = "5696686a4bdc2da3298b456a";
-        var shop = deltaTraders.GetTrader("5935c25fb3acc3127c3d8cd9")!.Assort;
-        var offer = Id("offer/super45");
-        var rate = templates.Handbook.Items.Single(entry => entry.Id == usd).Price;
-        if (rate is not > 0)
-            throw new InvalidOperationException("Invalid USD handbook rate");
-        var dollars = Math.Max(1, Math.Round(price / rate.Value, MidpointRounding.AwayFromZero));
-        if (!shop.Items.Any(entry => entry.Id == offer))
-            shop.Items.Add(
-                new()
-                {
-                    Id = offer,
-                    Template = id,
-                    ParentId = "hideout",
-                    SlotId = "hideout",
-                    Upd = new() { UnlimitedCount = true, StackObjectsCount = 999999 },
-                }
-            );
-        shop.BarterScheme[offer] =
-        [
-            [new() { Template = usd, Count = dollars }],
-        ];
-        shop.LoyalLevelItems[offer] = 1;
+        ammo.CanSellOnRagfair = true;
 
         foreach (var item in templates.Items.Values)
         {
