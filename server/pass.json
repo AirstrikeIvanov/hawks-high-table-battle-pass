@@ -1,0 +1,2619 @@
+{
+  "id": "745a2fe79a592c82ed841af6",
+  "exchangeRate": 5,
+  "itemExchangeSettings": {
+    "requiredDocuments": 10,
+    "image": "/files/battle-pass/6a5e66573f7a5533040ca2df.png",
+    "itemId": "6a4fa628b4831242f306e8cd"
+  },
+  "pages": [
+    {
+      "prevPageItemsRequirement": 0,
+      "rewards": [
+        {
+          "id": "06979fe3f151077843abbb40",
+          "rewards": [
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "74343162aaa54f1858d8fac1",
+              "target": "fb1f6aa507ec409c963c968d",
+              "type": "CustomizationDirect"
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "3445ea91923e86b2ed7657b5",
+              "target": "f736e6b850d761c894d89f3b",
+              "value": 1,
+              "isEncoded": false,
+              "findInRaid": false,
+              "items": [
+                {
+                  "_id": "f736e6b850d761c894d89f3b",
+                  "_tpl": "003fb65b398d9a6a9559c961",
+                  "upd": {
+                    "StackObjectsCount": 1
+                  }
+                }
+              ],
+              "isDeliverByMail": true,
+              "type": "Item"
+            }
+          ],
+          "cost": {
+            "4291737a765c5152c6247b28": 1
+          },
+          "imageUrl": "/files/battle-pass/hawks_gold_usec_card.png",
+          "bigImageUrl": "/files/battle-pass/hawks_gold_usec_big.png",
+          "location": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          }
+        },
+        {
+          "id": "c5b4ad13f2d92c47cda30419",
+          "rewards": [
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "adc556ab62b58d0c61c7a9fb",
+              "target": "0cdeca735d7270e23e1027bd",
+              "items": [
+                {
+                  "_id": "0cdeca735d7270e23e1027bd",
+                  "_tpl": "5f68211b27c127b7d2246ffe",
+                  "upd": {
+                    "StackObjectsCount": 1,
+                    "Repairable": {
+                      "Durability": 100,
+                      "MaxDurability": 100
+                    }
+                  }
+                },
+                {
+                  "_id": "221b69ab60a956775c5eaa0b",
+                  "_tpl": "5de232d71c6ceaa41edab975",
+                  "parentId": "0cdeca735d7270e23e1027bd",
+                  "slotId": "mod_barrel"
+                },
+                {
+                  "_id": "0bf0e66e910e53f833d761d9",
+                  "_tpl": "0b27345e39fae6df7c57ac7a",
+                  "parentId": "0cdeca735d7270e23e1027bd",
+                  "slotId": "mod_pistol_grip"
+                },
+                {
+                  "_id": "81dc3438408ca8243a7eee82",
+                  "_tpl": "0dfa4039df038f3ee4b8e61a",
+                  "parentId": "0cdeca735d7270e23e1027bd",
+                  "slotId": "mod_reciever"
+                },
+                {
+                  "_id": "125296ee58e5ba5581c217c2",
+                  "_tpl": "84791e038ac97aba7f1c7d14",
+                  "parentId": "81dc3438408ca8243a7eee82",
+                  "slotId": "mod_sight_rear"
+                },
+                {
+                  "_id": "b80fae136bd650229af152a6",
+                  "_tpl": "541e14cbee2356212e294d18",
+                  "parentId": "81dc3438408ca8243a7eee82",
+                  "slotId": "mod_sight_front"
+                },
+                {
+                  "_id": "7d29f912959751f6098494f2",
+                  "_tpl": "5e81c4ca763d9f754677befa",
+                  "parentId": "0cdeca735d7270e23e1027bd",
+                  "slotId": "mod_magazine"
+                },
+                {
+                  "_id": "30b7b5030c5b13a64268e920",
+                  "_tpl": "313e236da2198c1ccf505822",
+                  "parentId": "0cdeca735d7270e23e1027bd",
+                  "slotId": "mod_trigger"
+                },
+                {
+                  "_id": "64e2cf21447133df2b91e184",
+                  "_tpl": "ea5b375eb3b04c451cd92c80",
+                  "parentId": "0cdeca735d7270e23e1027bd",
+                  "slotId": "mod_hammer"
+                },
+                {
+                  "_id": "5aa48b09012f73229de108da",
+                  "_tpl": "16e44ff03af26dbf5e17e2be",
+                  "parentId": "0cdeca735d7270e23e1027bd",
+                  "slotId": "mod_catch"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "5935c25fb3acc3127c3d8cd9",
+              "loyaltyLevel": 1
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "ef05613e62a0cc71702199bc",
+              "target": "689e4b6060a67b7dcc262490",
+              "items": [
+                {
+                  "_id": "689e4b6060a67b7dcc262490",
+                  "_tpl": "7fc6002cc2b5c27fba2b887d",
+                  "upd": {
+                    "StackObjectsCount": 1,
+                    "Repairable": {
+                      "Durability": 100,
+                      "MaxDurability": 100
+                    }
+                  }
+                },
+                {
+                  "_id": "ab409590f766efac238a9eae",
+                  "_tpl": "5de232d71c6ceaa41edab975",
+                  "parentId": "689e4b6060a67b7dcc262490",
+                  "slotId": "mod_barrel"
+                },
+                {
+                  "_id": "d995d5bcc5e3dccfe80f8f3c",
+                  "_tpl": "0c6bf7ccf451efd0cfc36b5d",
+                  "parentId": "689e4b6060a67b7dcc262490",
+                  "slotId": "mod_pistol_grip"
+                },
+                {
+                  "_id": "f4eec36e13e6b99f5e6373c8",
+                  "_tpl": "228bbf655868c713b8dac243",
+                  "parentId": "689e4b6060a67b7dcc262490",
+                  "slotId": "mod_reciever"
+                },
+                {
+                  "_id": "f660e2e3a4a04fa37833e702",
+                  "_tpl": "af3e09b0521899c75c2857ee",
+                  "parentId": "f4eec36e13e6b99f5e6373c8",
+                  "slotId": "mod_sight_rear"
+                },
+                {
+                  "_id": "6b7a22d586bd1c418ae3c26c",
+                  "_tpl": "541e14cbee2356212e294d18",
+                  "parentId": "f4eec36e13e6b99f5e6373c8",
+                  "slotId": "mod_sight_front"
+                },
+                {
+                  "_id": "e4d2817eccf5ac3db1cded3b",
+                  "_tpl": "5e81c4ca763d9f754677befa",
+                  "parentId": "689e4b6060a67b7dcc262490",
+                  "slotId": "mod_magazine"
+                },
+                {
+                  "_id": "03f8fd9c45478be1c31ef788",
+                  "_tpl": "313e236da2198c1ccf505822",
+                  "parentId": "689e4b6060a67b7dcc262490",
+                  "slotId": "mod_trigger"
+                },
+                {
+                  "_id": "192d42df40de07fb318fce75",
+                  "_tpl": "62a87ceb6fb1467f8732dbc4",
+                  "parentId": "689e4b6060a67b7dcc262490",
+                  "slotId": "mod_hammer"
+                },
+                {
+                  "_id": "a795a1338d7aef4b4ba5829c",
+                  "_tpl": "10109ff596ef34bca35c233c",
+                  "parentId": "689e4b6060a67b7dcc262490",
+                  "slotId": "mod_catch"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "5935c25fb3acc3127c3d8cd9",
+              "loyaltyLevel": 1
+            }
+          ],
+          "cost": {
+            "4291737a765c5152c6247b28": 1
+          },
+          "imageUrl": "/files/battle-pass/hawks_kimber_duo_card.png",
+          "bigImageUrl": "/files/battle-pass/hawks_kimber_duo_big.png",
+          "location": {
+            "x": 1,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          }
+        },
+        {
+          "id": "fad38f01188ef2be89772645",
+          "rewards": [
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "d16ac5c54451c635a3d7aa20",
+              "target": "ec0cc97ecc22de76dd32dc53",
+              "items": [
+                {
+                  "_id": "ec0cc97ecc22de76dd32dc53",
+                  "_tpl": "3820e162d3853eaaa9f30c9d",
+                  "upd": {
+                    "StackObjectsCount": 1,
+                    "Repairable": {
+                      "Durability": 100,
+                      "MaxDurability": 100
+                    }
+                  }
+                },
+                {
+                  "_id": "dc198316db93202362975efa",
+                  "_tpl": "3ca04dc4edea66845bc7f7bf",
+                  "parentId": "ec0cc97ecc22de76dd32dc53",
+                  "slotId": "mod_barrel"
+                },
+                {
+                  "_id": "0bb604f306681dfb8c64df91",
+                  "_tpl": "2c66e52d32465a4e33118d1d",
+                  "parentId": "ec0cc97ecc22de76dd32dc53",
+                  "slotId": "mod_pistol_grip"
+                },
+                {
+                  "_id": "28835a97ba30a8e84b76028d",
+                  "_tpl": "9a0995d04a419d5b0b8cf17d",
+                  "parentId": "ec0cc97ecc22de76dd32dc53",
+                  "slotId": "mod_reciever"
+                },
+                {
+                  "_id": "224dff0ffe40fc296d077341",
+                  "_tpl": "0568a595ad27e83c71b1b3ee",
+                  "parentId": "28835a97ba30a8e84b76028d",
+                  "slotId": "mod_sight_rear"
+                },
+                {
+                  "_id": "ed5e741f2b02b9d48439ec61",
+                  "_tpl": "e0e606b64803a4fa1ea891c0",
+                  "parentId": "28835a97ba30a8e84b76028d",
+                  "slotId": "mod_sight_front"
+                },
+                {
+                  "_id": "3bc05e9df5fc21f629b80f29",
+                  "_tpl": "007446f95258e567c3131e19",
+                  "parentId": "ec0cc97ecc22de76dd32dc53",
+                  "slotId": "mod_magazine"
+                },
+                {
+                  "_id": "f3334b1f0d2925a569f1d03e",
+                  "_tpl": "c264a5a3d0496f2dd4182090",
+                  "parentId": "ec0cc97ecc22de76dd32dc53",
+                  "slotId": "mod_trigger"
+                },
+                {
+                  "_id": "aae0f594a1d08d2b090a9a3a",
+                  "_tpl": "247c5143297a8cbd4c3e9b2a",
+                  "parentId": "ec0cc97ecc22de76dd32dc53",
+                  "slotId": "mod_hammer"
+                },
+                {
+                  "_id": "e07167fd8a817af5d9052d70",
+                  "_tpl": "6f5389b00d0872e483d56882",
+                  "parentId": "ec0cc97ecc22de76dd32dc53",
+                  "slotId": "mod_catch"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "5935c25fb3acc3127c3d8cd9",
+              "loyaltyLevel": 1
+            }
+          ],
+          "cost": {
+            "4291737a765c5152c6247b28": 1
+          },
+          "imageUrl": "/files/battle-pass/hawks_combat_master_card.png",
+          "bigImageUrl": "/files/battle-pass/hawks_combat_master_big.png",
+          "location": {
+            "x": 0,
+            "y": 1,
+            "w": 1,
+            "h": 1
+          }
+        },
+        {
+          "id": "db637280e9eba851a0a605dc",
+          "rewards": [
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [
+                "regular",
+                "pve",
+                "pvp-season"
+              ],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "ec4ab75c0235b94b00646b51",
+              "value": 50,
+              "type": "Tarcoin"
+            }
+          ],
+          "cost": {
+            "4291737a765c5152c6247b28": 1
+          },
+          "imageUrl": "/files/battle-pass/6a5e66fbc0e52002fd09d8ad.png",
+          "bigImageUrl": "/files/battle-pass/6a5e67f03d0e6b95910b8605.png",
+          "location": {
+            "x": 1,
+            "y": 1,
+            "w": 1,
+            "h": 1
+          }
+        },
+        {
+          "id": "71335a49822eff386f73f67d",
+          "rewards": [
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "f1d134ee7f82f829cde91b4c",
+              "target": "d4bf3cf4e7dfff4436ad2975",
+              "items": [
+                {
+                  "_id": "d4bf3cf4e7dfff4436ad2975",
+                  "_tpl": "b01fbd6e92f2b672a9820317",
+                  "upd": {
+                    "StackObjectsCount": 1,
+                    "Repairable": {
+                      "Durability": 100,
+                      "MaxDurability": 100
+                    }
+                  }
+                },
+                {
+                  "_id": "6f0d7ada4fe32d8971094176",
+                  "_tpl": "69ccde9f1c8a79c545eb191c",
+                  "parentId": "d4bf3cf4e7dfff4436ad2975",
+                  "slotId": "mod_reciever"
+                },
+                {
+                  "_id": "4b2ee2770c22c637d4d0533c",
+                  "_tpl": "719fd4970c7d85df0f028eb4",
+                  "parentId": "6f0d7ada4fe32d8971094176",
+                  "slotId": "mod_barrel"
+                },
+                {
+                  "_id": "9d495becc85bdb30636128b5",
+                  "_tpl": "5fbbc3324e8a554c40648348",
+                  "parentId": "4b2ee2770c22c637d4d0533c",
+                  "slotId": "mod_muzzle"
+                },
+                {
+                  "_id": "c80ee0b77c38eb4027c450f0",
+                  "_tpl": "a0b1d5f7b0ac8e51c84ad464",
+                  "parentId": "6f0d7ada4fe32d8971094176",
+                  "slotId": "mod_handguard"
+                },
+                {
+                  "_id": "8aaa1ac85cb7a927b8d281c9",
+                  "_tpl": "606587e18900dc2d9a55b65f",
+                  "parentId": "d4bf3cf4e7dfff4436ad2975",
+                  "slotId": "mod_stock_001"
+                },
+                {
+                  "_id": "4677713de23c705f88b4c9e5",
+                  "_tpl": "628a85ee6b1d481ff772e9d5",
+                  "parentId": "8aaa1ac85cb7a927b8d281c9",
+                  "slotId": "mod_stock_000"
+                },
+                {
+                  "_id": "596649582c3e2df25be2987c",
+                  "_tpl": "55802f5d4bdc2dac148b458f",
+                  "parentId": "d4bf3cf4e7dfff4436ad2975",
+                  "slotId": "mod_pistol_grip"
+                },
+                {
+                  "_id": "1c968caec8f2e49d5ab56142",
+                  "_tpl": "6895bf08e2d16810ba0bf43e",
+                  "parentId": "d4bf3cf4e7dfff4436ad2975",
+                  "slotId": "mod_charge"
+                },
+                {
+                  "_id": "eb88d971cd3b51e297da1963",
+                  "_tpl": "5a7ad2e851dfba0016153692",
+                  "parentId": "d4bf3cf4e7dfff4436ad2975",
+                  "slotId": "mod_magazine"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "5935c25fb3acc3127c3d8cd9",
+              "loyaltyLevel": 1
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "85b5d7cde82d1eeaaa149477",
+              "target": "e8b7f509d0d35fabdc19e303",
+              "items": [
+                {
+                  "_id": "e8b7f509d0d35fabdc19e303",
+                  "_tpl": "c36f1aa80ffbf090bcc8cf07",
+                  "upd": {
+                    "StackObjectsCount": 1,
+                    "Repairable": {
+                      "Durability": 100,
+                      "MaxDurability": 100
+                    }
+                  }
+                },
+                {
+                  "_id": "a7c1f617148e9d13196626bb",
+                  "_tpl": "10c9b764e087ce6f61aff348",
+                  "parentId": "e8b7f509d0d35fabdc19e303",
+                  "slotId": "mod_reciever"
+                },
+                {
+                  "_id": "4f8fd2f22ae0db03512ef9e1",
+                  "_tpl": "167f9a06ac99ebe0570b6123",
+                  "parentId": "a7c1f617148e9d13196626bb",
+                  "slotId": "mod_barrel"
+                },
+                {
+                  "_id": "17a1bc72a871db82155d7f64",
+                  "_tpl": "5fbbc3324e8a554c40648348",
+                  "parentId": "4f8fd2f22ae0db03512ef9e1",
+                  "slotId": "mod_muzzle"
+                },
+                {
+                  "_id": "93fe0f9bf852023aca744962",
+                  "_tpl": "b931ae0290f17950dcfd7d39",
+                  "parentId": "a7c1f617148e9d13196626bb",
+                  "slotId": "mod_handguard"
+                },
+                {
+                  "_id": "7a92015d0c954173f953af4c",
+                  "_tpl": "606587e18900dc2d9a55b65f",
+                  "parentId": "e8b7f509d0d35fabdc19e303",
+                  "slotId": "mod_stock_001"
+                },
+                {
+                  "_id": "527aebd77414fc4049970840",
+                  "_tpl": "628a85ee6b1d481ff772e9d5",
+                  "parentId": "7a92015d0c954173f953af4c",
+                  "slotId": "mod_stock_000"
+                },
+                {
+                  "_id": "2d7a46b762eea3000aecf64c",
+                  "_tpl": "55802f5d4bdc2dac148b458f",
+                  "parentId": "e8b7f509d0d35fabdc19e303",
+                  "slotId": "mod_pistol_grip"
+                },
+                {
+                  "_id": "1ba12ea856f841e8707b0224",
+                  "_tpl": "6895bf08e2d16810ba0bf43e",
+                  "parentId": "e8b7f509d0d35fabdc19e303",
+                  "slotId": "mod_charge"
+                },
+                {
+                  "_id": "fafc869f95e2b10b33cdfec6",
+                  "_tpl": "5a7ad2e851dfba0016153692",
+                  "parentId": "e8b7f509d0d35fabdc19e303",
+                  "slotId": "mod_magazine"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "5935c25fb3acc3127c3d8cd9",
+              "loyaltyLevel": 1
+            }
+          ],
+          "cost": {
+            "4291737a765c5152c6247b28": 1
+          },
+          "imageUrl": "/files/battle-pass/hawks_banshee_duo_card.png",
+          "bigImageUrl": "/files/battle-pass/hawks_banshee_duo_big.png",
+          "location": {
+            "x": 0,
+            "y": 2,
+            "w": 2,
+            "h": 1
+          }
+        }
+      ]
+    },
+    {
+      "prevPageItemsRequirement": 4,
+      "rewards": [
+        {
+          "id": "bc8fc6472d3eb77a7f670fe0",
+          "rewards": [
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "390abb0d68ac68071ed7a333",
+              "target": "00fdb95f8a96ee265062b5e4",
+              "items": [
+                {
+                  "_id": "00fdb95f8a96ee265062b5e4",
+                  "_tpl": "d903b061b624a58f7a6aebe2",
+                  "upd": {
+                    "StackObjectsCount": 1,
+                    "Repairable": {
+                      "Durability": 100,
+                      "MaxDurability": 100
+                    }
+                  }
+                },
+                {
+                  "_id": "8ecfe23dff1071ed9bf0ccac",
+                  "_tpl": "9607a2e1224fcfff45289f52",
+                  "parentId": "00fdb95f8a96ee265062b5e4",
+                  "slotId": "mod_barrel"
+                },
+                {
+                  "_id": "2e2d58c37294b22898f54596",
+                  "_tpl": "49464db04d4ae3c06f806a4b",
+                  "parentId": "00fdb95f8a96ee265062b5e4",
+                  "slotId": "mod_reciever"
+                },
+                {
+                  "_id": "fd6eca2617181770aecb2540",
+                  "_tpl": "a9bffe98d429ed8329abbc25",
+                  "parentId": "2e2d58c37294b22898f54596",
+                  "slotId": "mod_sight_rear"
+                },
+                {
+                  "_id": "8e76436e3676f05c79a095c1",
+                  "_tpl": "002ce0b8a342bb3f55aaed38",
+                  "parentId": "2e2d58c37294b22898f54596",
+                  "slotId": "mod_sight_front"
+                },
+                {
+                  "_id": "1cbf4fe23a85a375ef427f5e",
+                  "_tpl": "86e29e27ffc5a17877bc9746",
+                  "parentId": "00fdb95f8a96ee265062b5e4",
+                  "slotId": "mod_magazine"
+                },
+                {
+                  "_id": "0c950c43f5b6eae14c448e1a",
+                  "_tpl": "0b55b3617e6c7f8a825c26aa",
+                  "parentId": "00fdb95f8a96ee265062b5e4",
+                  "slotId": "mod_trigger"
+                },
+                {
+                  "_id": "a9025a4084f1f8b2f2c0840f",
+                  "_tpl": "eedf5b3927038b8d2c13979d",
+                  "parentId": "00fdb95f8a96ee265062b5e4",
+                  "slotId": "mod_hammer"
+                },
+                {
+                  "_id": "ed6663320d78d0413f7e96e2",
+                  "_tpl": "c86a498dffe291f55fd45eb7",
+                  "parentId": "00fdb95f8a96ee265062b5e4",
+                  "slotId": "mod_catch"
+                },
+                {
+                  "_id": "b7e739def00e74ccd7a05d67",
+                  "_tpl": "ce3804b74fd324bb1fea38f3",
+                  "parentId": "8ecfe23dff1071ed9bf0ccac",
+                  "slotId": "mod_muzzle"
+                },
+                {
+                  "_id": "372670c3b4fcd28faf17fdca",
+                  "_tpl": "222425ff4e2f87d072e72475",
+                  "parentId": "00fdb95f8a96ee265062b5e4",
+                  "slotId": "mod_mount_000"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "5935c25fb3acc3127c3d8cd9",
+              "loyaltyLevel": 1
+            }
+          ],
+          "cost": {
+            "4291737a765c5152c6247b28": 1
+          },
+          "imageUrl": "/files/battle-pass/hawks_mk23_card.png",
+          "bigImageUrl": "/files/battle-pass/hawks_mk23_big.png",
+          "location": {
+            "x": 0,
+            "y": 0,
+            "w": 2,
+            "h": 1
+          }
+        },
+        {
+          "id": "b97f32d26392dfd33c2514c6",
+          "rewards": [
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "ed6c72ca0821fd5c59bcfb92",
+              "target": "402db9071569bdcf543c229b",
+              "value": 1,
+              "isEncoded": false,
+              "findInRaid": false,
+              "items": [
+                {
+                  "_id": "402db9071569bdcf543c229b",
+                  "_tpl": "1a6c90b62aeab7edac073f26",
+                  "upd": {
+                    "StackObjectsCount": 1
+                  }
+                }
+              ],
+              "isDeliverByMail": true,
+              "type": "Item"
+            }
+          ],
+          "cost": {
+            "4291737a765c5152c6247b28": 1
+          },
+          "imageUrl": "/files/battle-pass/hawks_adjudicator_card.png",
+          "bigImageUrl": "/files/battle-pass/hawks_adjudicator_big.png",
+          "location": {
+            "x": 0,
+            "y": 1,
+            "w": 1,
+            "h": 1
+          }
+        },
+        {
+          "id": "661e953fadcb0d73c39cbe42",
+          "rewards": [
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "dbc47d53602781b3c757125e",
+              "target": "654b8168dbee2a7b479b4142",
+              "items": [
+                {
+                  "_id": "654b8168dbee2a7b479b4142",
+                  "_tpl": "b93f83c0c58e1da610f436e5",
+                  "upd": {
+                    "StackObjectsCount": 1,
+                    "Repairable": {
+                      "Durability": 100,
+                      "MaxDurability": 100
+                    }
+                  }
+                },
+                {
+                  "_id": "f8cfcff74a1d6ee869d63308",
+                  "_tpl": "5de232d71c6ceaa41edab975",
+                  "parentId": "654b8168dbee2a7b479b4142",
+                  "slotId": "mod_barrel"
+                },
+                {
+                  "_id": "5960360d461e52cae378cc32",
+                  "_tpl": "f7cad49460381ee1ae25a05c",
+                  "parentId": "654b8168dbee2a7b479b4142",
+                  "slotId": "mod_pistol_grip"
+                },
+                {
+                  "_id": "cd6f9cb051329ede24625984",
+                  "_tpl": "d233570b07d608a4be4f6296",
+                  "parentId": "654b8168dbee2a7b479b4142",
+                  "slotId": "mod_reciever"
+                },
+                {
+                  "_id": "00eaaa2fc9761faa910cf759",
+                  "_tpl": "84791e038ac97aba7f1c7d14",
+                  "parentId": "cd6f9cb051329ede24625984",
+                  "slotId": "mod_sight_rear"
+                },
+                {
+                  "_id": "446acf357652ff0b115c10ba",
+                  "_tpl": "541e14cbee2356212e294d18",
+                  "parentId": "cd6f9cb051329ede24625984",
+                  "slotId": "mod_sight_front"
+                },
+                {
+                  "_id": "1e7302eb6fa51d2527678c97",
+                  "_tpl": "23c25aa1f9b5f013981768b8",
+                  "parentId": "654b8168dbee2a7b479b4142",
+                  "slotId": "mod_magazine"
+                },
+                {
+                  "_id": "801502a61a8e3213a0456e1a",
+                  "_tpl": "313e236da2198c1ccf505822",
+                  "parentId": "654b8168dbee2a7b479b4142",
+                  "slotId": "mod_trigger"
+                },
+                {
+                  "_id": "28bd286c3f4edef6d6b4ffb9",
+                  "_tpl": "62a87ceb6fb1467f8732dbc4",
+                  "parentId": "654b8168dbee2a7b479b4142",
+                  "slotId": "mod_hammer"
+                },
+                {
+                  "_id": "5032d7fe2f5e9230b7229acf",
+                  "_tpl": "9b82c0faa3a347f7ab564880",
+                  "parentId": "654b8168dbee2a7b479b4142",
+                  "slotId": "mod_catch"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "5935c25fb3acc3127c3d8cd9",
+              "loyaltyLevel": 1
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "331311cc6d8d39f7de9844d9",
+              "target": "5b405669d846b11567a26058",
+              "items": [
+                {
+                  "_id": "5b405669d846b11567a26058",
+                  "_tpl": "5de232d71c6ceaa41edab975"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "5935c25fb3acc3127c3d8cd9",
+              "loyaltyLevel": 1
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "2ce7ceb1004688cb89a48318",
+              "target": "4862f848468846ca4e6066d7",
+              "items": [
+                {
+                  "_id": "4862f848468846ca4e6066d7",
+                  "_tpl": "0b27345e39fae6df7c57ac7a"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "5935c25fb3acc3127c3d8cd9",
+              "loyaltyLevel": 1
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "c4aa59a13402b4f48ee08bb6",
+              "target": "a2ea9662461a7d31bb88ed92",
+              "items": [
+                {
+                  "_id": "a2ea9662461a7d31bb88ed92",
+                  "_tpl": "0dfa4039df038f3ee4b8e61a"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "5935c25fb3acc3127c3d8cd9",
+              "loyaltyLevel": 1
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "14d1e9993430f4979b972f31",
+              "target": "2a7a0bb2b06610837d4b56e2",
+              "items": [
+                {
+                  "_id": "2a7a0bb2b06610837d4b56e2",
+                  "_tpl": "84791e038ac97aba7f1c7d14"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "5935c25fb3acc3127c3d8cd9",
+              "loyaltyLevel": 1
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "8c726fdcdbaf2547af0abebd",
+              "target": "90777b0b130a28b00f7efb64",
+              "items": [
+                {
+                  "_id": "90777b0b130a28b00f7efb64",
+                  "_tpl": "541e14cbee2356212e294d18"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "5935c25fb3acc3127c3d8cd9",
+              "loyaltyLevel": 1
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "51d6d21bca9e8fb0f802a07e",
+              "target": "f7d7dbfb112d98ab67638e2b",
+              "items": [
+                {
+                  "_id": "f7d7dbfb112d98ab67638e2b",
+                  "_tpl": "23c25aa1f9b5f013981768b8"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "5935c25fb3acc3127c3d8cd9",
+              "loyaltyLevel": 1
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "5a74a45ef49191dd6a6e59ad",
+              "target": "32cd9e73a2d295d5f45759e8",
+              "items": [
+                {
+                  "_id": "32cd9e73a2d295d5f45759e8",
+                  "_tpl": "313e236da2198c1ccf505822"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "5935c25fb3acc3127c3d8cd9",
+              "loyaltyLevel": 1
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "2680e4818cb212faf64aa19a",
+              "target": "aaa25f15dde692f67448850c",
+              "items": [
+                {
+                  "_id": "aaa25f15dde692f67448850c",
+                  "_tpl": "ea5b375eb3b04c451cd92c80"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "5935c25fb3acc3127c3d8cd9",
+              "loyaltyLevel": 1
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "102985cf4de52d5eae87ff56",
+              "target": "d2624fdfd8bf22a0a7b1ab6f",
+              "items": [
+                {
+                  "_id": "d2624fdfd8bf22a0a7b1ab6f",
+                  "_tpl": "16e44ff03af26dbf5e17e2be"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "5935c25fb3acc3127c3d8cd9",
+              "loyaltyLevel": 1
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "1d8abea36f12c26d3b0dc7e6",
+              "target": "bf09be53e2e574c9d3657a04",
+              "items": [
+                {
+                  "_id": "bf09be53e2e574c9d3657a04",
+                  "_tpl": "f7cad49460381ee1ae25a05c"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "5935c25fb3acc3127c3d8cd9",
+              "loyaltyLevel": 1
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "1be418048448d8efd428eefc",
+              "target": "e8bab72a22806666abbcec05",
+              "items": [
+                {
+                  "_id": "e8bab72a22806666abbcec05",
+                  "_tpl": "d233570b07d608a4be4f6296"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "5935c25fb3acc3127c3d8cd9",
+              "loyaltyLevel": 1
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "798f04f23bff65cb991c4371",
+              "target": "c48b26297629bbad888ee3b5",
+              "items": [
+                {
+                  "_id": "c48b26297629bbad888ee3b5",
+                  "_tpl": "62a87ceb6fb1467f8732dbc4"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "5935c25fb3acc3127c3d8cd9",
+              "loyaltyLevel": 1
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "6f82d6495a064fd5152b4feb",
+              "target": "663297681520ae41ce71c7e3",
+              "items": [
+                {
+                  "_id": "663297681520ae41ce71c7e3",
+                  "_tpl": "9b82c0faa3a347f7ab564880"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "5935c25fb3acc3127c3d8cd9",
+              "loyaltyLevel": 1
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "bfd665b758ec6d0baa7a3653",
+              "target": "d624287140b7e1352954154e",
+              "items": [
+                {
+                  "_id": "d624287140b7e1352954154e",
+                  "_tpl": "0c6bf7ccf451efd0cfc36b5d"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "5935c25fb3acc3127c3d8cd9",
+              "loyaltyLevel": 1
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "e57c1f2e1509751eac5376ab",
+              "target": "1b83ee905e7c5f8d15928204",
+              "items": [
+                {
+                  "_id": "1b83ee905e7c5f8d15928204",
+                  "_tpl": "228bbf655868c713b8dac243"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "5935c25fb3acc3127c3d8cd9",
+              "loyaltyLevel": 1
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "de98e6e504babd3b47a7d53b",
+              "target": "67faddd63fac7aa958843ab3",
+              "items": [
+                {
+                  "_id": "67faddd63fac7aa958843ab3",
+                  "_tpl": "af3e09b0521899c75c2857ee"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "5935c25fb3acc3127c3d8cd9",
+              "loyaltyLevel": 1
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "126524de664468b67adc6fe4",
+              "target": "a5b3993e0f8bdbe4777a5d23",
+              "items": [
+                {
+                  "_id": "a5b3993e0f8bdbe4777a5d23",
+                  "_tpl": "34edd69870eb0fb89c24aa3e"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "5935c25fb3acc3127c3d8cd9",
+              "loyaltyLevel": 1
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "9919d94cfdeeb0492d92827c",
+              "target": "46c2dee0c4d61361d9251aae",
+              "items": [
+                {
+                  "_id": "46c2dee0c4d61361d9251aae",
+                  "_tpl": "10109ff596ef34bca35c233c"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "5935c25fb3acc3127c3d8cd9",
+              "loyaltyLevel": 1
+            }
+          ],
+          "cost": {
+            "4291737a765c5152c6247b28": 1
+          },
+          "imageUrl": "/files/battle-pass/hawks_kimber_lapd_card.png",
+          "bigImageUrl": "/files/battle-pass/hawks_kimber_lapd_big.png",
+          "location": {
+            "x": 1,
+            "y": 1,
+            "w": 1,
+            "h": 1
+          }
+        },
+        {
+          "id": "228b95ddc7c40815cd8886ff",
+          "rewards": [
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "b93a14b9d8131d62ad5aeaf7",
+              "target": "1107093d7560cc6b17ca22b4",
+              "items": [
+                {
+                  "_id": "1107093d7560cc6b17ca22b4",
+                  "_tpl": "6d1212000000000000000001",
+                  "upd": {
+                    "StackObjectsCount": 1,
+                    "Repairable": {
+                      "Durability": 100,
+                      "MaxDurability": 100
+                    },
+                    "FireMode": {
+                      "FireMode": "semiauto"
+                    }
+                  }
+                },
+                {
+                  "_id": "c6ead71cd07c639d7084f32f",
+                  "_tpl": "6d1212000000000000000002",
+                  "parentId": "1107093d7560cc6b17ca22b4",
+                  "slotId": "mod_magazine"
+                },
+                {
+                  "_id": "acdefac03a35cc2e5d22b026",
+                  "_tpl": "6d1212000000000000000100",
+                  "parentId": "1107093d7560cc6b17ca22b4",
+                  "slotId": "mod_barrel_000"
+                },
+                {
+                  "_id": "bde20752eb1cfc1e4da774fb",
+                  "_tpl": "6d1212000000000000000110",
+                  "parentId": "1107093d7560cc6b17ca22b4",
+                  "slotId": "mod_handguard_000"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "5935c25fb3acc3127c3d8cd9",
+              "loyaltyLevel": 1
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "e74a863fedc4b0daf105c208",
+              "target": "93caec256b38b377a42a013f",
+              "items": [
+                {
+                  "_id": "93caec256b38b377a42a013f",
+                  "_tpl": "6d1212000000000000000003",
+                  "upd": {
+                    "StackObjectsCount": 1,
+                    "Repairable": {
+                      "Durability": 100,
+                      "MaxDurability": 100
+                    },
+                    "FireMode": {
+                      "FireMode": "semiauto"
+                    }
+                  }
+                },
+                {
+                  "_id": "dcc29562fb1c90359a67f80a",
+                  "_tpl": "6d1212000000000000000002",
+                  "parentId": "93caec256b38b377a42a013f",
+                  "slotId": "mod_magazine"
+                },
+                {
+                  "_id": "90a10f774fc3f47ff534a2b5",
+                  "_tpl": "6d1212000000000000000100",
+                  "parentId": "93caec256b38b377a42a013f",
+                  "slotId": "mod_barrel_000"
+                },
+                {
+                  "_id": "a4ba49b4ceec786b6c223744",
+                  "_tpl": "6d1212000000000000000510",
+                  "parentId": "93caec256b38b377a42a013f",
+                  "slotId": "mod_handguard_000"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "5935c25fb3acc3127c3d8cd9",
+              "loyaltyLevel": 1
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "c0526fbe1ea4506eb095bbd0",
+              "target": "6bc6a9ea8f071ea6d820de1b",
+              "items": [
+                {
+                  "_id": "6bc6a9ea8f071ea6d820de1b",
+                  "_tpl": "6d1212000000000000000002"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "54cb50c76803fa8b248b4571",
+              "loyaltyLevel": 1
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "3f0c96be07e6ea54a38a2d27",
+              "target": "f5d2ad9d48c2396fa63d0a59",
+              "items": [
+                {
+                  "_id": "f5d2ad9d48c2396fa63d0a59",
+                  "_tpl": "6d1212000000000000000061"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "54cb50c76803fa8b248b4571",
+              "loyaltyLevel": 1
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "f51a384b0b8f1d08b7b7a2ce",
+              "target": "33a2061d953a1ef3ee0f3bed",
+              "items": [
+                {
+                  "_id": "33a2061d953a1ef3ee0f3bed",
+                  "_tpl": "6d1212000000000000000062"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "54cb50c76803fa8b248b4571",
+              "loyaltyLevel": 1
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "aa8283d1033b4c0c4a56e658",
+              "target": "a00d2ff232fccd459296ca53",
+              "items": [
+                {
+                  "_id": "a00d2ff232fccd459296ca53",
+                  "_tpl": "6d1212000000000000000100"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "54cb50c76803fa8b248b4571",
+              "loyaltyLevel": 1
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "b13b8515bd9c086631c54e50",
+              "target": "559544583a79173f8d87c8d1",
+              "items": [
+                {
+                  "_id": "559544583a79173f8d87c8d1",
+                  "_tpl": "6d1212000000000000000101"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "54cb50c76803fa8b248b4571",
+              "loyaltyLevel": 1
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "026595fecb4a102c3247859b",
+              "target": "6949c077a0a9fc8a1fb7af07",
+              "items": [
+                {
+                  "_id": "6949c077a0a9fc8a1fb7af07",
+                  "_tpl": "6d1212000000000000000102"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "54cb50c76803fa8b248b4571",
+              "loyaltyLevel": 1
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "589f31d6e6206a39d05ee16a",
+              "target": "726e08cbebbdadacc5b90e9f",
+              "items": [
+                {
+                  "_id": "726e08cbebbdadacc5b90e9f",
+                  "_tpl": "6d1212000000000000000103"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "54cb50c76803fa8b248b4571",
+              "loyaltyLevel": 1
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "a4978845ed71f84161c19e00",
+              "target": "e356b456fa7eda9bab286019",
+              "items": [
+                {
+                  "_id": "e356b456fa7eda9bab286019",
+                  "_tpl": "6d1212000000000000000110"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "54cb50c76803fa8b248b4571",
+              "loyaltyLevel": 1
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "62b7ec3a255abf0c63936567",
+              "target": "8f92ef05e8ec2adff9f8473e",
+              "items": [
+                {
+                  "_id": "8f92ef05e8ec2adff9f8473e",
+                  "_tpl": "6d1212000000000000000111"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "54cb50c76803fa8b248b4571",
+              "loyaltyLevel": 1
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "14a5ab18abd443efd01da9aa",
+              "target": "cf0feb454c399e740fa30752",
+              "items": [
+                {
+                  "_id": "cf0feb454c399e740fa30752",
+                  "_tpl": "6d1212000000000000000112"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "54cb50c76803fa8b248b4571",
+              "loyaltyLevel": 1
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "5273aecd92d38e900ed5c270",
+              "target": "22f1c92f79871b1d7d8a1f34",
+              "items": [
+                {
+                  "_id": "22f1c92f79871b1d7d8a1f34",
+                  "_tpl": "6d1212000000000000000113"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "54cb50c76803fa8b248b4571",
+              "loyaltyLevel": 1
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "cbb19d6047e1669dc821f415",
+              "target": "59384e7f71cfee2778f2514d",
+              "items": [
+                {
+                  "_id": "59384e7f71cfee2778f2514d",
+                  "_tpl": "6d1212000000000000000510"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "54cb50c76803fa8b248b4571",
+              "loyaltyLevel": 1
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "d4090d208fa8081cd584a6a0",
+              "target": "08c377423edb4af15f74edf4",
+              "items": [
+                {
+                  "_id": "08c377423edb4af15f74edf4",
+                  "_tpl": "6d1212000000000000000511"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "54cb50c76803fa8b248b4571",
+              "loyaltyLevel": 1
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "1585fd8771cda4ab9edbc5b9",
+              "target": "19ade202037ed649dd97597b",
+              "items": [
+                {
+                  "_id": "19ade202037ed649dd97597b",
+                  "_tpl": "6d1212000000000000000512"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "54cb50c76803fa8b248b4571",
+              "loyaltyLevel": 1
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "f1629ea2c1c5bc80f2d51666",
+              "target": "727762fa52002378c0484c6a",
+              "items": [
+                {
+                  "_id": "727762fa52002378c0484c6a",
+                  "_tpl": "6d1212000000000000000513"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "54cb50c76803fa8b248b4571",
+              "loyaltyLevel": 1
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "5d768e46a82eac28d5d85589",
+              "target": "2202abf09ff2b02ec11f6749",
+              "items": [
+                {
+                  "_id": "2202abf09ff2b02ec11f6749",
+                  "_tpl": "6d1212000000000000000120"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "54cb50c76803fa8b248b4571",
+              "loyaltyLevel": 1
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "8d9b415b7ce4105c1d9e1f09",
+              "target": "754ecf91284fca61f73c58bb",
+              "items": [
+                {
+                  "_id": "754ecf91284fca61f73c58bb",
+                  "_tpl": "6d1212000000000000000121"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "54cb50c76803fa8b248b4571",
+              "loyaltyLevel": 1
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "2603dad13362433230ae5144",
+              "target": "7fdfda01f2d9acd3642db0ff",
+              "items": [
+                {
+                  "_id": "7fdfda01f2d9acd3642db0ff",
+                  "_tpl": "6d1212000000000000000122"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "54cb50c76803fa8b248b4571",
+              "loyaltyLevel": 1
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "149af26891433aa017ab0a1e",
+              "target": "170c96595fc277478b6228db",
+              "items": [
+                {
+                  "_id": "170c96595fc277478b6228db",
+                  "_tpl": "6d1212000000000000000123"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "54cb50c76803fa8b248b4571",
+              "loyaltyLevel": 1
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "a6845df11244e21dcabb8ad5",
+              "target": "ccd815bb97f214b831f0b50f",
+              "items": [
+                {
+                  "_id": "ccd815bb97f214b831f0b50f",
+                  "_tpl": "6d1212000000000000000124"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "54cb50c76803fa8b248b4571",
+              "loyaltyLevel": 1
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "19f087af1ed69c3ffff5cb59",
+              "target": "25b72bb5697882611812cdef",
+              "items": [
+                {
+                  "_id": "25b72bb5697882611812cdef",
+                  "_tpl": "6d1212000000000000000125"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "54cb50c76803fa8b248b4571",
+              "loyaltyLevel": 1
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "7bc3456e19c5ea9f4fcf154f",
+              "target": "0316273248b456c6308ae3da",
+              "items": [
+                {
+                  "_id": "0316273248b456c6308ae3da",
+                  "_tpl": "6d1212000000000000000520"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "54cb50c76803fa8b248b4571",
+              "loyaltyLevel": 1
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "415e7865592b729ce384c763",
+              "target": "088e043c0ed5fdd681d61e33",
+              "items": [
+                {
+                  "_id": "088e043c0ed5fdd681d61e33",
+                  "_tpl": "6d1212000000000000000521"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "54cb50c76803fa8b248b4571",
+              "loyaltyLevel": 1
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "997b6cdee9809257e6f97848",
+              "target": "df6b9428a778c7ff5f5b85a0",
+              "items": [
+                {
+                  "_id": "df6b9428a778c7ff5f5b85a0",
+                  "_tpl": "6d1212000000000000000522"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "54cb50c76803fa8b248b4571",
+              "loyaltyLevel": 1
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "c604abd85157262e01ee690c",
+              "target": "78eb71d01d884abfd76091de",
+              "items": [
+                {
+                  "_id": "78eb71d01d884abfd76091de",
+                  "_tpl": "6d1212000000000000000523"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "54cb50c76803fa8b248b4571",
+              "loyaltyLevel": 1
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "5497e08a9e550a2084813e4e",
+              "target": "6c1601489918e1588cae1fab",
+              "items": [
+                {
+                  "_id": "6c1601489918e1588cae1fab",
+                  "_tpl": "6d1212000000000000000524"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "54cb50c76803fa8b248b4571",
+              "loyaltyLevel": 1
+            },
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "7aab8263e8742c8b426ee84e",
+              "target": "7ab4491c1000d963aab9e5b8",
+              "items": [
+                {
+                  "_id": "7ab4491c1000d963aab9e5b8",
+                  "_tpl": "6d1212000000000000000525"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "54cb50c76803fa8b248b4571",
+              "loyaltyLevel": 1
+            }
+          ],
+          "cost": {
+            "4291737a765c5152c6247b28": 1
+          },
+          "imageUrl": "/files/battle-pass/hawks_dp12_card.png",
+          "bigImageUrl": "/files/battle-pass/hawks_dp12_big.png",
+          "location": {
+            "x": 0,
+            "y": 2,
+            "w": 2,
+            "h": 1
+          }
+        }
+      ]
+    },
+    {
+      "prevPageItemsRequirement": 4,
+      "rewards": [
+        {
+          "id": "8008fd5b695e609461b26f46",
+          "rewards": [
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "6d7f3929297a111c77b65c64",
+              "target": "91b8d21449e505e1951b3898",
+              "items": [
+                {
+                  "_id": "91b8d21449e505e1951b3898",
+                  "_tpl": "f4440dc9111b3e6b9d563441",
+                  "upd": {
+                    "StackObjectsCount": 1,
+                    "Repairable": {
+                      "Durability": 100,
+                      "MaxDurability": 100
+                    }
+                  }
+                },
+                {
+                  "_id": "3b74bc05f9ca68bd0ef4eff4",
+                  "_tpl": "80ccb0529f0c35352fff99d7",
+                  "parentId": "91b8d21449e505e1951b3898",
+                  "slotId": "mod_barrel"
+                },
+                {
+                  "_id": "e84347083dc76d8060695942",
+                  "_tpl": "66430b6f8db8a1f31af33318",
+                  "parentId": "91b8d21449e505e1951b3898",
+                  "slotId": "mod_pistol_grip"
+                },
+                {
+                  "_id": "be6ed8023f362ed5521eafd0",
+                  "_tpl": "f56b78348c1cb35a71695a0b",
+                  "parentId": "91b8d21449e505e1951b3898",
+                  "slotId": "mod_reciever"
+                },
+                {
+                  "_id": "e9e8230689941d8ca8923fe5",
+                  "_tpl": "007446f95258e567c3131e19",
+                  "parentId": "91b8d21449e505e1951b3898",
+                  "slotId": "mod_magazine"
+                },
+                {
+                  "_id": "b79f212d82fb519275c16b4a",
+                  "_tpl": "59cd39aa2b7b4a8d2d52eeb9",
+                  "parentId": "91b8d21449e505e1951b3898",
+                  "slotId": "mod_trigger"
+                },
+                {
+                  "_id": "89fd40a9e1e2cc1c7bab1d8d",
+                  "_tpl": "e97bd89f6061d98dff404073",
+                  "parentId": "91b8d21449e505e1951b3898",
+                  "slotId": "mod_hammer"
+                },
+                {
+                  "_id": "686dfe1e43576ccea8a0b48e",
+                  "_tpl": "6f5389b00d0872e483d56882",
+                  "parentId": "91b8d21449e505e1951b3898",
+                  "slotId": "mod_catch"
+                },
+                {
+                  "_id": "d4764de4111037b0880bb38c",
+                  "_tpl": "0568a595ad27e83c71b1b3ee",
+                  "parentId": "be6ed8023f362ed5521eafd0",
+                  "slotId": "mod_sight_rear"
+                },
+                {
+                  "_id": "768dd291939e36e557a4bb8e",
+                  "_tpl": "d376bd3ae0d0b02b84f1090a",
+                  "parentId": "be6ed8023f362ed5521eafd0",
+                  "slotId": "mod_sight_front"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "5935c25fb3acc3127c3d8cd9",
+              "loyaltyLevel": 1
+            }
+          ],
+          "cost": {
+            "4291737a765c5152c6247b28": 1
+          },
+          "imageUrl": "/files/battle-pass/hawks_pit_viper_card.png",
+          "bigImageUrl": "/files/battle-pass/hawks_pit_viper_big.png",
+          "location": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          }
+        },
+        {
+          "id": "3777e49d3875e04d7dbd94ad",
+          "rewards": [
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "9ffc830a1585bb4cb648173e",
+              "target": "e6f9b2823625cd6ba4a0acfa",
+              "items": [
+                {
+                  "_id": "e6f9b2823625cd6ba4a0acfa",
+                  "_tpl": "2e491a563edf99b672525063",
+                  "upd": {
+                    "StackObjectsCount": 1,
+                    "Repairable": {
+                      "Durability": 100,
+                      "MaxDurability": 100
+                    }
+                  }
+                },
+                {
+                  "_id": "7c647d894a5957fe16772476",
+                  "_tpl": "419b00d446ab400c3ee1a6c5",
+                  "parentId": "e6f9b2823625cd6ba4a0acfa",
+                  "slotId": "mod_barrel"
+                },
+                {
+                  "_id": "463591e5bb8480d20b38e1db",
+                  "_tpl": "b502a79c7363e52a278ea097",
+                  "parentId": "e6f9b2823625cd6ba4a0acfa",
+                  "slotId": "mod_pistol_grip"
+                },
+                {
+                  "_id": "5e63d6e11d5b8dae8a25aa05",
+                  "_tpl": "9155b5c584907b1493998882",
+                  "parentId": "e6f9b2823625cd6ba4a0acfa",
+                  "slotId": "mod_mount_000"
+                },
+                {
+                  "_id": "8488a48b4d9a9800826db138",
+                  "_tpl": "7211d7ec3fb4428987eeaccb",
+                  "parentId": "e6f9b2823625cd6ba4a0acfa",
+                  "slotId": "mod_mount_001"
+                },
+                {
+                  "_id": "bfc82d54f3727a80ea297737",
+                  "_tpl": "a35c79a5a0da17299ac2b53a",
+                  "parentId": "e6f9b2823625cd6ba4a0acfa",
+                  "slotId": "mod_mount_002"
+                },
+                {
+                  "_id": "4d1033be069be5b725044dcf",
+                  "_tpl": "3fe4ff943ddfac94ea5a2448",
+                  "parentId": "e6f9b2823625cd6ba4a0acfa",
+                  "slotId": "mod_mount_005"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "54cb50c76803fa8b248b4571",
+              "loyaltyLevel": 1
+            }
+          ],
+          "cost": {
+            "4291737a765c5152c6247b28": 1
+          },
+          "imageUrl": "/files/battle-pass/hawks_compound_bow_card.png",
+          "bigImageUrl": "/files/battle-pass/hawks_compound_bow_big.png",
+          "location": {
+            "x": 1,
+            "y": 0,
+            "w": 1,
+            "h": 2
+          }
+        },
+        {
+          "id": "bbcc4b5b20fa859deb1012c2",
+          "rewards": [
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [
+                "regular",
+                "pve",
+                "pvp-season"
+              ],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "24f6becf410531a769a8c93d",
+              "value": 50,
+              "type": "Tarcoin"
+            }
+          ],
+          "cost": {
+            "4291737a765c5152c6247b28": 1
+          },
+          "imageUrl": "/files/battle-pass/6a5e66fbc0e52002fd09d8ad.png",
+          "bigImageUrl": "/files/battle-pass/6a5e67f03d0e6b95910b8605.png",
+          "location": {
+            "x": 0,
+            "y": 1,
+            "w": 1,
+            "h": 1
+          }
+        },
+        {
+          "id": "3718c76ca6518566c47c0e7a",
+          "rewards": [
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "0f6fcaaee738c6d3196a8128",
+              "target": "557a566d993e1ae3338f40bf",
+              "value": 1,
+              "isEncoded": false,
+              "findInRaid": false,
+              "items": [
+                {
+                  "_id": "557a566d993e1ae3338f40bf",
+                  "_tpl": "690e360c0cbe4be08d240002",
+                  "upd": {
+                    "StackObjectsCount": 1
+                  }
+                }
+              ],
+              "isDeliverByMail": true,
+              "type": "Item"
+            }
+          ],
+          "cost": {
+            "4291737a765c5152c6247b28": 1
+          },
+          "imageUrl": "/files/battle-pass/hawks_diamond_card.png",
+          "bigImageUrl": "/files/battle-pass/hawks_diamond_big.png",
+          "location": {
+            "x": 0,
+            "y": 2,
+            "w": 1,
+            "h": 1
+          }
+        },
+        {
+          "id": "dc48d8f71e0bf95c994eb802",
+          "rewards": [
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "2fbabeea1c5b3f2f2ca7a675",
+              "target": "bdb73d78975d68ce21638322",
+              "items": [
+                {
+                  "_id": "bdb73d78975d68ce21638322",
+                  "_tpl": "bd2f187ce156ce4afb4e6c63",
+                  "upd": {
+                    "StackObjectsCount": 1,
+                    "Repairable": {
+                      "Durability": 100,
+                      "MaxDurability": 100
+                    }
+                  }
+                },
+                {
+                  "_id": "a928d6c1b35996819686bc65",
+                  "_tpl": "fba70d8f06fd6f0c472eca4b",
+                  "parentId": "bdb73d78975d68ce21638322",
+                  "slotId": "mod_barrel"
+                },
+                {
+                  "_id": "4b022faffd0c61e60428127f",
+                  "_tpl": "e4729905f64b14aeae38d456",
+                  "parentId": "bdb73d78975d68ce21638322",
+                  "slotId": "mod_pistol_grip"
+                },
+                {
+                  "_id": "c920a5de1de884950bacc9c1",
+                  "_tpl": "10594c94d66006f7a8cadbef",
+                  "parentId": "bdb73d78975d68ce21638322",
+                  "slotId": "mod_reciever"
+                },
+                {
+                  "_id": "aa06cf908e0d9521130e813b",
+                  "_tpl": "bedc46bfeb98d77b50a0b95c",
+                  "parentId": "bdb73d78975d68ce21638322",
+                  "slotId": "mod_magazine"
+                },
+                {
+                  "_id": "5cb16c8e93ad3ee84092e500",
+                  "_tpl": "c264a5a3d0496f2dd4182090",
+                  "parentId": "bdb73d78975d68ce21638322",
+                  "slotId": "mod_trigger"
+                },
+                {
+                  "_id": "553447c4233c7a2b58063994",
+                  "_tpl": "247c5143297a8cbd4c3e9b2a",
+                  "parentId": "bdb73d78975d68ce21638322",
+                  "slotId": "mod_hammer"
+                },
+                {
+                  "_id": "ef386d8a45e02576e7ca9469",
+                  "_tpl": "6f5389b00d0872e483d56882",
+                  "parentId": "bdb73d78975d68ce21638322",
+                  "slotId": "mod_catch"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "5935c25fb3acc3127c3d8cd9",
+              "loyaltyLevel": 1
+            }
+          ],
+          "cost": {
+            "4291737a765c5152c6247b28": 1
+          },
+          "imageUrl": "/files/battle-pass/hawks_sand_viper_card.png",
+          "bigImageUrl": "/files/battle-pass/hawks_sand_viper_big.png",
+          "location": {
+            "x": 1,
+            "y": 2,
+            "w": 1,
+            "h": 1
+          }
+        }
+      ]
+    },
+    {
+      "prevPageItemsRequirement": 4,
+      "rewards": [
+        {
+          "id": "05ed15d8fcd0513ac64425fe",
+          "rewards": [
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "63b4af93b1f91396236bf069",
+              "target": "d3b6881b9467f7bb4b96c217",
+              "items": [
+                {
+                  "_id": "d3b6881b9467f7bb4b96c217",
+                  "_tpl": "e3b9c7c64cd263bdefe05461",
+                  "upd": {
+                    "StackObjectsCount": 1
+                  }
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "5c0647fdd443bc2504c2d371",
+              "loyaltyLevel": 1
+            }
+          ],
+          "cost": {
+            "4291737a765c5152c6247b28": 1
+          },
+          "imageUrl": "/files/battle-pass/hawks_stiletto_card.png",
+          "bigImageUrl": "/files/battle-pass/hawks_stiletto_big.png",
+          "location": {
+            "x": 0,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          }
+        },
+        {
+          "id": "bd0d05c7afb20c044baaa14b",
+          "rewards": [
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [
+                "regular",
+                "pve",
+                "pvp-season"
+              ],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "dfbd1c8af2388c66dd2d524f",
+              "value": 100,
+              "type": "Tarcoin"
+            }
+          ],
+          "cost": {
+            "4291737a765c5152c6247b28": 1
+          },
+          "imageUrl": "/files/battle-pass/6a5e66fbc0e52002fd09d8ad.png",
+          "bigImageUrl": "/files/battle-pass/6a5e67f03d0e6b95910b8605.png",
+          "location": {
+            "x": 1,
+            "y": 0,
+            "w": 1,
+            "h": 1
+          }
+        },
+        {
+          "id": "fd5bb0c5851fa921a36add01",
+          "rewards": [
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "55e1e2282b593ec0ee44c542",
+              "target": "c086ae5eef04cee1c35e3b40",
+              "value": 1,
+              "isEncoded": false,
+              "findInRaid": false,
+              "items": [
+                {
+                  "_id": "c086ae5eef04cee1c35e3b40",
+                  "_tpl": "690e360c0cbe4be08d240001",
+                  "upd": {
+                    "StackObjectsCount": 1
+                  }
+                }
+              ],
+              "isDeliverByMail": true,
+              "type": "Item"
+            }
+          ],
+          "cost": {
+            "4291737a765c5152c6247b28": 1
+          },
+          "imageUrl": "/files/battle-pass/hawks_gold_bar_card.png",
+          "bigImageUrl": "/files/battle-pass/hawks_gold_bar_big.png",
+          "location": {
+            "x": 0,
+            "y": 1,
+            "w": 1,
+            "h": 1
+          }
+        },
+        {
+          "id": "d8a4590e93e9fe7334c1a3e6",
+          "rewards": [
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "e7ab5a16cce745d104f69ea6",
+              "target": "256a2cbc0a3fd99cabd580ad",
+              "items": [
+                {
+                  "_id": "256a2cbc0a3fd99cabd580ad",
+                  "_tpl": "9464f4be771e9f2b7c1076af",
+                  "upd": {
+                    "StackObjectsCount": 1,
+                    "Repairable": {
+                      "Durability": 100,
+                      "MaxDurability": 100
+                    }
+                  }
+                },
+                {
+                  "_id": "b74588dc564dbbdc3665995a",
+                  "_tpl": "31f429a6fd7680912f206de9",
+                  "parentId": "256a2cbc0a3fd99cabd580ad",
+                  "slotId": "mod_barrel"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "5c0647fdd443bc2504c2d371",
+              "loyaltyLevel": 1
+            }
+          ],
+          "cost": {
+            "4291737a765c5152c6247b28": 1
+          },
+          "imageUrl": "/files/battle-pass/hawks_contender_card.png",
+          "bigImageUrl": "/files/battle-pass/hawks_contender_big.png",
+          "location": {
+            "x": 1,
+            "y": 1,
+            "w": 1,
+            "h": 1
+          }
+        },
+        {
+          "id": "a5042ff8f23d0298befb1510",
+          "rewards": [
+            {
+              "unknown": false,
+              "availableInGameEditions": [],
+              "gameMode": [],
+              "illustrationConfig": {
+                "image": "",
+                "bigImage": "",
+                "isBigImage": false
+              },
+              "isHidden": false,
+              "isImportant": false,
+              "id": "120a54eda0179061ed680a1e",
+              "target": "8a9fc93c0ddb5409b086de0e",
+              "items": [
+                {
+                  "_id": "8a9fc93c0ddb5409b086de0e",
+                  "_tpl": "77190ad86c46cd57cb940226",
+                  "upd": {
+                    "StackObjectsCount": 1,
+                    "Repairable": {
+                      "Durability": 100,
+                      "MaxDurability": 100
+                    }
+                  }
+                },
+                {
+                  "_id": "0bff46a484717f58d24390f0",
+                  "_tpl": "75e80de34dc93c6eedd119aa",
+                  "parentId": "8a9fc93c0ddb5409b086de0e",
+                  "slotId": "mod_barrel"
+                },
+                {
+                  "_id": "38b3d165d952aa7214964911",
+                  "_tpl": "f191ba9a6e0de582796758a7",
+                  "parentId": "8a9fc93c0ddb5409b086de0e",
+                  "slotId": "mod_magazine"
+                },
+                {
+                  "_id": "5c03ab46ea245ae7d1ef6315",
+                  "_tpl": "ebf53c4808d9a85fbc296923",
+                  "parentId": "8a9fc93c0ddb5409b086de0e",
+                  "slotId": "mod_pistol_grip"
+                },
+                {
+                  "_id": "7fc238272b6adb4330808553",
+                  "_tpl": "6a6c2150d46e60bc37f3feb0",
+                  "parentId": "8a9fc93c0ddb5409b086de0e",
+                  "slotId": "mod_sight_rear"
+                },
+                {
+                  "_id": "cbe086aa9499ae34dc9547dd",
+                  "_tpl": "8f12758238e05bf9c4813a10",
+                  "parentId": "8a9fc93c0ddb5409b086de0e",
+                  "slotId": "mod_sight_front"
+                }
+              ],
+              "type": "AssortmentUnlock",
+              "traderId": "58330581ace78e27b8b10cee",
+              "loyaltyLevel": 1
+            }
+          ],
+          "cost": {
+            "4291737a765c5152c6247b28": 1
+          },
+          "imageUrl": "/files/battle-pass/hawks_qbz95_card.png",
+          "bigImageUrl": "/files/battle-pass/hawks_qbz95_big.png",
+          "location": {
+            "x": 0,
+            "y": 2,
+            "w": 2,
+            "h": 1
+          }
+        }
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "id": "4291737a765c5152c6247b28",
+      "imageUrl": "/files/documents/hawks_continental.png",
+      "unavailableImageUrl": "/files/documents/hawks_continental.png",
+      "itemId": "b464a2bb4c95bb015824f620"
+    }
+  ],
+  "documentLimits": {
+    "resetHours": 23,
+    "limitsByGameMode": [
+      {
+        "gameMode": "regular",
+        "totalLimit": 25
+      },
+      {
+        "gameMode": "pve",
+        "totalLimit": 15
+      },
+      {
+        "gameMode": "pvp-season",
+        "totalLimit": 40
+      }
+    ]
+  }
+}

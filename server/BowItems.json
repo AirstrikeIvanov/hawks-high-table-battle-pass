@@ -1,0 +1,3385 @@
+{
+  "bow": {
+    "_id": "2e491a563edf99b672525063",
+    "_parent": "5447bedf4bdc2d87278b4568",
+    "_name": "hawks_delta_bow",
+    "_proto": "5580223e4bdc2d1c128b457f",
+    "_type": "Item",
+    "_props": {
+      "Chambers": [
+        {
+          "_id": "8404ef1e17b01d0014e403ef",
+          "_parent": "2e491a563edf99b672525063",
+          "_name": "patron_in_weapon_000",
+          "_required": false,
+          "_proto": "55d4af244bdc2d962f8b4571",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "553d91e681e6ea9fee9bb4af",
+                  "6e4928d8e4406f2a1e081947",
+                  "1f21e532c97b7fa736c5c7d3",
+                  "13ba8dd6c4b1e4e866713631",
+                  "71ef30ecc34ce2fd73c6c573"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "Grids": [],
+      "Slots": [
+        {
+          "_id": "d2bfdc258e6be19b940f8631",
+          "_parent": "2e491a563edf99b672525063",
+          "_name": "mod_barrel",
+          "_required": true,
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "419b00d446ab400c3ee1a6c5",
+                  "3c596ef5f15622271f563270",
+                  "58f90722ae4ff788915094c1"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "_id": "19f19735affcd1e0a5896e0d",
+          "_parent": "2e491a563edf99b672525063",
+          "_name": "mod_pistol_grip",
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "b502a79c7363e52a278ea097",
+                  "3513f3ef9246e3bd8e59d888",
+                  "01149d7d1f6a5b9da8e7855f"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "_id": "45eea3391cf605eed79415a9",
+          "_parent": "2e491a563edf99b672525063",
+          "_name": "mod_mount_000",
+          "_required": true,
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "9155b5c584907b1493998882",
+                  "d946989c03b153ccd123b9f1"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "_id": "38a93c8443ffc93d81df5e50",
+          "_parent": "2e491a563edf99b672525063",
+          "_name": "mod_mount_001",
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "7211d7ec3fb4428987eeaccb",
+                  "7b81d542c7ae93c879e3d742",
+                  "55d000d740977c79b7858f7c"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "_id": "0b0a01cef3472bab92076a40",
+          "_parent": "2e491a563edf99b672525063",
+          "_name": "mod_mount_002",
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "a35c79a5a0da17299ac2b53a",
+                  "3333ab7f6e37ea3c44b783f6"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "_id": "99103e4836bdafeaadbba29b",
+          "_parent": "2e491a563edf99b672525063",
+          "_name": "mod_mount_003",
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "24a4c09f6631c6c03530a220",
+                  "e940b43e179d548052c449e2"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "_id": "50886e00c11bf501bd81006b",
+          "_parent": "2e491a563edf99b672525063",
+          "_name": "mod_mount_004",
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "37fed1666c7f15f60f06ee01"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "_id": "e29f621ecdbc058814762e47",
+          "_parent": "2e491a563edf99b672525063",
+          "_name": "mod_mount_005",
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "3fe4ff943ddfac94ea5a2448",
+                  "95879bac483f82b37d35c80b",
+                  "da2665e24fe14ba0034338c0",
+                  "7683c2d9aac854024e1f0b1f"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "_id": "23a8bb640e66b617238dbffe",
+          "_parent": "2e491a563edf99b672525063",
+          "_name": "mod_magazine",
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "53e1102880c1ff94caf4d74e"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "AnimationVariantsNumber": 0,
+      "BackgroundColor": "black",
+      "CanRequireOnRagfair": false,
+      "CanSellOnRagfair": false,
+      "ConflictingItems": [],
+      "Description": "Compound bow",
+      "DiscardLimit": -1,
+      "DiscardingBlock": false,
+      "ExamineExperience": 6,
+      "ExamineTime": 1,
+      "ExaminedByDefault": true,
+      "ExtraSizeDown": 0,
+      "ExtraSizeForceAdd": false,
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "Height": 5,
+      "HideEntrails": false,
+      "InsuranceDisabled": false,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsLockedafterEquip": false,
+      "IsNotDeletableFromQuestStashAfterQuestComplete": false,
+      "IsSecretExitRequirement": false,
+      "IsSpecialSlotOnly": false,
+      "IsUnbuyable": false,
+      "IsUndiscardable": false,
+      "IsUngivable": false,
+      "IsUnremovable": false,
+      "IsUnsaleable": false,
+      "ItemSound": "weap_rifle",
+      "LeftHandItem": false,
+      "LootExperience": 10,
+      "MergesWithChildren": true,
+      "Name": "Compound bow",
+      "NotShownInSlot": false,
+      "Prefab": {
+        "path": "hawks_delta_bow_container.bundle",
+        "rcid": ""
+      },
+      "QuestItem": false,
+      "QuestStashMaxCount": 0,
+      "RagFairCommissionModifier": 1,
+      "RagfairLevelToTrade": 0,
+      "RarityPvE": "Common",
+      "RepairCost": 60,
+      "RepairSpeed": 2,
+      "ShortName": "Compound bow",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "Unlootable": false,
+      "UnlootableFromSide": [],
+      "UnlootableFromSlot": "FirstPrimaryWeapon",
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "Weight": 1.03,
+      "Width": 2,
+      "CanPutIntoDuringTheRaid": true,
+      "CantRemoveFromSlotsDuringRaid": [],
+      "ForbidMissingVitalParts": false,
+      "ForbidNonEmptyContainers": false,
+      "AdjustCollimatorsToTrajectory": false,
+      "AimPlane": 0,
+      "AimSensitivity": 0.65,
+      "AllowFeed": false,
+      "AllowJam": false,
+      "AllowMisfire": true,
+      "AllowOverheat": true,
+      "AllowSlide": false,
+      "AudioSettings": {
+        "IndoorConfig": {
+          "MaxDistance": 200,
+          "Volume": 1
+        },
+        "OutdoorConfig": {
+          "MaxDistance": 600,
+          "Volume": 1
+        },
+        "IndoorSilencedConfig": {
+          "MaxDistance": 120,
+          "Volume": 1
+        },
+        "OutdoorSilencedConfig": {
+          "MaxDistance": 300,
+          "Volume": 1
+        }
+      },
+      "BaseMalfunctionChance": 0.21505,
+      "BoltAction": false,
+      "BurstShotsCount": 3,
+      "CameraSnap": 2.2,
+      "CameraToWeaponAngleSpeedRange": {
+        "x": 0.1,
+        "y": 0.24,
+        "z": 0
+      },
+      "CameraToWeaponAngleStep": 0.1,
+      "CanQueueSecondShot": true,
+      "CanUnloadAmmoByPlayer": true,
+      "CenterOfImpact": 0.027,
+      "CompactHandling": false,
+      "CoolFactorGun": 5.76,
+      "CoolFactorGunMods": 1.02,
+      "DeviationCurve": 2.5,
+      "DeviationMax": 10,
+      "DoubleActionAccuracyPenalty": 1.5,
+      "Durability": 100,
+      "DurabilityBurnRatio": 1,
+      "Ergonomics": 48,
+      "Foldable": false,
+      "FoldedSlot": "",
+      "HeatFactorByShot": 11.62,
+      "HeatFactorGun": 0.99,
+      "HipAccuracyRestorationDelay": 0.2,
+      "HipAccuracyRestorationSpeed": 7,
+      "HipInnaccuracyGain": 0.16,
+      "IronSightRange": 25,
+      "IsBeltMachineGun": false,
+      "IsFlareGun": false,
+      "IsGrenadeLauncher": false,
+      "IsMountable": true,
+      "IsOneoff": false,
+      "IsStationaryWeapon": false,
+      "ManualBoltCatch": false,
+      "MaxDurability": 100,
+      "MaxRepairDegradation": 0.04,
+      "MaxRepairKitDegradation": 0.035,
+      "MetascoreGroup": "Firepower",
+      "MinRepairDegradation": 0,
+      "MinRepairKitDegradation": 0,
+      "MountCameraSnapMultiplier": 3,
+      "MountHorizontalRecoilMultiplier": 0.6,
+      "MountReturnSpeedHandMultiplier": 1,
+      "MountVerticalRecoilMultiplier": 0.85,
+      "MountingHorizontalOutOfBreathMultiplier": 0.4,
+      "MountingPosition": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "MountingVerticalOutOfBreathMultiplier": 0.8,
+      "MustBoltBeOpennedForExternalReload": false,
+      "MustBoltBeOpennedForInternalReload": false,
+      "NoFiremodeOnBoltcatch": false,
+      "OperatingResource": 10000,
+      "PostRecoilHorizontalRangeHandRotation": {
+        "x": -0.7,
+        "y": 0.7,
+        "z": 0
+      },
+      "PostRecoilVerticalRangeHandRotation": {
+        "x": -1.3,
+        "y": 0,
+        "z": 0
+      },
+      "ProgressRecoilAngleOnStable": {
+        "x": 0,
+        "y": 30,
+        "z": 0
+      },
+      "RecoilAngle": 90,
+      "RecoilCamera": 0.06,
+      "RecoilCategoryMultiplierHandRotation": 0.19,
+      "RecoilCenter": {
+        "x": 0,
+        "y": -0.31,
+        "z": 0
+      },
+      "RecoilDampingHandRotation": 0.85,
+      "RecoilForceBack": 19,
+      "RecoilForceUp": 12,
+      "RecoilPosZMult": 1,
+      "RecoilReturnPathDampingHandRotation": 0.52,
+      "RecoilReturnPathOffsetHandRotation": 0.01,
+      "RecoilReturnSpeedHandRotation": 2.1,
+      "RecoilStableAngleIncreaseStep": 2.5,
+      "RecoilStableIndexShot": 3,
+      "RecolDispersion": 22,
+      "ReloadMode": "OnlyBarrel",
+      "RepairComplexity": 0,
+      "ResetAfterShot": false,
+      "Retractable": false,
+      "RotationCenter": {
+        "x": 0,
+        "y": -0.15,
+        "z": 0
+      },
+      "RotationCenterNoStock": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "ShotsGroupSettings": [
+        {
+          "EndShotIndex": 99,
+          "ShotRecoilPositionStrength": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "ShotRecoilRadianRange": {
+            "x": -20,
+            "y": 20,
+            "z": 0
+          },
+          "ShotRecoilRotationStrength": {
+            "x": 0,
+            "y": 2,
+            "z": 0
+          },
+          "StartShotIndex": 4
+        }
+      ],
+      "SightingRange": 100,
+      "SingleFireRate": 450,
+      "SizeReduceRight": 0,
+      "TacticalReloadFixation": 0.95,
+      "TacticalReloadStiffnes": {
+        "x": 0.95,
+        "y": 0.33,
+        "z": 0.95
+      },
+      "UseAltMountBone": false,
+      "Velocity": 0,
+      "WeaponAimSettings": {
+        "Enable": true,
+        "InSpeedMultiplier": 1.2,
+        "OutSpeedMultiplier": 1.2,
+        "ValuesIn": [
+          {
+            "Enable": true,
+            "Target": "WeaponRotation",
+            "Process": {
+              "ComponentType": "Y",
+              "CurveTimeMultiply": 1.17823243,
+              "CurveValueMultiply": 0.9,
+              "TransformationCurve": {
+                "Keys": [
+                  {
+                    "time": 0,
+                    "value": 0,
+                    "inTangent": -45.65771,
+                    "outTangent": -45.65771
+                  },
+                  {
+                    "time": 0.182621285,
+                    "value": -5.458941,
+                    "inTangent": 0,
+                    "outTangent": 0
+                  },
+                  {
+                    "time": 0.438661933,
+                    "value": 0.493145,
+                    "inTangent": 12.662178,
+                    "outTangent": 12.662178
+                  },
+                  {
+                    "time": 0.646857262,
+                    "value": -0.423787236,
+                    "inTangent": -2.09781384,
+                    "outTangent": -2.09781384
+                  },
+                  {
+                    "time": 0.7884654,
+                    "value": 0.116137147,
+                    "inTangent": 1.64734387,
+                    "outTangent": 1.64734387
+                  },
+                  {
+                    "time": 0.912562549,
+                    "value": 0.00154807232,
+                    "inTangent": -0.399133116,
+                    "outTangent": -0.399133116
+                  },
+                  {
+                    "time": 1,
+                    "value": 0,
+                    "inTangent": 0,
+                    "outTangent": 0
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "Enable": true,
+            "Target": "CameraRotation",
+            "Process": {
+              "ComponentType": "Z",
+              "CurveTimeMultiply": 1.17823243,
+              "CurveValueMultiply": 0.6,
+              "TransformationCurve": {
+                "Keys": [
+                  {
+                    "time": 0,
+                    "value": 0,
+                    "inTangent": 0,
+                    "outTangent": 0
+                  },
+                  {
+                    "time": 0.224359,
+                    "value": -0.0141991377,
+                    "inTangent": 0,
+                    "outTangent": 0
+                  },
+                  {
+                    "time": 0.44874382,
+                    "value": 0.1338749,
+                    "inTangent": 0.0505164042,
+                    "outTangent": 0.0505164042
+                  },
+                  {
+                    "time": 0.55862,
+                    "value": -0.65397,
+                    "inTangent": -0.0395019837,
+                    "outTangent": -0.0395019837
+                  },
+                  {
+                    "time": 0.713108063,
+                    "value": 0.4485805,
+                    "inTangent": -0.222413734,
+                    "outTangent": -0.222413734
+                  },
+                  {
+                    "time": 0.871717334,
+                    "value": -0.155875266,
+                    "inTangent": -0.354983717,
+                    "outTangent": -0.354983717
+                  },
+                  {
+                    "time": 1,
+                    "value": 0,
+                    "inTangent": 0,
+                    "outTangent": 0
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "Enable": true,
+            "Target": "WeaponPosition",
+            "Process": {
+              "ComponentType": "Y",
+              "CurveTimeMultiply": 1.17823243,
+              "CurveValueMultiply": 0.011,
+              "TransformationCurve": {
+                "Keys": [
+                  {
+                    "time": 0,
+                    "value": 0,
+                    "inTangent": 19.9286022,
+                    "outTangent": 19.9286022
+                  },
+                  {
+                    "time": 0.185608238,
+                    "value": 4.052616,
+                    "inTangent": 1.32638454,
+                    "outTangent": 1.32638454
+                  },
+                  {
+                    "time": 0.5430052,
+                    "value": -1.3025341,
+                    "inTangent": -0.261309981,
+                    "outTangent": -0.261309981
+                  },
+                  {
+                    "time": 0.722389042,
+                    "value": 0.0364561081,
+                    "inTangent": 1.17206132,
+                    "outTangent": 1.17206132
+                  },
+                  {
+                    "time": 0.8611376,
+                    "value": -0.154872417,
+                    "inTangent": -0.5332806,
+                    "outTangent": -0.5332806
+                  },
+                  {
+                    "time": 0.971783936,
+                    "value": -0.00876756,
+                    "inTangent": 0.381214023,
+                    "outTangent": 0.381214023
+                  },
+                  {
+                    "time": 1,
+                    "value": 0,
+                    "inTangent": 0,
+                    "outTangent": 0
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "Enable": true,
+            "Target": "WeaponPosition",
+            "Process": {
+              "ComponentType": "Z",
+              "CurveTimeMultiply": 1.17823243,
+              "CurveValueMultiply": 0.01,
+              "TransformationCurve": {
+                "Keys": [
+                  {
+                    "time": 0,
+                    "value": 0,
+                    "inTangent": 0.714116633,
+                    "outTangent": 0.714116633
+                  },
+                  {
+                    "time": 0.194350719,
+                    "value": 0.222313255,
+                    "inTangent": 0.0338661335,
+                    "outTangent": 0.0338661335
+                  },
+                  {
+                    "time": 0.578311861,
+                    "value": -0.0920003355,
+                    "inTangent": 0.0906705558,
+                    "outTangent": 0.0906705558
+                  },
+                  {
+                    "time": 0.804979861,
+                    "value": 0.0278213024,
+                    "inTangent": -0.08216339,
+                    "outTangent": -0.08216339
+                  },
+                  {
+                    "time": 0.9254989,
+                    "value": -0.002296797,
+                    "inTangent": 0.0509902,
+                    "outTangent": 0.0509902
+                  },
+                  {
+                    "time": 1,
+                    "value": 0,
+                    "inTangent": 0,
+                    "outTangent": 0
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "Enable": true,
+            "Target": "WeaponRotation",
+            "Process": {
+              "ComponentType": "X",
+              "CurveTimeMultiply": 1.17823243,
+              "CurveValueMultiply": 1,
+              "TransformationCurve": {
+                "Keys": [
+                  {
+                    "time": 0,
+                    "value": 0,
+                    "inTangent": 31.688652,
+                    "outTangent": 31.688652
+                  },
+                  {
+                    "time": 0.184813067,
+                    "value": 3.24307466,
+                    "inTangent": 2.04860616,
+                    "outTangent": 2.04860616
+                  },
+                  {
+                    "time": 0.23531954,
+                    "value": 3.26344085,
+                    "inTangent": -2.00547147,
+                    "outTangent": -2.00547147
+                  },
+                  {
+                    "time": 0.583491,
+                    "value": -0.168893814,
+                    "inTangent": -0.222413734,
+                    "outTangent": -0.222413734
+                  },
+                  {
+                    "time": 0.750457,
+                    "value": 0.0429691225,
+                    "inTangent": 0.3595771,
+                    "outTangent": 0.3595771
+                  },
+                  {
+                    "time": 0.877593756,
+                    "value": -0.00434474461,
+                    "inTangent": -0.3374718,
+                    "outTangent": -0.3374718
+                  },
+                  {
+                    "time": 1,
+                    "value": 0,
+                    "inTangent": 0,
+                    "outTangent": 0
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "Enable": true,
+            "Target": "WeaponRotation",
+            "Process": {
+              "ComponentType": "Z",
+              "CurveTimeMultiply": 1.17823243,
+              "CurveValueMultiply": 1,
+              "TransformationCurve": {
+                "Keys": [
+                  {
+                    "time": 0,
+                    "value": 0,
+                    "inTangent": 5.662732,
+                    "outTangent": 5.662732
+                  },
+                  {
+                    "time": 0.1449614,
+                    "value": 0.7082162,
+                    "inTangent": 0.121393338,
+                    "outTangent": 0.121393338
+                  },
+                  {
+                    "time": 0.4818675,
+                    "value": -0.0548267365,
+                    "inTangent": -0.222413734,
+                    "outTangent": -0.222413734
+                  },
+                  {
+                    "time": 0.620319068,
+                    "value": 0.01451318,
+                    "inTangent": 0.0105856545,
+                    "outTangent": 0.0105856545
+                  },
+                  {
+                    "time": 0.734500647,
+                    "value": -0.0458765924,
+                    "inTangent": -0.36857003,
+                    "outTangent": -0.36857003
+                  },
+                  {
+                    "time": 0.865754545,
+                    "value": -0.00453249458,
+                    "inTangent": 0.321757436,
+                    "outTangent": 0.321757436
+                  },
+                  {
+                    "time": 1,
+                    "value": 0,
+                    "inTangent": 0,
+                    "outTangent": 0
+                  }
+                ]
+              }
+            }
+          }
+        ],
+        "ValuesOut": [
+          {
+            "Enable": true,
+            "Target": "CameraRotation",
+            "Process": {
+              "ComponentType": "Z",
+              "CurveTimeMultiply": 1.17823243,
+              "CurveValueMultiply": 0.3,
+              "TransformationCurve": {
+                "Keys": [
+                  {
+                    "time": 0,
+                    "value": 0,
+                    "inTangent": 0,
+                    "outTangent": 0
+                  },
+                  {
+                    "time": 0.133516476,
+                    "value": -1.64945507,
+                    "inTangent": -5.90495825,
+                    "outTangent": -5.90495825
+                  },
+                  {
+                    "time": 0.204385474,
+                    "value": -1.707991,
+                    "inTangent": 5.50519228,
+                    "outTangent": 5.50519228
+                  },
+                  {
+                    "time": 0.425062984,
+                    "value": 1.1908288,
+                    "inTangent": -0.0395019837,
+                    "outTangent": -0.0395019837
+                  },
+                  {
+                    "time": 0.5627521,
+                    "value": -0.5459378,
+                    "inTangent": -2.87021327,
+                    "outTangent": -2.87021327
+                  },
+                  {
+                    "time": 0.708753169,
+                    "value": 0.643647134,
+                    "inTangent": -0.354983717,
+                    "outTangent": -0.354983717
+                  },
+                  {
+                    "time": 0.822384059,
+                    "value": -0.178144455,
+                    "inTangent": -0.261309981,
+                    "outTangent": -0.261309981
+                  },
+                  {
+                    "time": 0.916736245,
+                    "value": 0.0065830145,
+                    "inTangent": 0.5529895,
+                    "outTangent": 0.5529895
+                  },
+                  {
+                    "time": 1,
+                    "value": 0,
+                    "inTangent": 0,
+                    "outTangent": 0
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "Enable": true,
+            "Target": "CameraRotation",
+            "Process": {
+              "ComponentType": "X",
+              "CurveTimeMultiply": 1.17823243,
+              "CurveValueMultiply": 0.15,
+              "TransformationCurve": {
+                "Keys": [
+                  {
+                    "time": 0,
+                    "value": 0,
+                    "inTangent": 0,
+                    "outTangent": 0
+                  },
+                  {
+                    "time": 0.20868127,
+                    "value": 0.48460865,
+                    "inTangent": 0,
+                    "outTangent": 0
+                  },
+                  {
+                    "time": 0.410560668,
+                    "value": -0.7410636,
+                    "inTangent": -0.0395019837,
+                    "outTangent": -0.0395019837
+                  },
+                  {
+                    "time": 0.603234,
+                    "value": 0.42310977,
+                    "inTangent": -0.222413734,
+                    "outTangent": -0.222413734
+                  },
+                  {
+                    "time": 0.802998662,
+                    "value": -0.166713089,
+                    "inTangent": -0.261309981,
+                    "outTangent": -0.261309981
+                  },
+                  {
+                    "time": 1,
+                    "value": 0,
+                    "inTangent": 0,
+                    "outTangent": 0
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "Enable": true,
+            "Target": "WeaponPosition",
+            "Process": {
+              "ComponentType": "Y",
+              "CurveTimeMultiply": 1.17823243,
+              "CurveValueMultiply": 0.011,
+              "TransformationCurve": {
+                "Keys": [
+                  {
+                    "time": 0,
+                    "value": 0,
+                    "inTangent": -7.25713634,
+                    "outTangent": -7.25713634
+                  },
+                  {
+                    "time": 0.249538034,
+                    "value": -1.71753287,
+                    "inTangent": -2.02321362,
+                    "outTangent": -2.02321362
+                  },
+                  {
+                    "time": 0.313426852,
+                    "value": -1.64866519,
+                    "inTangent": 4.318378,
+                    "outTangent": 4.318378
+                  },
+                  {
+                    "time": 0.6149657,
+                    "value": 0.5026684,
+                    "inTangent": -0.261309981,
+                    "outTangent": -0.261309981
+                  },
+                  {
+                    "time": 0.8033827,
+                    "value": -0.111683846,
+                    "inTangent": -0.6895811,
+                    "outTangent": -0.6895811
+                  },
+                  {
+                    "time": 0.9359145,
+                    "value": -0.004777232,
+                    "inTangent": 0.5156615,
+                    "outTangent": 0.5156615
+                  },
+                  {
+                    "time": 1,
+                    "value": 0,
+                    "inTangent": 0,
+                    "outTangent": 0
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "Enable": true,
+            "Target": "WeaponRotation",
+            "Process": {
+              "ComponentType": "Y",
+              "CurveTimeMultiply": 1.17823243,
+              "CurveValueMultiply": 1,
+              "TransformationCurve": {
+                "Keys": [
+                  {
+                    "time": 0,
+                    "value": 0,
+                    "inTangent": -47.89668,
+                    "outTangent": -47.89668
+                  },
+                  {
+                    "time": 0.187878132,
+                    "value": -8.292811,
+                    "inTangent": 0,
+                    "outTangent": 0
+                  },
+                  {
+                    "time": 0.41203478,
+                    "value": 0.9328692,
+                    "inTangent": 8.68294,
+                    "outTangent": 8.68294
+                  },
+                  {
+                    "time": 0.588833451,
+                    "value": -0.917991638,
+                    "inTangent": -2.38659978,
+                    "outTangent": -2.38659978
+                  },
+                  {
+                    "time": 0.74779886,
+                    "value": 0.6756032,
+                    "inTangent": 1.94814026,
+                    "outTangent": 1.94814026
+                  },
+                  {
+                    "time": 0.901404,
+                    "value": -0.111294925,
+                    "inTangent": -0.6128891,
+                    "outTangent": -0.6128891
+                  },
+                  {
+                    "time": 1,
+                    "value": 0,
+                    "inTangent": 0,
+                    "outTangent": 0
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "Enable": true,
+            "Target": "WeaponRotation",
+            "Process": {
+              "ComponentType": "Z",
+              "CurveTimeMultiply": 1.17823243,
+              "CurveValueMultiply": 1,
+              "TransformationCurve": {
+                "Keys": [
+                  {
+                    "time": 0,
+                    "value": 0,
+                    "inTangent": 0,
+                    "outTangent": 0
+                  },
+                  {
+                    "time": 0.08780573,
+                    "value": 0.595922232,
+                    "inTangent": 0,
+                    "outTangent": 0
+                  },
+                  {
+                    "time": 0.330368966,
+                    "value": -1.037374,
+                    "inTangent": -1.2165612,
+                    "outTangent": -1.2165612
+                  },
+                  {
+                    "time": 0.5674729,
+                    "value": 0.00457960367,
+                    "inTangent": -0.0238202233,
+                    "outTangent": -0.0238202233
+                  },
+                  {
+                    "time": 0.6832995,
+                    "value": 0,
+                    "inTangent": 0,
+                    "outTangent": 0
+                  },
+                  {
+                    "time": 1,
+                    "value": 0,
+                    "inTangent": 0,
+                    "outTangent": 0
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "Enable": true,
+            "Target": "WeaponPosition",
+            "Process": {
+              "ComponentType": "Z",
+              "CurveTimeMultiply": 1.17823243,
+              "CurveValueMultiply": 0.015,
+              "TransformationCurve": {
+                "Keys": [
+                  {
+                    "time": 0,
+                    "value": 0,
+                    "inTangent": -4.284643,
+                    "outTangent": -4.284643
+                  },
+                  {
+                    "time": 0.176550552,
+                    "value": -0.450672626,
+                    "inTangent": 0,
+                    "outTangent": 0
+                  },
+                  {
+                    "time": 0.5154904,
+                    "value": 0.06698632,
+                    "inTangent": 0.119764924,
+                    "outTangent": 0.119764924
+                  },
+                  {
+                    "time": 0.7104919,
+                    "value": -0.0383321345,
+                    "inTangent": 0.06352,
+                    "outTangent": 0.06352
+                  },
+                  {
+                    "time": 0.806895852,
+                    "value": -0.0121950507,
+                    "inTangent": 0.321234524,
+                    "outTangent": 0.321234524
+                  },
+                  {
+                    "time": 1,
+                    "value": 0,
+                    "inTangent": 0,
+                    "outTangent": 0
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "Enable": true,
+            "Target": "WeaponRotation",
+            "Process": {
+              "ComponentType": "X",
+              "CurveTimeMultiply": 1.17823243,
+              "CurveValueMultiply": 1,
+              "TransformationCurve": {
+                "Keys": [
+                  {
+                    "time": 0,
+                    "value": 0,
+                    "inTangent": -12.6848421,
+                    "outTangent": -12.6848421
+                  },
+                  {
+                    "time": 0.0625846758,
+                    "value": -0.626580834,
+                    "inTangent": -7.27724934,
+                    "outTangent": -7.27724934
+                  },
+                  {
+                    "time": 0.349051237,
+                    "value": 1.64185143,
+                    "inTangent": 1.25743544,
+                    "outTangent": 1.25743544
+                  },
+                  {
+                    "time": 0.6171379,
+                    "value": -0.200654387,
+                    "inTangent": -0.06051877,
+                    "outTangent": -0.06051877
+                  },
+                  {
+                    "time": 0.756105065,
+                    "value": 0.02378992,
+                    "inTangent": 0.115677781,
+                    "outTangent": 0.115677781
+                  },
+                  {
+                    "time": 0.858603358,
+                    "value": -0.009373974,
+                    "inTangent": -0.159323856,
+                    "outTangent": -0.159323856
+                  },
+                  {
+                    "time": 1,
+                    "value": 0,
+                    "inTangent": 0,
+                    "outTangent": 0
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "Enable": true,
+            "Target": "WeaponRotation",
+            "Process": {
+              "ComponentType": "X",
+              "CurveTimeMultiply": 1.17823243,
+              "CurveValueMultiply": 1,
+              "TransformationCurve": {
+                "Keys": [
+                  {
+                    "time": 0,
+                    "value": 0,
+                    "inTangent": 15.2370911,
+                    "outTangent": 15.2370911
+                  },
+                  {
+                    "time": 0.534374237,
+                    "value": 0.29824698,
+                    "inTangent": -0.06051877,
+                    "outTangent": -0.06051877
+                  },
+                  {
+                    "time": 0.756105065,
+                    "value": 0.02378992,
+                    "inTangent": 0.115677781,
+                    "outTangent": 0.115677781
+                  },
+                  {
+                    "time": 0.858603358,
+                    "value": -0.009373974,
+                    "inTangent": -0.159323856,
+                    "outTangent": -0.159323856
+                  },
+                  {
+                    "time": 1,
+                    "value": 0,
+                    "inTangent": 0,
+                    "outTangent": 0
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "Enable": true,
+            "Target": "WeaponRotation",
+            "Process": {
+              "ComponentType": "Z",
+              "CurveTimeMultiply": 1.17823243,
+              "CurveValueMultiply": 1,
+              "TransformationCurve": {
+                "Keys": [
+                  {
+                    "time": 0,
+                    "value": 0,
+                    "inTangent": 0,
+                    "outTangent": 0
+                  },
+                  {
+                    "time": 0.09978366,
+                    "value": -1.80706978,
+                    "inTangent": 1.25743544,
+                    "outTangent": 1.25743544
+                  },
+                  {
+                    "time": 0.43781662,
+                    "value": 0.0311226845,
+                    "inTangent": -0.06051877,
+                    "outTangent": -0.06051877
+                  },
+                  {
+                    "time": 0.685060143,
+                    "value": -0.0153336152,
+                    "inTangent": 0.115677781,
+                    "outTangent": 0.115677781
+                  },
+                  {
+                    "time": 0.858603358,
+                    "value": -0.009373974,
+                    "inTangent": -0.159323856,
+                    "outTangent": -0.159323856
+                  },
+                  {
+                    "time": 1,
+                    "value": 0,
+                    "inTangent": 0,
+                    "outTangent": 0
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "WeaponRecoilSettings": {
+        "Enable": true,
+        "Values": [
+          {
+            "Enable": true,
+            "Target": "HandsRotation",
+            "Process": {
+              "ComponentType": "Y",
+              "CurveTimeMultiply": 1.1,
+              "CurveValueMultiply": 1,
+              "CurveAimingValueMultiply": 1,
+              "TransformationCurve": {
+                "Keys": [
+                  {
+                    "time": 0,
+                    "value": 0,
+                    "inTangent": 0,
+                    "outTangent": 0
+                  },
+                  {
+                    "time": 0.1,
+                    "value": 2,
+                    "inTangent": 0,
+                    "outTangent": 0
+                  },
+                  {
+                    "time": 0.3,
+                    "value": -0.75,
+                    "inTangent": 0,
+                    "outTangent": 0
+                  },
+                  {
+                    "time": 1,
+                    "value": 0,
+                    "inTangent": 0,
+                    "outTangent": 0
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "Enable": true,
+            "Target": "HandsPosition",
+            "Process": {
+              "ComponentType": "Y",
+              "CurveTimeMultiply": 3,
+              "CurveValueMultiply": 0.007,
+              "CurveAimingValueMultiply": 0,
+              "TransformationCurve": {
+                "Keys": [
+                  {
+                    "time": 0,
+                    "value": 0,
+                    "inTangent": 0,
+                    "outTangent": 0
+                  },
+                  {
+                    "time": 0.1,
+                    "value": 2,
+                    "inTangent": 0,
+                    "outTangent": 0
+                  },
+                  {
+                    "time": 0.3,
+                    "value": -0.75,
+                    "inTangent": 0,
+                    "outTangent": 0
+                  },
+                  {
+                    "time": 1,
+                    "value": 0,
+                    "inTangent": 0,
+                    "outTangent": 0
+                  }
+                ]
+              }
+            }
+          },
+          {
+            "Enable": true,
+            "Target": "CameraRotation",
+            "Process": {
+              "ComponentType": "Z",
+              "CurveTimeMultiply": 1,
+              "CurveValueMultiply": 0.5,
+              "CurveAimingValueMultiply": 0.4,
+              "TransformationCurve": {
+                "Keys": [
+                  {
+                    "time": 0,
+                    "value": 0,
+                    "inTangent": 0,
+                    "outTangent": 0
+                  },
+                  {
+                    "time": 0.1,
+                    "value": 2,
+                    "inTangent": 0,
+                    "outTangent": 0
+                  },
+                  {
+                    "time": 0.3,
+                    "value": -0.75,
+                    "inTangent": 0,
+                    "outTangent": 0
+                  },
+                  {
+                    "time": 1,
+                    "value": 0,
+                    "inTangent": 0,
+                    "outTangent": 0
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "WithAnimatorAiming": false,
+      "ammoCaliber": "CaliberArrow",
+      "bEffDist": 100,
+      "bFirerate": 10,
+      "bHearDist": 80,
+      "blockLeftStance": false,
+      "chamberAmmoCount": 1,
+      "defAmmo": "553d91e681e6ea9fee9bb4af",
+      "defMagType": "5448bc234bdc2d3c308b4569",
+      "durabSpawnMax": 75,
+      "durabSpawnMin": 50,
+      "isBoltCatch": false,
+      "isChamberLoad": true,
+      "isFastReload": false,
+      "shotgunDispersion": 0,
+      "weapClass": "specialWeapon",
+      "weapFireType": [
+        "single"
+      ],
+      "weapUseType": "primary"
+    }
+  },
+  "limbs": {
+    "_id": "419b00d446ab400c3ee1a6c5",
+    "_parent": "555ef6e44bdc2de9068b457e",
+    "_name": "hawks_delta_limbs",
+    "_proto": "55d449444bdc2d962f8b456d",
+    "_type": "Item",
+    "_props": {
+      "Grids": [],
+      "Slots": [],
+      "AnimationVariantsNumber": 0,
+      "BackgroundColor": "blue",
+      "CanRequireOnRagfair": false,
+      "CanSellOnRagfair": true,
+      "ConflictingItems": [],
+      "Description": "Compound bow limb assembly",
+      "DiscardLimit": -1,
+      "DiscardingBlock": false,
+      "ExamineExperience": 6,
+      "ExamineTime": 1,
+      "ExaminedByDefault": true,
+      "ExtraSizeDown": 0,
+      "ExtraSizeForceAdd": false,
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "Height": 5,
+      "HideEntrails": false,
+      "InsuranceDisabled": false,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsLockedafterEquip": false,
+      "IsNotDeletableFromQuestStashAfterQuestComplete": false,
+      "IsSecretExitRequirement": false,
+      "IsSpecialSlotOnly": false,
+      "IsUnbuyable": false,
+      "IsUndiscardable": false,
+      "IsUngivable": false,
+      "IsUnremovable": false,
+      "IsUnsaleable": false,
+      "ItemSound": "mod",
+      "LeftHandItem": false,
+      "LootExperience": 20,
+      "MergesWithChildren": true,
+      "Name": "Compound bow limb assembly",
+      "NotShownInSlot": false,
+      "Prefab": {
+        "path": "hawks_delta_limbs.bundle",
+        "rcid": ""
+      },
+      "QuestItem": false,
+      "QuestStashMaxCount": 0,
+      "RagFairCommissionModifier": 1,
+      "RagfairLevelToTrade": 0,
+      "RarityPvE": "Not_exist",
+      "RepairCost": 0,
+      "RepairSpeed": 0,
+      "ShortName": "Compound bow limb assembly",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "Unlootable": false,
+      "UnlootableFromSide": [],
+      "UnlootableFromSlot": "FirstPrimaryWeapon",
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "Weight": 0.46,
+      "Width": 2,
+      "CanPutIntoDuringTheRaid": true,
+      "CantRemoveFromSlotsDuringRaid": [],
+      "ForbidMissingVitalParts": false,
+      "ForbidNonEmptyContainers": false,
+      "Accuracy": 0,
+      "BlocksCollapsible": false,
+      "BlocksFolding": false,
+      "CategoryAnimationModId": 0,
+      "DoubleActionAccuracyPenaltyMult": 1,
+      "Durability": 100,
+      "EffectiveDistance": 0,
+      "Ergonomics": 0,
+      "HasShoulderContact": false,
+      "IsAnimated": true,
+      "Loudness": 0,
+      "MetascoreGroup": "Firepower",
+      "RaidModdable": false,
+      "Recoil": -15,
+      "SightingRange": 0,
+      "ToolModdable": true,
+      "UniqueAnimationModID": 0,
+      "Velocity": 0,
+      "CenterOfImpact": 0.09,
+      "CoolFactor": 0.94,
+      "DeviationCurve": 2.5,
+      "DeviationMax": 10,
+      "DurabilityBurnModificator": 1,
+      "HeatFactor": 0.9,
+      "IsSilencer": false,
+      "ShotgunDispersion": 1.3,
+      "Chambers": []
+    }
+  },
+  "power": {
+    "_id": "58f90722ae4ff788915094c1",
+    "_parent": "555ef6e44bdc2de9068b457e",
+    "_name": "hawks_delta_power",
+    "_proto": "55d449444bdc2d962f8b456d",
+    "_type": "Item",
+    "_props": {
+      "Grids": [],
+      "Slots": [],
+      "AnimationVariantsNumber": 0,
+      "BackgroundColor": "blue",
+      "CanRequireOnRagfair": false,
+      "CanSellOnRagfair": true,
+      "ConflictingItems": [],
+      "Description": "Compound bow limb assembly",
+      "DiscardLimit": -1,
+      "DiscardingBlock": false,
+      "ExamineExperience": 6,
+      "ExamineTime": 1,
+      "ExaminedByDefault": true,
+      "ExtraSizeDown": 0,
+      "ExtraSizeForceAdd": false,
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "Height": 5,
+      "HideEntrails": false,
+      "InsuranceDisabled": false,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsLockedafterEquip": false,
+      "IsNotDeletableFromQuestStashAfterQuestComplete": false,
+      "IsSecretExitRequirement": false,
+      "IsSpecialSlotOnly": false,
+      "IsUnbuyable": false,
+      "IsUndiscardable": false,
+      "IsUngivable": false,
+      "IsUnremovable": false,
+      "IsUnsaleable": false,
+      "ItemSound": "mod",
+      "LeftHandItem": false,
+      "LootExperience": 20,
+      "MergesWithChildren": true,
+      "Name": "Compound bow limb assembly",
+      "NotShownInSlot": false,
+      "Prefab": {
+        "path": "hawks_delta_power.bundle",
+        "rcid": ""
+      },
+      "QuestItem": false,
+      "QuestStashMaxCount": 0,
+      "RagFairCommissionModifier": 1,
+      "RagfairLevelToTrade": 0,
+      "RarityPvE": "Not_exist",
+      "RepairCost": 0,
+      "RepairSpeed": 0,
+      "ShortName": "Compound bow limb assembly",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "Unlootable": false,
+      "UnlootableFromSide": [],
+      "UnlootableFromSlot": "FirstPrimaryWeapon",
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "Weight": 0.54,
+      "Width": 2,
+      "CanPutIntoDuringTheRaid": true,
+      "CantRemoveFromSlotsDuringRaid": [],
+      "ForbidMissingVitalParts": false,
+      "ForbidNonEmptyContainers": false,
+      "Accuracy": 0,
+      "BlocksCollapsible": false,
+      "BlocksFolding": false,
+      "CategoryAnimationModId": 0,
+      "DoubleActionAccuracyPenaltyMult": 1,
+      "Durability": 100,
+      "EffectiveDistance": 0,
+      "Ergonomics": -6,
+      "HasShoulderContact": false,
+      "IsAnimated": true,
+      "Loudness": 0,
+      "MetascoreGroup": "Firepower",
+      "RaidModdable": false,
+      "Recoil": -15,
+      "SightingRange": 0,
+      "ToolModdable": true,
+      "UniqueAnimationModID": 0,
+      "Velocity": 25,
+      "CenterOfImpact": 0.09,
+      "CoolFactor": 0.94,
+      "DeviationCurve": 2.5,
+      "DeviationMax": 10,
+      "DurabilityBurnModificator": 1,
+      "HeatFactor": 0.9,
+      "IsSilencer": false,
+      "ShotgunDispersion": 1.3,
+      "Chambers": []
+    }
+  },
+  "dex": {
+    "_id": "3c596ef5f15622271f563270",
+    "_parent": "555ef6e44bdc2de9068b457e",
+    "_name": "hawks_delta_dex",
+    "_proto": "55d449444bdc2d962f8b456d",
+    "_type": "Item",
+    "_props": {
+      "Grids": [],
+      "Slots": [],
+      "AnimationVariantsNumber": 0,
+      "BackgroundColor": "blue",
+      "CanRequireOnRagfair": false,
+      "CanSellOnRagfair": true,
+      "ConflictingItems": [],
+      "Description": "Compound bow limb assembly",
+      "DiscardLimit": -1,
+      "DiscardingBlock": false,
+      "ExamineExperience": 6,
+      "ExamineTime": 1,
+      "ExaminedByDefault": true,
+      "ExtraSizeDown": 0,
+      "ExtraSizeForceAdd": false,
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "Height": 5,
+      "HideEntrails": false,
+      "InsuranceDisabled": false,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsLockedafterEquip": false,
+      "IsNotDeletableFromQuestStashAfterQuestComplete": false,
+      "IsSecretExitRequirement": false,
+      "IsSpecialSlotOnly": false,
+      "IsUnbuyable": false,
+      "IsUndiscardable": false,
+      "IsUngivable": false,
+      "IsUnremovable": false,
+      "IsUnsaleable": false,
+      "ItemSound": "mod",
+      "LeftHandItem": false,
+      "LootExperience": 20,
+      "MergesWithChildren": true,
+      "Name": "Compound bow limb assembly",
+      "NotShownInSlot": false,
+      "Prefab": {
+        "path": "hawks_delta_dex.bundle",
+        "rcid": ""
+      },
+      "QuestItem": false,
+      "QuestStashMaxCount": 0,
+      "RagFairCommissionModifier": 1,
+      "RagfairLevelToTrade": 0,
+      "RarityPvE": "Not_exist",
+      "RepairCost": 0,
+      "RepairSpeed": 0,
+      "ShortName": "Compound bow limb assembly",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "Unlootable": false,
+      "UnlootableFromSide": [],
+      "UnlootableFromSlot": "FirstPrimaryWeapon",
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "Weight": 0.39,
+      "Width": 2,
+      "CanPutIntoDuringTheRaid": true,
+      "CantRemoveFromSlotsDuringRaid": [],
+      "ForbidMissingVitalParts": false,
+      "ForbidNonEmptyContainers": false,
+      "Accuracy": 0,
+      "BlocksCollapsible": false,
+      "BlocksFolding": false,
+      "CategoryAnimationModId": 0,
+      "DoubleActionAccuracyPenaltyMult": 1,
+      "Durability": 100,
+      "EffectiveDistance": 0,
+      "Ergonomics": 3,
+      "HasShoulderContact": false,
+      "IsAnimated": true,
+      "Loudness": 0,
+      "MetascoreGroup": "Firepower",
+      "RaidModdable": false,
+      "Recoil": -15,
+      "SightingRange": 0,
+      "ToolModdable": true,
+      "UniqueAnimationModID": 0,
+      "Velocity": -3,
+      "CenterOfImpact": 0.09,
+      "CoolFactor": 0.94,
+      "DeviationCurve": 2.5,
+      "DeviationMax": 10,
+      "DurabilityBurnModificator": 1,
+      "HeatFactor": 0.9,
+      "IsSilencer": false,
+      "ShotgunDispersion": 1.3,
+      "Chambers": []
+    }
+  },
+  "stable": {
+    "_id": "3513f3ef9246e3bd8e59d888",
+    "_name": "hawks_delta_stable",
+    "_parent": "55818b224bdc2dde698b456f",
+    "_type": "Item",
+    "_props": {
+      "Grids": [],
+      "Slots": [],
+      "AnimationVariantsNumber": 0,
+      "BackgroundColor": "blue",
+      "CanRequireOnRagfair": false,
+      "CanSellOnRagfair": true,
+      "ConflictingItems": [],
+      "Description": "mount_keymod_strike_industries_4_inch_rail_section",
+      "DiscardLimit": -1,
+      "DiscardingBlock": false,
+      "ExamineExperience": 5,
+      "ExamineTime": 1,
+      "ExaminedByDefault": true,
+      "ExtraSizeDown": 0,
+      "ExtraSizeForceAdd": false,
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "Height": 1,
+      "HideEntrails": false,
+      "InsuranceDisabled": false,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsLockedafterEquip": false,
+      "IsNotDeletableFromQuestStashAfterQuestComplete": false,
+      "IsSecretExitRequirement": false,
+      "IsSpecialSlotOnly": false,
+      "IsUnbuyable": false,
+      "IsUndiscardable": false,
+      "IsUngivable": false,
+      "IsUnremovable": false,
+      "IsUnsaleable": false,
+      "ItemSound": "mod",
+      "LeftHandItem": false,
+      "LootExperience": 5,
+      "MergesWithChildren": true,
+      "Name": "mount_keymod_strike_industries_4_inch_rail_section",
+      "NotShownInSlot": false,
+      "Prefab": {
+        "path": "hawks_delta_stable.bundle",
+        "rcid": ""
+      },
+      "QuestItem": false,
+      "QuestStashMaxCount": 0,
+      "RagFairCommissionModifier": 1,
+      "RagfairLevelToTrade": 0,
+      "RarityPvE": "Common",
+      "RepairCost": 0,
+      "RepairSpeed": 0,
+      "ShortName": "mount_keymod_strike_industries_4_inch_rail_section",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "Unlootable": false,
+      "UnlootableFromSide": [],
+      "UnlootableFromSlot": "FirstPrimaryWeapon",
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "Weight": 0.11,
+      "Width": 1,
+      "CanPutIntoDuringTheRaid": true,
+      "CantRemoveFromSlotsDuringRaid": [],
+      "ForbidMissingVitalParts": false,
+      "ForbidNonEmptyContainers": false,
+      "Accuracy": 30,
+      "BlocksCollapsible": false,
+      "BlocksFolding": false,
+      "CategoryAnimationModId": 0,
+      "DoubleActionAccuracyPenaltyMult": 1,
+      "Durability": 100,
+      "EffectiveDistance": 0,
+      "Ergonomics": 2,
+      "HasShoulderContact": false,
+      "IsAnimated": false,
+      "Loudness": 0,
+      "MetascoreGroup": "Firepower",
+      "RaidModdable": true,
+      "Recoil": 0,
+      "SightingRange": 0,
+      "ToolModdable": true,
+      "UniqueAnimationModID": 0,
+      "Velocity": 0,
+      "CoolFactor": 1,
+      "HeatFactor": 1
+    },
+    "_proto": "55f96d6f4bdc2d5f408b4578"
+  },
+  "speed": {
+    "_id": "01149d7d1f6a5b9da8e7855f",
+    "_name": "hawks_delta_speed",
+    "_parent": "55818b224bdc2dde698b456f",
+    "_type": "Item",
+    "_props": {
+      "Grids": [],
+      "Slots": [],
+      "AnimationVariantsNumber": 0,
+      "BackgroundColor": "blue",
+      "CanRequireOnRagfair": false,
+      "CanSellOnRagfair": true,
+      "ConflictingItems": [],
+      "Description": "mount_keymod_strike_industries_4_inch_rail_section",
+      "DiscardLimit": -1,
+      "DiscardingBlock": false,
+      "ExamineExperience": 5,
+      "ExamineTime": 1,
+      "ExaminedByDefault": true,
+      "ExtraSizeDown": 0,
+      "ExtraSizeForceAdd": false,
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "Height": 1,
+      "HideEntrails": false,
+      "InsuranceDisabled": false,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsLockedafterEquip": false,
+      "IsNotDeletableFromQuestStashAfterQuestComplete": false,
+      "IsSecretExitRequirement": false,
+      "IsSpecialSlotOnly": false,
+      "IsUnbuyable": false,
+      "IsUndiscardable": false,
+      "IsUngivable": false,
+      "IsUnremovable": false,
+      "IsUnsaleable": false,
+      "ItemSound": "mod",
+      "LeftHandItem": false,
+      "LootExperience": 5,
+      "MergesWithChildren": true,
+      "Name": "mount_keymod_strike_industries_4_inch_rail_section",
+      "NotShownInSlot": false,
+      "Prefab": {
+        "path": "hawks_delta_speed.bundle",
+        "rcid": ""
+      },
+      "QuestItem": false,
+      "QuestStashMaxCount": 0,
+      "RagFairCommissionModifier": 1,
+      "RagfairLevelToTrade": 0,
+      "RarityPvE": "Common",
+      "RepairCost": 0,
+      "RepairSpeed": 0,
+      "ShortName": "mount_keymod_strike_industries_4_inch_rail_section",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "Unlootable": false,
+      "UnlootableFromSide": [],
+      "UnlootableFromSlot": "FirstPrimaryWeapon",
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "Weight": 0.064,
+      "Width": 1,
+      "CanPutIntoDuringTheRaid": true,
+      "CantRemoveFromSlotsDuringRaid": [],
+      "ForbidMissingVitalParts": false,
+      "ForbidNonEmptyContainers": false,
+      "Accuracy": 0,
+      "BlocksCollapsible": false,
+      "BlocksFolding": false,
+      "CategoryAnimationModId": 0,
+      "DoubleActionAccuracyPenaltyMult": 1,
+      "Durability": 100,
+      "EffectiveDistance": 0,
+      "Ergonomics": 12,
+      "HasShoulderContact": false,
+      "IsAnimated": false,
+      "Loudness": 0,
+      "MetascoreGroup": "Firepower",
+      "RaidModdable": true,
+      "Recoil": 0,
+      "SightingRange": 0,
+      "ToolModdable": true,
+      "UniqueAnimationModID": 0,
+      "Velocity": 0,
+      "CoolFactor": 1,
+      "HeatFactor": 1
+    },
+    "_proto": "55f96d6f4bdc2d5f408b4578"
+  },
+  "string": {
+    "_id": "9155b5c584907b1493998882",
+    "_name": "hawks_delta_string",
+    "_parent": "55818b224bdc2dde698b456f",
+    "_type": "Item",
+    "_props": {
+      "Grids": [],
+      "Slots": [],
+      "AnimationVariantsNumber": 0,
+      "BackgroundColor": "blue",
+      "CanRequireOnRagfair": false,
+      "CanSellOnRagfair": true,
+      "ConflictingItems": [],
+      "Description": "mount_keymod_strike_industries_4_inch_rail_section",
+      "DiscardLimit": -1,
+      "DiscardingBlock": false,
+      "ExamineExperience": 5,
+      "ExamineTime": 1,
+      "ExaminedByDefault": true,
+      "ExtraSizeDown": 0,
+      "ExtraSizeForceAdd": false,
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "Height": 5,
+      "HideEntrails": false,
+      "InsuranceDisabled": false,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsLockedafterEquip": false,
+      "IsNotDeletableFromQuestStashAfterQuestComplete": false,
+      "IsSecretExitRequirement": false,
+      "IsSpecialSlotOnly": false,
+      "IsUnbuyable": false,
+      "IsUndiscardable": false,
+      "IsUngivable": false,
+      "IsUnremovable": false,
+      "IsUnsaleable": false,
+      "ItemSound": "mod",
+      "LeftHandItem": false,
+      "LootExperience": 5,
+      "MergesWithChildren": true,
+      "Name": "mount_keymod_strike_industries_4_inch_rail_section",
+      "NotShownInSlot": false,
+      "Prefab": {
+        "path": "hawks_delta_string.bundle",
+        "rcid": ""
+      },
+      "QuestItem": false,
+      "QuestStashMaxCount": 0,
+      "RagFairCommissionModifier": 1,
+      "RagfairLevelToTrade": 0,
+      "RarityPvE": "Common",
+      "RepairCost": 0,
+      "RepairSpeed": 0,
+      "ShortName": "mount_keymod_strike_industries_4_inch_rail_section",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "Unlootable": false,
+      "UnlootableFromSide": [],
+      "UnlootableFromSlot": "FirstPrimaryWeapon",
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "Weight": 0.19,
+      "Width": 1,
+      "CanPutIntoDuringTheRaid": true,
+      "CantRemoveFromSlotsDuringRaid": [],
+      "ForbidMissingVitalParts": false,
+      "ForbidNonEmptyContainers": false,
+      "Accuracy": 0,
+      "BlocksCollapsible": false,
+      "BlocksFolding": false,
+      "CategoryAnimationModId": 0,
+      "DoubleActionAccuracyPenaltyMult": 1,
+      "Durability": 100,
+      "EffectiveDistance": 0,
+      "Ergonomics": 0,
+      "HasShoulderContact": false,
+      "IsAnimated": false,
+      "Loudness": 0,
+      "MetascoreGroup": "Firepower",
+      "RaidModdable": true,
+      "Recoil": 0,
+      "SightingRange": 0,
+      "ToolModdable": true,
+      "UniqueAnimationModID": 0,
+      "Velocity": 0,
+      "CoolFactor": 1,
+      "HeatFactor": 1
+    },
+    "_proto": "55f96d6f4bdc2d5f408b4578"
+  },
+  "enhanced": {
+    "_id": "d946989c03b153ccd123b9f1",
+    "_name": "hawks_delta_enhanced",
+    "_parent": "55818b224bdc2dde698b456f",
+    "_type": "Item",
+    "_props": {
+      "Grids": [],
+      "Slots": [],
+      "AnimationVariantsNumber": 0,
+      "BackgroundColor": "blue",
+      "CanRequireOnRagfair": false,
+      "CanSellOnRagfair": true,
+      "ConflictingItems": [
+        "53e1102880c1ff94caf4d74e"
+      ],
+      "Description": "mount_keymod_strike_industries_4_inch_rail_section",
+      "DiscardLimit": -1,
+      "DiscardingBlock": false,
+      "ExamineExperience": 5,
+      "ExamineTime": 1,
+      "ExaminedByDefault": true,
+      "ExtraSizeDown": 0,
+      "ExtraSizeForceAdd": false,
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "Height": 5,
+      "HideEntrails": false,
+      "InsuranceDisabled": false,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsLockedafterEquip": false,
+      "IsNotDeletableFromQuestStashAfterQuestComplete": false,
+      "IsSecretExitRequirement": false,
+      "IsSpecialSlotOnly": false,
+      "IsUnbuyable": false,
+      "IsUndiscardable": false,
+      "IsUngivable": false,
+      "IsUnremovable": false,
+      "IsUnsaleable": false,
+      "ItemSound": "mod",
+      "LeftHandItem": false,
+      "LootExperience": 5,
+      "MergesWithChildren": true,
+      "Name": "mount_keymod_strike_industries_4_inch_rail_section",
+      "NotShownInSlot": false,
+      "Prefab": {
+        "path": "hawks_delta_enhanced.bundle",
+        "rcid": ""
+      },
+      "QuestItem": false,
+      "QuestStashMaxCount": 0,
+      "RagFairCommissionModifier": 1,
+      "RagfairLevelToTrade": 0,
+      "RarityPvE": "Common",
+      "RepairCost": 0,
+      "RepairSpeed": 0,
+      "ShortName": "mount_keymod_strike_industries_4_inch_rail_section",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "Unlootable": false,
+      "UnlootableFromSide": [],
+      "UnlootableFromSlot": "FirstPrimaryWeapon",
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "Weight": 0.21,
+      "Width": 1,
+      "CanPutIntoDuringTheRaid": true,
+      "CantRemoveFromSlotsDuringRaid": [],
+      "ForbidMissingVitalParts": false,
+      "ForbidNonEmptyContainers": false,
+      "Accuracy": 0,
+      "BlocksCollapsible": false,
+      "BlocksFolding": false,
+      "CategoryAnimationModId": 0,
+      "DoubleActionAccuracyPenaltyMult": 1,
+      "Durability": 100,
+      "EffectiveDistance": 0,
+      "Ergonomics": -4,
+      "HasShoulderContact": false,
+      "IsAnimated": false,
+      "Loudness": 0,
+      "MetascoreGroup": "Firepower",
+      "RaidModdable": true,
+      "Recoil": 0,
+      "SightingRange": 0,
+      "ToolModdable": true,
+      "UniqueAnimationModID": 0,
+      "Velocity": 20,
+      "CoolFactor": 1,
+      "HeatFactor": 1
+    },
+    "_proto": "55f96d6f4bdc2d5f408b4578"
+  },
+  "rest": {
+    "_id": "7211d7ec3fb4428987eeaccb",
+    "_name": "hawks_delta_rest",
+    "_parent": "55818b224bdc2dde698b456f",
+    "_type": "Item",
+    "_props": {
+      "Grids": [],
+      "Slots": [],
+      "AnimationVariantsNumber": 0,
+      "BackgroundColor": "blue",
+      "CanRequireOnRagfair": false,
+      "CanSellOnRagfair": true,
+      "ConflictingItems": [
+        "53e1102880c1ff94caf4d74e"
+      ],
+      "Description": "mount_keymod_strike_industries_4_inch_rail_section",
+      "DiscardLimit": -1,
+      "DiscardingBlock": false,
+      "ExamineExperience": 5,
+      "ExamineTime": 1,
+      "ExaminedByDefault": true,
+      "ExtraSizeDown": 0,
+      "ExtraSizeForceAdd": false,
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "Height": 2,
+      "HideEntrails": false,
+      "InsuranceDisabled": false,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsLockedafterEquip": false,
+      "IsNotDeletableFromQuestStashAfterQuestComplete": false,
+      "IsSecretExitRequirement": false,
+      "IsSpecialSlotOnly": false,
+      "IsUnbuyable": false,
+      "IsUndiscardable": false,
+      "IsUngivable": false,
+      "IsUnremovable": false,
+      "IsUnsaleable": false,
+      "ItemSound": "mod",
+      "LeftHandItem": false,
+      "LootExperience": 5,
+      "MergesWithChildren": true,
+      "Name": "mount_keymod_strike_industries_4_inch_rail_section",
+      "NotShownInSlot": false,
+      "Prefab": {
+        "path": "hawks_delta_rest.bundle",
+        "rcid": ""
+      },
+      "QuestItem": false,
+      "QuestStashMaxCount": 0,
+      "RagFairCommissionModifier": 1,
+      "RagfairLevelToTrade": 0,
+      "RarityPvE": "Common",
+      "RepairCost": 0,
+      "RepairSpeed": 0,
+      "ShortName": "mount_keymod_strike_industries_4_inch_rail_section",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "Unlootable": false,
+      "UnlootableFromSide": [],
+      "UnlootableFromSlot": "FirstPrimaryWeapon",
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "Weight": 0.052,
+      "Width": 1,
+      "CanPutIntoDuringTheRaid": true,
+      "CantRemoveFromSlotsDuringRaid": [],
+      "ForbidMissingVitalParts": false,
+      "ForbidNonEmptyContainers": false,
+      "Accuracy": 0,
+      "BlocksCollapsible": false,
+      "BlocksFolding": false,
+      "CategoryAnimationModId": 0,
+      "DoubleActionAccuracyPenaltyMult": 1,
+      "Durability": 100,
+      "EffectiveDistance": 0,
+      "Ergonomics": 0,
+      "HasShoulderContact": false,
+      "IsAnimated": false,
+      "Loudness": 0,
+      "MetascoreGroup": "Firepower",
+      "RaidModdable": true,
+      "Recoil": 0,
+      "SightingRange": 0,
+      "ToolModdable": true,
+      "UniqueAnimationModID": 0,
+      "Velocity": 0,
+      "CoolFactor": 1,
+      "HeatFactor": 1
+    },
+    "_proto": "55f96d6f4bdc2d5f408b4578"
+  },
+  "lock": {
+    "_id": "7b81d542c7ae93c879e3d742",
+    "_name": "hawks_delta_lock",
+    "_parent": "55818b224bdc2dde698b456f",
+    "_type": "Item",
+    "_props": {
+      "Grids": [],
+      "Slots": [],
+      "AnimationVariantsNumber": 0,
+      "BackgroundColor": "blue",
+      "CanRequireOnRagfair": false,
+      "CanSellOnRagfair": true,
+      "ConflictingItems": [
+        "53e1102880c1ff94caf4d74e"
+      ],
+      "Description": "mount_keymod_strike_industries_4_inch_rail_section",
+      "DiscardLimit": -1,
+      "DiscardingBlock": false,
+      "ExamineExperience": 5,
+      "ExamineTime": 1,
+      "ExaminedByDefault": true,
+      "ExtraSizeDown": 0,
+      "ExtraSizeForceAdd": false,
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "Height": 2,
+      "HideEntrails": false,
+      "InsuranceDisabled": false,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsLockedafterEquip": false,
+      "IsNotDeletableFromQuestStashAfterQuestComplete": false,
+      "IsSecretExitRequirement": false,
+      "IsSpecialSlotOnly": false,
+      "IsUnbuyable": false,
+      "IsUndiscardable": false,
+      "IsUngivable": false,
+      "IsUnremovable": false,
+      "IsUnsaleable": false,
+      "ItemSound": "mod",
+      "LeftHandItem": false,
+      "LootExperience": 5,
+      "MergesWithChildren": true,
+      "Name": "mount_keymod_strike_industries_4_inch_rail_section",
+      "NotShownInSlot": false,
+      "Prefab": {
+        "path": "hawks_delta_lock.bundle",
+        "rcid": ""
+      },
+      "QuestItem": false,
+      "QuestStashMaxCount": 0,
+      "RagFairCommissionModifier": 1,
+      "RagfairLevelToTrade": 0,
+      "RarityPvE": "Common",
+      "RepairCost": 0,
+      "RepairSpeed": 0,
+      "ShortName": "mount_keymod_strike_industries_4_inch_rail_section",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "Unlootable": false,
+      "UnlootableFromSide": [],
+      "UnlootableFromSlot": "FirstPrimaryWeapon",
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "Weight": 0.063,
+      "Width": 1,
+      "CanPutIntoDuringTheRaid": true,
+      "CantRemoveFromSlotsDuringRaid": [],
+      "ForbidMissingVitalParts": false,
+      "ForbidNonEmptyContainers": false,
+      "Accuracy": 0,
+      "BlocksCollapsible": false,
+      "BlocksFolding": false,
+      "CategoryAnimationModId": 0,
+      "DoubleActionAccuracyPenaltyMult": 1,
+      "Durability": 100,
+      "EffectiveDistance": 0,
+      "Ergonomics": 1,
+      "HasShoulderContact": false,
+      "IsAnimated": false,
+      "Loudness": 0,
+      "MetascoreGroup": "Firepower",
+      "RaidModdable": true,
+      "Recoil": 0,
+      "SightingRange": 0,
+      "ToolModdable": true,
+      "UniqueAnimationModID": 0,
+      "Velocity": 0,
+      "CoolFactor": 1,
+      "HeatFactor": 1
+    },
+    "_proto": "55f96d6f4bdc2d5f408b4578"
+  },
+  "rx8": {
+    "_id": "55d000d740977c79b7858f7c",
+    "_name": "hawks_delta_rx8",
+    "_parent": "55818b224bdc2dde698b456f",
+    "_type": "Item",
+    "_props": {
+      "Grids": [],
+      "Slots": [],
+      "AnimationVariantsNumber": 0,
+      "BackgroundColor": "blue",
+      "CanRequireOnRagfair": false,
+      "CanSellOnRagfair": true,
+      "ConflictingItems": [],
+      "Description": "mount_keymod_strike_industries_4_inch_rail_section",
+      "DiscardLimit": -1,
+      "DiscardingBlock": false,
+      "ExamineExperience": 5,
+      "ExamineTime": 1,
+      "ExaminedByDefault": true,
+      "ExtraSizeDown": 0,
+      "ExtraSizeForceAdd": false,
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "Height": 1,
+      "HideEntrails": false,
+      "InsuranceDisabled": false,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsLockedafterEquip": false,
+      "IsNotDeletableFromQuestStashAfterQuestComplete": false,
+      "IsSecretExitRequirement": false,
+      "IsSpecialSlotOnly": false,
+      "IsUnbuyable": false,
+      "IsUndiscardable": false,
+      "IsUngivable": false,
+      "IsUnremovable": false,
+      "IsUnsaleable": false,
+      "ItemSound": "mod",
+      "LeftHandItem": false,
+      "LootExperience": 5,
+      "MergesWithChildren": true,
+      "Name": "mount_keymod_strike_industries_4_inch_rail_section",
+      "NotShownInSlot": false,
+      "Prefab": {
+        "path": "hawks_delta_rx8.bundle",
+        "rcid": ""
+      },
+      "QuestItem": false,
+      "QuestStashMaxCount": 0,
+      "RagFairCommissionModifier": 1,
+      "RagfairLevelToTrade": 0,
+      "RarityPvE": "Common",
+      "RepairCost": 0,
+      "RepairSpeed": 0,
+      "ShortName": "mount_keymod_strike_industries_4_inch_rail_section",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "Unlootable": false,
+      "UnlootableFromSide": [],
+      "UnlootableFromSlot": "FirstPrimaryWeapon",
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "Weight": 0.14,
+      "Width": 1,
+      "CanPutIntoDuringTheRaid": true,
+      "CantRemoveFromSlotsDuringRaid": [],
+      "ForbidMissingVitalParts": false,
+      "ForbidNonEmptyContainers": false,
+      "Accuracy": 0,
+      "BlocksCollapsible": false,
+      "BlocksFolding": false,
+      "CategoryAnimationModId": 0,
+      "DoubleActionAccuracyPenaltyMult": 1,
+      "Durability": 100,
+      "EffectiveDistance": 0,
+      "Ergonomics": 0,
+      "HasShoulderContact": false,
+      "IsAnimated": false,
+      "Loudness": 0,
+      "MetascoreGroup": "Firepower",
+      "RaidModdable": true,
+      "Recoil": 0,
+      "SightingRange": 0,
+      "ToolModdable": true,
+      "UniqueAnimationModID": 0,
+      "Velocity": 0,
+      "CoolFactor": 1,
+      "HeatFactor": 1
+    },
+    "_proto": "55f96d6f4bdc2d5f408b4578"
+  },
+  "mag6": {
+    "_id": "53e1102880c1ff94caf4d74e",
+    "_name": "hawks_delta_mag6",
+    "_parent": "5448bc234bdc2d3c308b4569",
+    "_type": "Item",
+    "_props": {
+      "Cartridges": [
+        {
+          "_name": "cartridges",
+          "_id": "0a6cbf460561d3fefc510739",
+          "_parent": "53e1102880c1ff94caf4d74e",
+          "_max_count": 6,
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "553d91e681e6ea9fee9bb4af",
+                  "6e4928d8e4406f2a1e081947",
+                  "1f21e532c97b7fa736c5c7d3",
+                  "13ba8dd6c4b1e4e866713631",
+                  "71ef30ecc34ce2fd73c6c573"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ],
+      "Grids": [],
+      "Slots": [],
+      "AnimationVariantsNumber": 0,
+      "BackgroundColor": "yellow",
+      "CanRequireOnRagfair": false,
+      "CanSellOnRagfair": true,
+      "ConflictingItems": [
+        "7211d7ec3fb4428987eeaccb",
+        "7b81d542c7ae93c879e3d742",
+        "a35c79a5a0da17299ac2b53a",
+        "3333ab7f6e37ea3c44b783f6",
+        "d946989c03b153ccd123b9f1"
+      ],
+      "Description": "30-\u0442\u0438 \u0437\u0430\u0440\u044f\u0434\u043d\u044b\u0439 \u043f\u043e\u043b\u0438\u043c\u0435\u0440\u043d\u044b\u0439 \u043c\u0430\u0433\u0430\u0437\u0438\u043d Magpul PMAG GEN M3 30, \u043f\u043e\u0434 \u043f\u0430\u0442\u0440\u043e\u043d 5.56\u044545 \u0441 \u043e\u043a\u043d\u043e\u043c \u0434\u043b\u044f \u043a\u043e\u043d\u0442\u0440\u043e\u043b\u044f \u043a\u043e\u043b\u0438\u0447\u0435\u0441\u0442\u0432\u0430 \u0431\u043e\u0435\u043f\u0440\u0438\u043f\u0430\u0441\u043e\u0432.",
+      "DiscardLimit": -1,
+      "DiscardingBlock": false,
+      "ExamineExperience": 2,
+      "ExamineTime": 1,
+      "ExaminedByDefault": true,
+      "ExtraSizeDown": 0,
+      "ExtraSizeForceAdd": false,
+      "ExtraSizeLeft": 1,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "Height": 1,
+      "HideEntrails": false,
+      "InsuranceDisabled": false,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsLockedafterEquip": false,
+      "IsNotDeletableFromQuestStashAfterQuestComplete": false,
+      "IsSecretExitRequirement": false,
+      "IsSpecialSlotOnly": false,
+      "IsUnbuyable": false,
+      "IsUndiscardable": false,
+      "IsUngivable": false,
+      "IsUnremovable": false,
+      "IsUnsaleable": false,
+      "ItemSound": "mag_plastic",
+      "LeftHandItem": false,
+      "LootExperience": 10,
+      "MergesWithChildren": true,
+      "Name": "\u041c\u0430\u0433\u0430\u0437\u0438\u043d PMAG GEN M3 30 5.56x45 STANAG \u043d\u0430 30 \u043f\u0430\u0442\u0440\u043e\u043d\u043e\u0432",
+      "NotShownInSlot": false,
+      "Prefab": {
+        "path": "hawks_delta_mag6.bundle",
+        "rcid": ""
+      },
+      "QuestItem": false,
+      "QuestStashMaxCount": 0,
+      "RagFairCommissionModifier": 1,
+      "RagfairLevelToTrade": 0,
+      "RarityPvE": "Common",
+      "RepairCost": 0,
+      "RepairSpeed": 0,
+      "ShortName": "5.56x45 PMAG GEN M3 30",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "Unlootable": false,
+      "UnlootableFromSide": [],
+      "UnlootableFromSlot": "FirstPrimaryWeapon",
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "Weight": 0.49,
+      "Width": 3,
+      "CanPutIntoDuringTheRaid": true,
+      "CantRemoveFromSlotsDuringRaid": [],
+      "ForbidMissingVitalParts": false,
+      "ForbidNonEmptyContainers": false,
+      "Accuracy": 0,
+      "BlocksCollapsible": false,
+      "BlocksFolding": false,
+      "CategoryAnimationModId": 0,
+      "DoubleActionAccuracyPenaltyMult": 1,
+      "Durability": 100,
+      "EffectiveDistance": 0,
+      "Ergonomics": -4,
+      "HasShoulderContact": false,
+      "IsAnimated": false,
+      "Loudness": 0,
+      "MetascoreGroup": "Firepower",
+      "RaidModdable": true,
+      "Recoil": 0,
+      "SightingRange": 0,
+      "ToolModdable": false,
+      "UniqueAnimationModID": 0,
+      "Velocity": 0,
+      "BeltMagazineRefreshCount": 0,
+      "CanAdmin": false,
+      "CanFast": true,
+      "CanHit": false,
+      "CheckOverride": 1,
+      "CheckTimeModifier": 0,
+      "IsMagazineForStationaryWeapon": false,
+      "LoadUnloadModifier": 0,
+      "MagazineWithBelt": false,
+      "MalfunctionChance": 0.08,
+      "ReloadMagType": "ExternalMagazine",
+      "TagColor": 0,
+      "TagName": "",
+      "VisibleAmmoRangesString": "1-6",
+      "magAnimationIndex": 0
+    },
+    "_proto": "55802d5f4bdc2dac148b458e"
+  },
+  "release": {
+    "_id": "a35c79a5a0da17299ac2b53a",
+    "_name": "hawks_delta_release",
+    "_parent": "55818b224bdc2dde698b456f",
+    "_type": "Item",
+    "_props": {
+      "Grids": [],
+      "Slots": [],
+      "AnimationVariantsNumber": 0,
+      "BackgroundColor": "blue",
+      "CanRequireOnRagfair": false,
+      "CanSellOnRagfair": true,
+      "ConflictingItems": [
+        "53e1102880c1ff94caf4d74e"
+      ],
+      "Description": "mount_keymod_strike_industries_4_inch_rail_section",
+      "DiscardLimit": -1,
+      "DiscardingBlock": false,
+      "ExamineExperience": 5,
+      "ExamineTime": 1,
+      "ExaminedByDefault": true,
+      "ExtraSizeDown": 0,
+      "ExtraSizeForceAdd": false,
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "Height": 1,
+      "HideEntrails": false,
+      "InsuranceDisabled": false,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsLockedafterEquip": false,
+      "IsNotDeletableFromQuestStashAfterQuestComplete": false,
+      "IsSecretExitRequirement": false,
+      "IsSpecialSlotOnly": false,
+      "IsUnbuyable": false,
+      "IsUndiscardable": false,
+      "IsUngivable": false,
+      "IsUnremovable": false,
+      "IsUnsaleable": false,
+      "ItemSound": "mod",
+      "LeftHandItem": false,
+      "LootExperience": 5,
+      "MergesWithChildren": true,
+      "Name": "mount_keymod_strike_industries_4_inch_rail_section",
+      "NotShownInSlot": false,
+      "Prefab": {
+        "path": "hawks_delta_release.bundle",
+        "rcid": ""
+      },
+      "QuestItem": false,
+      "QuestStashMaxCount": 0,
+      "RagFairCommissionModifier": 1,
+      "RagfairLevelToTrade": 0,
+      "RarityPvE": "Common",
+      "RepairCost": 0,
+      "RepairSpeed": 0,
+      "ShortName": "mount_keymod_strike_industries_4_inch_rail_section",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "Unlootable": false,
+      "UnlootableFromSide": [],
+      "UnlootableFromSlot": "FirstPrimaryWeapon",
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "Weight": 0.065,
+      "Width": 1,
+      "CanPutIntoDuringTheRaid": true,
+      "CantRemoveFromSlotsDuringRaid": [],
+      "ForbidMissingVitalParts": false,
+      "ForbidNonEmptyContainers": false,
+      "Accuracy": 0,
+      "BlocksCollapsible": false,
+      "BlocksFolding": false,
+      "CategoryAnimationModId": 0,
+      "DoubleActionAccuracyPenaltyMult": 1,
+      "Durability": 100,
+      "EffectiveDistance": 0,
+      "Ergonomics": 0,
+      "HasShoulderContact": false,
+      "IsAnimated": false,
+      "Loudness": 0,
+      "MetascoreGroup": "Firepower",
+      "RaidModdable": true,
+      "Recoil": 0,
+      "SightingRange": 0,
+      "ToolModdable": true,
+      "UniqueAnimationModID": 0,
+      "Velocity": 0,
+      "CoolFactor": 1,
+      "HeatFactor": 1
+    },
+    "_proto": "55f96d6f4bdc2d5f408b4578"
+  },
+  "rod": {
+    "_id": "24a4c09f6631c6c03530a220",
+    "_name": "hawks_delta_rod",
+    "_parent": "55818b224bdc2dde698b456f",
+    "_type": "Item",
+    "_props": {
+      "Grids": [],
+      "Slots": [],
+      "AnimationVariantsNumber": 0,
+      "BackgroundColor": "blue",
+      "CanRequireOnRagfair": false,
+      "CanSellOnRagfair": true,
+      "ConflictingItems": [],
+      "Description": "mount_keymod_strike_industries_4_inch_rail_section",
+      "DiscardLimit": -1,
+      "DiscardingBlock": false,
+      "ExamineExperience": 5,
+      "ExamineTime": 1,
+      "ExaminedByDefault": true,
+      "ExtraSizeDown": 0,
+      "ExtraSizeForceAdd": false,
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "Height": 1,
+      "HideEntrails": false,
+      "InsuranceDisabled": false,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsLockedafterEquip": false,
+      "IsNotDeletableFromQuestStashAfterQuestComplete": false,
+      "IsSecretExitRequirement": false,
+      "IsSpecialSlotOnly": false,
+      "IsUnbuyable": false,
+      "IsUndiscardable": false,
+      "IsUngivable": false,
+      "IsUnremovable": false,
+      "IsUnsaleable": false,
+      "ItemSound": "mod",
+      "LeftHandItem": false,
+      "LootExperience": 5,
+      "MergesWithChildren": true,
+      "Name": "mount_keymod_strike_industries_4_inch_rail_section",
+      "NotShownInSlot": false,
+      "Prefab": {
+        "path": "hawks_delta_rod.bundle",
+        "rcid": ""
+      },
+      "QuestItem": false,
+      "QuestStashMaxCount": 0,
+      "RagFairCommissionModifier": 1,
+      "RagfairLevelToTrade": 0,
+      "RarityPvE": "Common",
+      "RepairCost": 0,
+      "RepairSpeed": 0,
+      "ShortName": "mount_keymod_strike_industries_4_inch_rail_section",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "Unlootable": false,
+      "UnlootableFromSide": [],
+      "UnlootableFromSlot": "FirstPrimaryWeapon",
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "Weight": 0.13,
+      "Width": 1,
+      "CanPutIntoDuringTheRaid": true,
+      "CantRemoveFromSlotsDuringRaid": [],
+      "ForbidMissingVitalParts": false,
+      "ForbidNonEmptyContainers": false,
+      "Accuracy": 0,
+      "BlocksCollapsible": false,
+      "BlocksFolding": false,
+      "CategoryAnimationModId": 0,
+      "DoubleActionAccuracyPenaltyMult": 1,
+      "Durability": 100,
+      "EffectiveDistance": 0,
+      "Ergonomics": 0,
+      "HasShoulderContact": false,
+      "IsAnimated": false,
+      "Loudness": 0,
+      "MetascoreGroup": "Firepower",
+      "RaidModdable": true,
+      "Recoil": 0,
+      "SightingRange": 0,
+      "ToolModdable": true,
+      "UniqueAnimationModID": 0,
+      "Velocity": 0,
+      "CoolFactor": 1,
+      "HeatFactor": 1
+    },
+    "_proto": "55f96d6f4bdc2d5f408b4578"
+  },
+  "heavy": {
+    "_id": "e940b43e179d548052c449e2",
+    "_name": "hawks_delta_heavy",
+    "_parent": "55818b224bdc2dde698b456f",
+    "_type": "Item",
+    "_props": {
+      "Grids": [],
+      "Slots": [],
+      "AnimationVariantsNumber": 0,
+      "BackgroundColor": "blue",
+      "CanRequireOnRagfair": false,
+      "CanSellOnRagfair": true,
+      "ConflictingItems": [],
+      "Description": "mount_keymod_strike_industries_4_inch_rail_section",
+      "DiscardLimit": -1,
+      "DiscardingBlock": false,
+      "ExamineExperience": 5,
+      "ExamineTime": 1,
+      "ExaminedByDefault": true,
+      "ExtraSizeDown": 0,
+      "ExtraSizeForceAdd": false,
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "Height": 1,
+      "HideEntrails": false,
+      "InsuranceDisabled": false,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsLockedafterEquip": false,
+      "IsNotDeletableFromQuestStashAfterQuestComplete": false,
+      "IsSecretExitRequirement": false,
+      "IsSpecialSlotOnly": false,
+      "IsUnbuyable": false,
+      "IsUndiscardable": false,
+      "IsUngivable": false,
+      "IsUnremovable": false,
+      "IsUnsaleable": false,
+      "ItemSound": "mod",
+      "LeftHandItem": false,
+      "LootExperience": 5,
+      "MergesWithChildren": true,
+      "Name": "mount_keymod_strike_industries_4_inch_rail_section",
+      "NotShownInSlot": false,
+      "Prefab": {
+        "path": "hawks_delta_heavy.bundle",
+        "rcid": ""
+      },
+      "QuestItem": false,
+      "QuestStashMaxCount": 0,
+      "RagFairCommissionModifier": 1,
+      "RagfairLevelToTrade": 0,
+      "RarityPvE": "Common",
+      "RepairCost": 0,
+      "RepairSpeed": 0,
+      "ShortName": "mount_keymod_strike_industries_4_inch_rail_section",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "Unlootable": false,
+      "UnlootableFromSide": [],
+      "UnlootableFromSlot": "FirstPrimaryWeapon",
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "Weight": 0.24,
+      "Width": 2,
+      "CanPutIntoDuringTheRaid": true,
+      "CantRemoveFromSlotsDuringRaid": [],
+      "ForbidMissingVitalParts": false,
+      "ForbidNonEmptyContainers": false,
+      "Accuracy": 0,
+      "BlocksCollapsible": false,
+      "BlocksFolding": false,
+      "CategoryAnimationModId": 0,
+      "DoubleActionAccuracyPenaltyMult": 1,
+      "Durability": 100,
+      "EffectiveDistance": 0,
+      "Ergonomics": -4,
+      "HasShoulderContact": false,
+      "IsAnimated": false,
+      "Loudness": 0,
+      "MetascoreGroup": "Firepower",
+      "RaidModdable": true,
+      "Recoil": 0,
+      "SightingRange": 0,
+      "ToolModdable": true,
+      "UniqueAnimationModID": 0,
+      "Velocity": 15,
+      "CoolFactor": 1,
+      "HeatFactor": 1
+    },
+    "_proto": "55f96d6f4bdc2d5f408b4578"
+  },
+  "side": {
+    "_id": "37fed1666c7f15f60f06ee01",
+    "_name": "hawks_delta_side",
+    "_parent": "55818b224bdc2dde698b456f",
+    "_type": "Item",
+    "_props": {
+      "Grids": [],
+      "Slots": [],
+      "AnimationVariantsNumber": 0,
+      "BackgroundColor": "blue",
+      "CanRequireOnRagfair": false,
+      "CanSellOnRagfair": true,
+      "ConflictingItems": [],
+      "Description": "mount_keymod_strike_industries_4_inch_rail_section",
+      "DiscardLimit": -1,
+      "DiscardingBlock": false,
+      "ExamineExperience": 5,
+      "ExamineTime": 1,
+      "ExaminedByDefault": true,
+      "ExtraSizeDown": 0,
+      "ExtraSizeForceAdd": false,
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "Height": 1,
+      "HideEntrails": false,
+      "InsuranceDisabled": false,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsLockedafterEquip": false,
+      "IsNotDeletableFromQuestStashAfterQuestComplete": false,
+      "IsSecretExitRequirement": false,
+      "IsSpecialSlotOnly": false,
+      "IsUnbuyable": false,
+      "IsUndiscardable": false,
+      "IsUngivable": false,
+      "IsUnremovable": false,
+      "IsUnsaleable": false,
+      "ItemSound": "mod",
+      "LeftHandItem": false,
+      "LootExperience": 5,
+      "MergesWithChildren": true,
+      "Name": "mount_keymod_strike_industries_4_inch_rail_section",
+      "NotShownInSlot": false,
+      "Prefab": {
+        "path": "hawks_delta_side.bundle",
+        "rcid": ""
+      },
+      "QuestItem": false,
+      "QuestStashMaxCount": 0,
+      "RagFairCommissionModifier": 1,
+      "RagfairLevelToTrade": 0,
+      "RarityPvE": "Common",
+      "RepairCost": 0,
+      "RepairSpeed": 0,
+      "ShortName": "mount_keymod_strike_industries_4_inch_rail_section",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "Unlootable": false,
+      "UnlootableFromSide": [],
+      "UnlootableFromSlot": "FirstPrimaryWeapon",
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "Weight": 0.18,
+      "Width": 2,
+      "CanPutIntoDuringTheRaid": true,
+      "CantRemoveFromSlotsDuringRaid": [],
+      "ForbidMissingVitalParts": false,
+      "ForbidNonEmptyContainers": false,
+      "Accuracy": 0,
+      "BlocksCollapsible": false,
+      "BlocksFolding": false,
+      "CategoryAnimationModId": 0,
+      "DoubleActionAccuracyPenaltyMult": 1,
+      "Durability": 100,
+      "EffectiveDistance": 0,
+      "Ergonomics": 1,
+      "HasShoulderContact": false,
+      "IsAnimated": false,
+      "Loudness": 0,
+      "MetascoreGroup": "Firepower",
+      "RaidModdable": true,
+      "Recoil": 0,
+      "SightingRange": 0,
+      "ToolModdable": true,
+      "UniqueAnimationModID": 0,
+      "Velocity": 0,
+      "CoolFactor": 1,
+      "HeatFactor": 1
+    },
+    "_proto": "55f96d6f4bdc2d5f408b4578"
+  },
+  "pin": {
+    "_id": "3fe4ff943ddfac94ea5a2448",
+    "_name": "hawks_delta_pin",
+    "_parent": "55818b224bdc2dde698b456f",
+    "_type": "Item",
+    "_props": {
+      "Grids": [],
+      "Slots": [],
+      "AnimationVariantsNumber": 0,
+      "BackgroundColor": "blue",
+      "CanRequireOnRagfair": false,
+      "CanSellOnRagfair": true,
+      "ConflictingItems": [],
+      "Description": "mount_keymod_strike_industries_4_inch_rail_section",
+      "DiscardLimit": -1,
+      "DiscardingBlock": false,
+      "ExamineExperience": 5,
+      "ExamineTime": 1,
+      "ExaminedByDefault": true,
+      "ExtraSizeDown": 0,
+      "ExtraSizeForceAdd": false,
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "Height": 1,
+      "HideEntrails": false,
+      "InsuranceDisabled": false,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsLockedafterEquip": false,
+      "IsNotDeletableFromQuestStashAfterQuestComplete": false,
+      "IsSecretExitRequirement": false,
+      "IsSpecialSlotOnly": false,
+      "IsUnbuyable": false,
+      "IsUndiscardable": false,
+      "IsUngivable": false,
+      "IsUnremovable": false,
+      "IsUnsaleable": false,
+      "ItemSound": "mod",
+      "LeftHandItem": false,
+      "LootExperience": 5,
+      "MergesWithChildren": true,
+      "Name": "mount_keymod_strike_industries_4_inch_rail_section",
+      "NotShownInSlot": false,
+      "Prefab": {
+        "path": "hawks_delta_pin.bundle",
+        "rcid": ""
+      },
+      "QuestItem": false,
+      "QuestStashMaxCount": 0,
+      "RagFairCommissionModifier": 1,
+      "RagfairLevelToTrade": 0,
+      "RarityPvE": "Common",
+      "RepairCost": 0,
+      "RepairSpeed": 0,
+      "ShortName": "mount_keymod_strike_industries_4_inch_rail_section",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "Unlootable": false,
+      "UnlootableFromSide": [],
+      "UnlootableFromSlot": "FirstPrimaryWeapon",
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "Weight": 0.032,
+      "Width": 1,
+      "CanPutIntoDuringTheRaid": true,
+      "CantRemoveFromSlotsDuringRaid": [],
+      "ForbidMissingVitalParts": false,
+      "ForbidNonEmptyContainers": false,
+      "Accuracy": 0,
+      "BlocksCollapsible": false,
+      "BlocksFolding": false,
+      "CategoryAnimationModId": 0,
+      "DoubleActionAccuracyPenaltyMult": 1,
+      "Durability": 100,
+      "EffectiveDistance": 0,
+      "Ergonomics": 0,
+      "HasShoulderContact": false,
+      "IsAnimated": false,
+      "Loudness": 0,
+      "MetascoreGroup": "Firepower",
+      "RaidModdable": true,
+      "Recoil": 0,
+      "SightingRange": 0,
+      "ToolModdable": true,
+      "UniqueAnimationModID": 0,
+      "Velocity": 0,
+      "CoolFactor": 1,
+      "HeatFactor": 1
+    },
+    "_proto": "55f96d6f4bdc2d5f408b4578"
+  },
+  "smart": {
+    "_id": "95879bac483f82b37d35c80b",
+    "_name": "hawks_delta_smart",
+    "_parent": "55818b224bdc2dde698b456f",
+    "_type": "Item",
+    "_props": {
+      "Grids": [],
+      "Slots": [],
+      "AnimationVariantsNumber": 0,
+      "BackgroundColor": "blue",
+      "CanRequireOnRagfair": false,
+      "CanSellOnRagfair": true,
+      "ConflictingItems": [],
+      "Description": "mount_keymod_strike_industries_4_inch_rail_section",
+      "DiscardLimit": -1,
+      "DiscardingBlock": false,
+      "ExamineExperience": 5,
+      "ExamineTime": 1,
+      "ExaminedByDefault": true,
+      "ExtraSizeDown": 0,
+      "ExtraSizeForceAdd": false,
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "Height": 1,
+      "HideEntrails": false,
+      "InsuranceDisabled": false,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsLockedafterEquip": false,
+      "IsNotDeletableFromQuestStashAfterQuestComplete": false,
+      "IsSecretExitRequirement": false,
+      "IsSpecialSlotOnly": false,
+      "IsUnbuyable": false,
+      "IsUndiscardable": false,
+      "IsUngivable": false,
+      "IsUnremovable": false,
+      "IsUnsaleable": false,
+      "ItemSound": "mod",
+      "LeftHandItem": false,
+      "LootExperience": 5,
+      "MergesWithChildren": true,
+      "Name": "mount_keymod_strike_industries_4_inch_rail_section",
+      "NotShownInSlot": false,
+      "Prefab": {
+        "path": "hawks_delta_smart.bundle",
+        "rcid": ""
+      },
+      "QuestItem": false,
+      "QuestStashMaxCount": 0,
+      "RagFairCommissionModifier": 1,
+      "RagfairLevelToTrade": 0,
+      "RarityPvE": "Common",
+      "RepairCost": 0,
+      "RepairSpeed": 0,
+      "ShortName": "mount_keymod_strike_industries_4_inch_rail_section",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "Unlootable": false,
+      "UnlootableFromSide": [],
+      "UnlootableFromSlot": "FirstPrimaryWeapon",
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "Weight": 0.108,
+      "Width": 1,
+      "CanPutIntoDuringTheRaid": true,
+      "CantRemoveFromSlotsDuringRaid": [],
+      "ForbidMissingVitalParts": false,
+      "ForbidNonEmptyContainers": false,
+      "Accuracy": 0,
+      "BlocksCollapsible": false,
+      "BlocksFolding": false,
+      "CategoryAnimationModId": 0,
+      "DoubleActionAccuracyPenaltyMult": 1,
+      "Durability": 100,
+      "EffectiveDistance": 0,
+      "Ergonomics": -1,
+      "HasShoulderContact": false,
+      "IsAnimated": false,
+      "Loudness": 0,
+      "MetascoreGroup": "Firepower",
+      "RaidModdable": true,
+      "Recoil": 0,
+      "SightingRange": 0,
+      "ToolModdable": true,
+      "UniqueAnimationModID": 0,
+      "Velocity": 0,
+      "CoolFactor": 1,
+      "HeatFactor": 1
+    },
+    "_proto": "55f96d6f4bdc2d5f408b4578"
+  },
+  "zoom": {
+    "_id": "da2665e24fe14ba0034338c0",
+    "_name": "hawks_delta_zoom",
+    "_parent": "55818b224bdc2dde698b456f",
+    "_type": "Item",
+    "_props": {
+      "Grids": [],
+      "Slots": [],
+      "AnimationVariantsNumber": 0,
+      "BackgroundColor": "blue",
+      "CanRequireOnRagfair": false,
+      "CanSellOnRagfair": true,
+      "ConflictingItems": [],
+      "Description": "mount_keymod_strike_industries_4_inch_rail_section",
+      "DiscardLimit": -1,
+      "DiscardingBlock": false,
+      "ExamineExperience": 5,
+      "ExamineTime": 1,
+      "ExaminedByDefault": true,
+      "ExtraSizeDown": 0,
+      "ExtraSizeForceAdd": false,
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "Height": 1,
+      "HideEntrails": false,
+      "InsuranceDisabled": false,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsLockedafterEquip": false,
+      "IsNotDeletableFromQuestStashAfterQuestComplete": false,
+      "IsSecretExitRequirement": false,
+      "IsSpecialSlotOnly": false,
+      "IsUnbuyable": false,
+      "IsUndiscardable": false,
+      "IsUngivable": false,
+      "IsUnremovable": false,
+      "IsUnsaleable": false,
+      "ItemSound": "mod",
+      "LeftHandItem": false,
+      "LootExperience": 5,
+      "MergesWithChildren": true,
+      "Name": "mount_keymod_strike_industries_4_inch_rail_section",
+      "NotShownInSlot": false,
+      "Prefab": {
+        "path": "hawks_delta_zoom.bundle",
+        "rcid": ""
+      },
+      "QuestItem": false,
+      "QuestStashMaxCount": 0,
+      "RagFairCommissionModifier": 1,
+      "RagfairLevelToTrade": 0,
+      "RarityPvE": "Common",
+      "RepairCost": 0,
+      "RepairSpeed": 0,
+      "ShortName": "mount_keymod_strike_industries_4_inch_rail_section",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "Unlootable": false,
+      "UnlootableFromSide": [],
+      "UnlootableFromSlot": "FirstPrimaryWeapon",
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "Weight": 0.16,
+      "Width": 1,
+      "CanPutIntoDuringTheRaid": true,
+      "CantRemoveFromSlotsDuringRaid": [],
+      "ForbidMissingVitalParts": false,
+      "ForbidNonEmptyContainers": false,
+      "Accuracy": 0,
+      "BlocksCollapsible": false,
+      "BlocksFolding": false,
+      "CategoryAnimationModId": 0,
+      "DoubleActionAccuracyPenaltyMult": 1,
+      "Durability": 100,
+      "EffectiveDistance": 0,
+      "Ergonomics": -2,
+      "HasShoulderContact": false,
+      "IsAnimated": false,
+      "Loudness": 0,
+      "MetascoreGroup": "Firepower",
+      "RaidModdable": true,
+      "Recoil": 0,
+      "SightingRange": 0,
+      "ToolModdable": true,
+      "UniqueAnimationModID": 0,
+      "Velocity": 0,
+      "CoolFactor": 1,
+      "HeatFactor": 1
+    },
+    "_proto": "55f96d6f4bdc2d5f408b4578"
+  },
+  "opticrx": {
+    "_id": "7683c2d9aac854024e1f0b1f",
+    "_name": "hawks_delta_opticrx",
+    "_parent": "55818b224bdc2dde698b456f",
+    "_type": "Item",
+    "_props": {
+      "Grids": [],
+      "Slots": [],
+      "AnimationVariantsNumber": 0,
+      "BackgroundColor": "blue",
+      "CanRequireOnRagfair": false,
+      "CanSellOnRagfair": true,
+      "ConflictingItems": [],
+      "Description": "mount_keymod_strike_industries_4_inch_rail_section",
+      "DiscardLimit": -1,
+      "DiscardingBlock": false,
+      "ExamineExperience": 5,
+      "ExamineTime": 1,
+      "ExaminedByDefault": true,
+      "ExtraSizeDown": 0,
+      "ExtraSizeForceAdd": false,
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "Height": 1,
+      "HideEntrails": false,
+      "InsuranceDisabled": false,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsLockedafterEquip": false,
+      "IsNotDeletableFromQuestStashAfterQuestComplete": false,
+      "IsSecretExitRequirement": false,
+      "IsSpecialSlotOnly": false,
+      "IsUnbuyable": false,
+      "IsUndiscardable": false,
+      "IsUngivable": false,
+      "IsUnremovable": false,
+      "IsUnsaleable": false,
+      "ItemSound": "mod",
+      "LeftHandItem": false,
+      "LootExperience": 5,
+      "MergesWithChildren": true,
+      "Name": "mount_keymod_strike_industries_4_inch_rail_section",
+      "NotShownInSlot": false,
+      "Prefab": {
+        "path": "hawks_delta_opticrx.bundle",
+        "rcid": ""
+      },
+      "QuestItem": false,
+      "QuestStashMaxCount": 0,
+      "RagFairCommissionModifier": 1,
+      "RagfairLevelToTrade": 0,
+      "RarityPvE": "Common",
+      "RepairCost": 0,
+      "RepairSpeed": 0,
+      "ShortName": "mount_keymod_strike_industries_4_inch_rail_section",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "Unlootable": false,
+      "UnlootableFromSide": [],
+      "UnlootableFromSlot": "FirstPrimaryWeapon",
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "Weight": 0.09,
+      "Width": 1,
+      "CanPutIntoDuringTheRaid": true,
+      "CantRemoveFromSlotsDuringRaid": [],
+      "ForbidMissingVitalParts": false,
+      "ForbidNonEmptyContainers": false,
+      "Accuracy": 0,
+      "BlocksCollapsible": false,
+      "BlocksFolding": false,
+      "CategoryAnimationModId": 0,
+      "DoubleActionAccuracyPenaltyMult": 1,
+      "Durability": 100,
+      "EffectiveDistance": 0,
+      "Ergonomics": -1,
+      "HasShoulderContact": false,
+      "IsAnimated": false,
+      "Loudness": 0,
+      "MetascoreGroup": "Firepower",
+      "RaidModdable": true,
+      "Recoil": 0,
+      "SightingRange": 0,
+      "ToolModdable": true,
+      "UniqueAnimationModID": 0,
+      "Velocity": 0,
+      "CoolFactor": 1,
+      "HeatFactor": 1
+    },
+    "_proto": "55f96d6f4bdc2d5f408b4578"
+  },
+  "bowmatch": {
+    "_id": "3333ab7f6e37ea3c44b783f6",
+    "_name": "hawks_delta_bowmatch",
+    "_parent": "55818b224bdc2dde698b456f",
+    "_type": "Item",
+    "_props": {
+      "Grids": [],
+      "Slots": [],
+      "AnimationVariantsNumber": 0,
+      "BackgroundColor": "blue",
+      "CanRequireOnRagfair": false,
+      "CanSellOnRagfair": true,
+      "ConflictingItems": [
+        "53e1102880c1ff94caf4d74e"
+      ],
+      "Description": "mount_keymod_strike_industries_4_inch_rail_section",
+      "DiscardLimit": -1,
+      "DiscardingBlock": false,
+      "ExamineExperience": 5,
+      "ExamineTime": 1,
+      "ExaminedByDefault": true,
+      "ExtraSizeDown": 0,
+      "ExtraSizeForceAdd": false,
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "Height": 1,
+      "HideEntrails": false,
+      "InsuranceDisabled": false,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsLockedafterEquip": false,
+      "IsNotDeletableFromQuestStashAfterQuestComplete": false,
+      "IsSecretExitRequirement": false,
+      "IsSpecialSlotOnly": false,
+      "IsUnbuyable": false,
+      "IsUndiscardable": false,
+      "IsUngivable": false,
+      "IsUnremovable": false,
+      "IsUnsaleable": false,
+      "ItemSound": "mod",
+      "LeftHandItem": false,
+      "LootExperience": 5,
+      "MergesWithChildren": true,
+      "Name": "mount_keymod_strike_industries_4_inch_rail_section",
+      "NotShownInSlot": false,
+      "Prefab": {
+        "path": "hawks_delta_match.bundle",
+        "rcid": ""
+      },
+      "QuestItem": false,
+      "QuestStashMaxCount": 0,
+      "RagFairCommissionModifier": 1,
+      "RagfairLevelToTrade": 0,
+      "RarityPvE": "Common",
+      "RepairCost": 0,
+      "RepairSpeed": 0,
+      "ShortName": "mount_keymod_strike_industries_4_inch_rail_section",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "Unlootable": false,
+      "UnlootableFromSide": [],
+      "UnlootableFromSlot": "FirstPrimaryWeapon",
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "Weight": 0.071,
+      "Width": 1,
+      "CanPutIntoDuringTheRaid": true,
+      "CantRemoveFromSlotsDuringRaid": [],
+      "ForbidMissingVitalParts": false,
+      "ForbidNonEmptyContainers": false,
+      "Accuracy": 0,
+      "BlocksCollapsible": false,
+      "BlocksFolding": false,
+      "CategoryAnimationModId": 0,
+      "DoubleActionAccuracyPenaltyMult": 1,
+      "Durability": 100,
+      "EffectiveDistance": 0,
+      "Ergonomics": 2,
+      "HasShoulderContact": false,
+      "IsAnimated": false,
+      "Loudness": 0,
+      "MetascoreGroup": "Firepower",
+      "RaidModdable": true,
+      "Recoil": 0,
+      "SightingRange": 0,
+      "ToolModdable": true,
+      "UniqueAnimationModID": 0,
+      "Velocity": 0,
+      "CoolFactor": 1,
+      "HeatFactor": 1
+    },
+    "_proto": "55f96d6f4bdc2d5f408b4578"
+  },
+  "bowgrip": {
+    "_id": "b502a79c7363e52a278ea097",
+    "_name": "hawks_delta_bowgrip",
+    "_parent": "55818b224bdc2dde698b456f",
+    "_type": "Item",
+    "_props": {
+      "Grids": [],
+      "Slots": [],
+      "AnimationVariantsNumber": 0,
+      "BackgroundColor": "blue",
+      "CanRequireOnRagfair": false,
+      "CanSellOnRagfair": true,
+      "ConflictingItems": [],
+      "Description": "mount_keymod_strike_industries_4_inch_rail_section",
+      "DiscardLimit": -1,
+      "DiscardingBlock": false,
+      "ExamineExperience": 5,
+      "ExamineTime": 1,
+      "ExaminedByDefault": true,
+      "ExtraSizeDown": 0,
+      "ExtraSizeForceAdd": false,
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "Height": 1,
+      "HideEntrails": false,
+      "InsuranceDisabled": false,
+      "IsAlwaysAvailableForInsurance": false,
+      "IsLockedafterEquip": false,
+      "IsNotDeletableFromQuestStashAfterQuestComplete": false,
+      "IsSecretExitRequirement": false,
+      "IsSpecialSlotOnly": false,
+      "IsUnbuyable": false,
+      "IsUndiscardable": false,
+      "IsUngivable": false,
+      "IsUnremovable": false,
+      "IsUnsaleable": false,
+      "ItemSound": "mod",
+      "LeftHandItem": false,
+      "LootExperience": 5,
+      "MergesWithChildren": true,
+      "Name": "mount_keymod_strike_industries_4_inch_rail_section",
+      "NotShownInSlot": false,
+      "Prefab": {
+        "path": "hawks_delta_grip.bundle",
+        "rcid": ""
+      },
+      "QuestItem": false,
+      "QuestStashMaxCount": 0,
+      "RagFairCommissionModifier": 1,
+      "RagfairLevelToTrade": 0,
+      "RarityPvE": "Common",
+      "RepairCost": 0,
+      "RepairSpeed": 0,
+      "ShortName": "mount_keymod_strike_industries_4_inch_rail_section",
+      "StackMaxSize": 1,
+      "StackObjectsCount": 1,
+      "Unlootable": false,
+      "UnlootableFromSide": [],
+      "UnlootableFromSlot": "FirstPrimaryWeapon",
+      "UsePrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "Weight": 0.08,
+      "Width": 1,
+      "CanPutIntoDuringTheRaid": true,
+      "CantRemoveFromSlotsDuringRaid": [],
+      "ForbidMissingVitalParts": false,
+      "ForbidNonEmptyContainers": false,
+      "Accuracy": 0,
+      "BlocksCollapsible": false,
+      "BlocksFolding": false,
+      "CategoryAnimationModId": 0,
+      "DoubleActionAccuracyPenaltyMult": 1,
+      "Durability": 100,
+      "EffectiveDistance": 0,
+      "Ergonomics": 1,
+      "HasShoulderContact": false,
+      "IsAnimated": false,
+      "Loudness": 0,
+      "MetascoreGroup": "Firepower",
+      "RaidModdable": true,
+      "Recoil": 0,
+      "SightingRange": 0,
+      "ToolModdable": true,
+      "UniqueAnimationModID": 0,
+      "Velocity": 0,
+      "CoolFactor": 1,
+      "HeatFactor": 1
+    },
+    "_proto": "55f96d6f4bdc2d5f408b4578"
+  }
+}

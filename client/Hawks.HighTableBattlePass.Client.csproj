@@ -1,0 +1,48 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Version>0.1.0</Version>
+    <AssemblyName>Hawks.HighTableBattlePass.Client</AssemblyName>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference
+      Include="BepInEx.Unity.IL2CPP"
+      Version="6.0.0-be.94"
+      IncludeAssets="compile"
+      PrivateAssets="all"
+    />
+    <PackageReference
+      Include="EscapeFromTushonka.GameLibs"
+      Version="1.3.5.1-48982.8"
+      PrivateAssets="all"
+    />
+    <PackageReference
+      Include="SPTushonka.Modules"
+      Version="5.0.0"
+      IncludeAssets="compile"
+      PrivateAssets="all"
+    />
+    <PackageReference
+      Include="SPTushonka.Analyzers.IL2CPP"
+      Version="1.3.5.1-48982.8"
+      PrivateAssets="all"
+    />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Resources/frameless.bundle" LogicalName="ht_frameless" />
+    <EmbeddedResource Include="Resources/ADS_TakeOut.pcm" LogicalName="ht_rx8_ADS_TakeOut" />
+    <EmbeddedResource Include="Resources/MagOut.pcm" LogicalName="ht_rx8_MagOut" />
+    <EmbeddedResource Include="Resources/MagIn.pcm" LogicalName="ht_rx8_MagIn" />
+    <EmbeddedResource Include="Resources/shafts.bin" LogicalName="ht_compound_shafts" />
+    <EmbeddedResource Include="Resources/motion.bin" LogicalName="ht_compound_hands" />
+    <EmbeddedResource Include="Resources/Replace_Nock.pcm" LogicalName="ht_rx8_Replace_Nock" />
+    <EmbeddedResource Include="Resources/draw.pcm" LogicalName="ht_compound_prefire" />
+    <EmbeddedResource Include="Resources/optic_digits.png" LogicalName="ht_bow_digits" />
+    <EmbeddedResource Include="Resources/optic_rx8.png" LogicalName="ht_bow_rx8" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Resources/rxmotion.bin" LogicalName="ht_rx8_motion" />
+  </ItemGroup>
+</Project>
