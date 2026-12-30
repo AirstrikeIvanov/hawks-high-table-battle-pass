@@ -235,7 +235,21 @@ public class DP12Mod(
                 locales[code] = new()
                 {
                     Name = "DP-12 " + title + tint,
-                    ShortName = p.Label + (finish == 0 ? "" : " FDE"),
+                    ShortName =
+                        (
+                            p.Number switch
+                            {
+                                100 => "DP12 Bbl",
+                                102 => "Gemini",
+                                103 => "Sentry",
+                                110 => "DP12 HG",
+                                111 => "FTAC UL",
+                                112 => "Bulldog",
+                                113 => "FTAC CQ",
+                                >= 120 => $"ML {7 + i / 2 * 2}{(i % 2 == 0 ? "L" : "R")}",
+                                _ => p.Label,
+                            }
+                        ) + (finish == 0 ? "" : " FDE"),
                     Description = PartDescription(p.Number, code, finish != 0),
                 };
             }
@@ -387,6 +401,7 @@ public class DP12Mod(
         props.Slots = slots;
 
         props.Height = 2;
+        props.UseAltMountBone = true;
         props.Prefab = new()
         {
             Path = "assets/weapons/hawksdp12/weapon_hawks_dp12_container.bundle",
@@ -519,6 +534,7 @@ public class DP12Mod(
         props.Slots = slots;
         Register(Root, Fde, Price);
         var tan = templates.Items[Fde].Properties!;
+        tan.UseAltMountBone = true;
         tan.Prefab = new()
         {
             Path = "assets/weapons/hawksdp12/weapon_hawks_dp12_fde_container.bundle",

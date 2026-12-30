@@ -56,6 +56,28 @@ internal sealed partial class BowRig
             LoadInfrared();
     }
 
+    internal void RemoteInfrared()
+    {
+        if (
+            Application.isBatchMode
+            || !root
+            || !optical
+            || variable
+            || !CompoundBow.IsReplica(owner)
+        )
+            return;
+        rangePowered = RangeEnabled && !lowering;
+        if (irBeam)
+        {
+            if (rangePowered)
+                SyncInfrared();
+            if (irBeam && irBeam.gameObject.activeSelf != rangePowered)
+                irBeam.gameObject.SetActive(rangePowered);
+        }
+        else if (rangePowered && !irLoading && Time.unscaledTime >= retryIR)
+            LoadInfrared();
+    }
+
     async void LoadInfrared()
     {
         irLoading = true;
@@ -81,7 +103,7 @@ internal sealed partial class BowRig
                 clone.name = "HT Smart 1x IR";
                 var beam = clone.GetComponent<LaserBeam>();
                 beam.RayStart = 0;
-                beam.SetOwner(true);
+                beam.SetOwner(owner && owner.IsYourPlayer);
                 irBeam = beam;
                 releaseIR = release;
                 release = null;
@@ -114,7 +136,7 @@ internal sealed partial class BowRig
             var tr = root.transform;
             var origin = tr.TransformPoint(new Vector3(-.01875f, -.079f, .1475f));
             var direction = -tr.up;
-            if (Aiming && aim > .94f && !owner.IsLooking)
+            if (!thirdView && Aiming && aim > .94f && !owner.IsLooking)
             {
                 var cam = ViewCamera;
                 var eye = cam ? cam.transform : owner.CameraPosition;

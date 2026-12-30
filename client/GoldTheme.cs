@@ -61,7 +61,7 @@ internal sealed class GoldTheme
         return tex;
     }
 
-    static void Build(Texture2D logo)
+    internal static void Build(Texture2D logo)
     {
         var pixels = logo.GetPixels32();
         stencil = Texture(336, 112, (x, y) =>

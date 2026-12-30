@@ -45,7 +45,7 @@ public sealed class Banshee(
             "barrel",
             "603372b4da11d6478d5a07ff",
             "CMMG Banshee 9x19 8 inch barrel",
-            "Banshee 8 in",
+            "B9 8in",
             "A short, threaded 9x19 barrel for the CMMG Banshee.",
             12500
         );
@@ -54,7 +54,7 @@ public sealed class Banshee(
             "guard",
             "6034e3cb0ddce744014cb870",
             "CMMG Banshee short M-LOK handguard",
-            "Banshee M-LOK",
+            "B9 M-LOK",
             "A compact, free-floating handguard for the CMMG Banshee with M-LOK slots along both sides and the underside.",
             8500
         );
@@ -63,7 +63,7 @@ public sealed class Banshee(
             "upper",
             "602e63fb6335467b0c5ac94d",
             "CMMG Banshee 9x19 upper receiver",
-            "Banshee upper",
+            "B9 Upper",
             "An upper receiver for the CMMG Banshee 9x19 carbine with an integral Picatinny rail.",
             13500
         );

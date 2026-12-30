@@ -1,0 +1,42 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Version>0.2.0</Version>
+    <AssemblyName>Hawks.HighTableBattlePass.Fika</AssemblyName>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference
+      Include="BepInEx.Unity.IL2CPP"
+      Version="6.0.0-be.94"
+      IncludeAssets="compile"
+      PrivateAssets="all"
+    />
+    <PackageReference
+      Include="EscapeFromTushonka.GameLibs"
+      Version="1.3.5.1-48982.8"
+      PrivateAssets="all"
+    />
+    <PackageReference
+      Include="SPTushonka.Modules"
+      Version="5.0.0"
+      IncludeAssets="compile"
+      PrivateAssets="all"
+    />
+    <PackageReference
+      Include="SPTushonka.Analyzers.IL2CPP"
+      Version="1.3.5.1-48982.8"
+      PrivateAssets="all"
+    />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <FikaCore Condition="'$(FikaCore)' == ''"
+      >../../dependencies/BepInEx/plugins/Fika/Fika.Core.dll</FikaCore>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../client/Hawks.HighTableBattlePass.Client.csproj" Private="false" />
+    <Reference Include="Fika.Core" HintPath="$(FikaCore)" Private="false" />
+  </ItemGroup>
+</Project>

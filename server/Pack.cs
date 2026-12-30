@@ -47,7 +47,7 @@ public sealed partial class JohnWick(
                 "k_barrel",
                 "5f3e7801153b8571434a924c",
                 "Kimber TLE/RL II barrel",
-                "TLE barrel",
+                "TLE Bbl",
                 "A barrel for the Kimber TLE/RL II.",
                 12500
             );
@@ -56,7 +56,7 @@ public sealed partial class JohnWick(
                 "k_pistol_grip",
                 "5f3e778efcd9b651187d7201",
                 "Kimber TLE/RL II grip panels (Wood)",
-                "TLE grip",
+                "TLE Grip",
                 "A grip for the Kimber TLE/RL II.",
                 3900
             );
@@ -65,7 +65,7 @@ public sealed partial class JohnWick(
                 "k_reciever",
                 "5f3e7823ddc4f03b010e2045",
                 "Kimber TLE/RL II slide",
-                "TLE slide",
+                "TLE Sld",
                 "A slide for the Kimber TLE/RL II.",
                 14500
             );
@@ -74,7 +74,7 @@ public sealed partial class JohnWick(
                 "k_sight_rear",
                 "5f3e7897ddc4f03b010e204a",
                 "Kimber TLE/RL II rear sight",
-                "TLE rear sight",
+                "TLE RS",
                 "A rear sight for the Kimber TLE/RL II.",
                 2400
             );
@@ -83,7 +83,7 @@ public sealed partial class JohnWick(
                 "k_sight_front",
                 "5f3e78a7fbf956000b716b8e",
                 "Kimber TLE/RL II front sight",
-                "TLE front sight",
+                "TLE FS",
                 "A front sight for the Kimber TLE/RL II.",
                 1800
             );
@@ -101,7 +101,7 @@ public sealed partial class JohnWick(
                 "k_trigger",
                 "5f3e772a670e2a7b01739a52",
                 "Kimber TLE/RL II trigger",
-                "TLE trigger",
+                "TLE Trig",
                 "A trigger for the Kimber TLE/RL II.",
                 3600
             );
@@ -110,7 +110,7 @@ public sealed partial class JohnWick(
                 "k_hammer",
                 "5f3e76d86cda304dcc634054",
                 "Kimber TLE/RL II hammer",
-                "TLE hammer",
+                "TLE Hmr",
                 "A hammer for the Kimber TLE/RL II.",
                 3200
             );
@@ -119,7 +119,7 @@ public sealed partial class JohnWick(
                 "k_catch",
                 "5f3e777688ca2d00ad199d25",
                 "Kimber TLE/RL II slide stop",
-                "TLE slide stop",
+                "TLE Stop",
                 "A slide stop for the Kimber TLE/RL II.",
                 2000
             );
@@ -141,7 +141,7 @@ public sealed partial class JohnWick(
                 "c_barrel",
                 "5f3e7801153b8571434a924c",
                 "Combat Master barrel",
-                "TTI CM barrel",
+                "CM Bbl",
                 "A barrel for the Combat Master.",
                 20500
             );
@@ -150,7 +150,7 @@ public sealed partial class JohnWick(
                 "c_pistol_grip",
                 "5f3e778efcd9b651187d7201",
                 "Combat Master grip",
-                "TTI CM grip",
+                "CM Grip",
                 "A grip for the Combat Master.",
                 8600
             );
@@ -159,7 +159,7 @@ public sealed partial class JohnWick(
                 "c_reciever",
                 "5f3e7823ddc4f03b010e2045",
                 "Combat Master slide",
-                "TTI CM slide",
+                "CM Sld",
                 "A slide for the Combat Master.",
                 26200
             );
@@ -168,7 +168,7 @@ public sealed partial class JohnWick(
                 "c_sight_rear",
                 "5f3e7897ddc4f03b010e204a",
                 "Combat Master rear sight",
-                "TTI CM rear sight",
+                "CM RS",
                 "A rear sight for the Combat Master.",
                 4100
             );
@@ -177,7 +177,7 @@ public sealed partial class JohnWick(
                 "c_sight_front",
                 "5f3e78a7fbf956000b716b8e",
                 "Combat Master front sight",
-                "TTI CM front sight",
+                "CM FS",
                 "A front sight for the Combat Master.",
                 3600
             );
@@ -195,7 +195,7 @@ public sealed partial class JohnWick(
                 "c_trigger",
                 "5f3e772a670e2a7b01739a52",
                 "Combat Master trigger",
-                "TTI CM trigger",
+                "CM Trig",
                 "A trigger for the Combat Master.",
                 6200
             );
@@ -204,7 +204,7 @@ public sealed partial class JohnWick(
                 "c_hammer",
                 "5f3e76d86cda304dcc634054",
                 "Combat Master hammer",
-                "TTI CM hammer",
+                "CM Hmr",
                 "A hammer for the Combat Master.",
                 5400
             );
@@ -213,7 +213,7 @@ public sealed partial class JohnWick(
                 "c_catch",
                 "5f3e777688ca2d00ad199d25",
                 "Combat Master slide stop",
-                "TTI CM slide stop",
+                "CM Stop",
                 "A slide stop for the Combat Master.",
                 3200
             );
@@ -235,7 +235,7 @@ public sealed partial class JohnWick(
                 "v_barrel",
                 "5f3e7801153b8571434a924c",
                 "Pit Viper barrel",
-                "TTI PV barrel",
+                "PV Bbl",
                 "A barrel for the Pit Viper.",
                 20500
             );
@@ -244,7 +244,7 @@ public sealed partial class JohnWick(
                 "v_pistol_grip",
                 "5f3e778efcd9b651187d7201",
                 "Pit Viper grip",
-                "TTI PV grip",
+                "PV Grip",
                 "A grip for the Pit Viper.",
                 8600
             );
@@ -253,7 +253,7 @@ public sealed partial class JohnWick(
                 "v_reciever",
                 "5f3e7823ddc4f03b010e2045",
                 "Pit Viper slide",
-                "TTI PV slide",
+                "PV Sld",
                 "A slide for the Pit Viper.",
                 26200
             );
@@ -263,7 +263,7 @@ public sealed partial class JohnWick(
                 "v_sight_front",
                 "5f3e78a7fbf956000b716b8e",
                 "Pit Viper front sight",
-                "TTI PV front sight",
+                "PV FS",
                 "A front sight for the Pit Viper.",
                 3600
             );
@@ -273,7 +273,7 @@ public sealed partial class JohnWick(
                 "v_trigger",
                 "5f3e772a670e2a7b01739a52",
                 "Pit Viper trigger (Silver)",
-                "TTI PV trigger",
+                "PV Trig",
                 "A trigger for the Pit Viper.",
                 6200
             );
@@ -282,7 +282,7 @@ public sealed partial class JohnWick(
                 "v_hammer",
                 "5f3e76d86cda304dcc634054",
                 "Pit Viper hammer (Bronze)",
-                "TTI PV hammer",
+                "PV Hmr",
                 "A hammer for the Pit Viper.",
                 5400
             );
@@ -312,7 +312,7 @@ public sealed partial class JohnWick(
                 "d_pistol_grip",
                 "5f3e778efcd9b651187d7201",
                 "Sand Viper grip",
-                "TTI SV grip",
+                "SV Grip",
                 "A textured competition grip with a flared bronze magazine well.",
                 8600
             );
@@ -390,7 +390,7 @@ public sealed partial class JohnWick(
                 "l_pistol_grip",
                 "5f3e778efcd9b651187d7201",
                 "Kimber TLE/RL II grip panels (Black, dark screws)",
-                "TLE LAPD grip",
+                "LAPD Grip",
                 "A grip for the Kimber TLE/RL II LAPD.",
                 4200
             );
@@ -399,7 +399,7 @@ public sealed partial class JohnWick(
                 "l_reciever",
                 "5f3e7823ddc4f03b010e2045",
                 "Kimber TLE/RL II LAPD slide",
-                "TLE LAPD slide",
+                "LAPD Sld",
                 "A slide for the Kimber TLE/RL II LAPD.",
                 15800
             );
@@ -412,7 +412,7 @@ public sealed partial class JohnWick(
                 "l_hammer",
                 "5f3e76d86cda304dcc634054",
                 "Kimber TLE/RL II LAPD hammer",
-                "TLE LAPD hammer",
+                "LAPD Hmr",
                 "A hammer for the Kimber TLE/RL II LAPD.",
                 3700
             );
@@ -421,7 +421,7 @@ public sealed partial class JohnWick(
                 "l_catch",
                 "5f3e777688ca2d00ad199d25",
                 "Kimber TLE/RL II LAPD slide stop",
-                "TLE LAPD slide stop",
+                "LAPD Stop",
                 "A slide stop for the Kimber TLE/RL II LAPD.",
                 2200
             );
@@ -444,7 +444,7 @@ public sealed partial class JohnWick(
                 "s_pistol_grip",
                 "5f3e778efcd9b651187d7201",
                 "Kimber TLE/RL II grip panels (Black, stainless screws)",
-                "TLE SS grip",
+                "TLE SS Grip",
                 "A grip for the Kimber TLE/RL II Stainless.",
                 4500
             );
@@ -453,7 +453,7 @@ public sealed partial class JohnWick(
                 "s_reciever",
                 "5f3e7823ddc4f03b010e2045",
                 "Kimber TLE/RL II Stainless slide",
-                "TLE SS slide",
+                "TLE SS Sld",
                 "A slide for the Kimber TLE/RL II Stainless.",
                 16900
             );
@@ -462,7 +462,7 @@ public sealed partial class JohnWick(
                 "s_sight_rear",
                 "5f3e7897ddc4f03b010e204a",
                 "Kimber TLE/RL II Stainless rear sight",
-                "TLE SS rear sight",
+                "TLE SS RS",
                 "A rear sight for the Kimber TLE/RL II Stainless.",
                 2600
             );
@@ -483,7 +483,7 @@ public sealed partial class JohnWick(
                 "s_catch",
                 "5f3e777688ca2d00ad199d25",
                 "Kimber TLE/RL II Stainless slide stop",
-                "TLE SS slide stop",
+                "TLE SS Stop",
                 "A slide stop for the Kimber TLE/RL II Stainless.",
                 2400
             );
@@ -545,12 +545,22 @@ public sealed partial class JohnWick(
         );
         RegisterValuables();
         RegisterStiletto();
+        RegisterPencil();
         RegisterContender();
         RegisterMk23();
+        RegisterLuger();
+        RegisterDetonics();
+        RegisterLongPistol(true);
+        RegisterLongPistol(false);
+        RegisterRifle(true);
+        RegisterRifle(false);
+        RegisterAbiRifle(true);
+        RegisterAbiRifle(false);
         RegisterDelta();
         RegisterSuper45();
         GoldDogTag.Register(customItems, templates, locales);
         RegisterPistolMastery(globals);
+        ApplyWeaponText();
         return Task.CompletedTask;
     }
 
@@ -713,10 +723,10 @@ public sealed partial class JohnWick(
             // Mass in kg, ergonomics, recoil modifier, accuracy modifier.
             "adapter" => (0.019, -1, 0, 0),
             "rmr" => (0.026, -1, 0, 0),
-            "main" when viper => (0.267, 79, 0, 0),
+            "main" when viper => (0.267, 84, 0, 0),
             "reciever" when viper => (0.286, 4, -2, 0),
             "barrel" when viper => (0.144, -1, -3, 0),
-            "main" => competition ? (0.208, 80, 0, 0) : (0.315, 77, 0, 0),
+            "main" => competition ? (0.208, 85, 0, 0) : (0.315, 84, 0, 0),
             "barrel" => competition ? (0.161, -1, -3, 0) : (0.115, -1, -2, 0),
             "pistol_grip" => competition
                 ? (0.132, 5, -2, 0)
@@ -739,14 +749,9 @@ public sealed partial class JohnWick(
         }
         else
         {
-            props.RecoilForceUp =
-                viper ? 323 * 0.95
-                : competition ? 323
-                : 432;
-            props.RecoilForceBack =
-                viper ? 255 * 0.95
-                : competition ? 255
-                : 320;
+            var recoilScale = viper ? 0.95 * 0.85 : 0.85;
+            props.RecoilForceUp = competition ? 323 * recoilScale : 432;
+            props.RecoilForceBack = competition ? 255 * recoilScale : 320;
         }
         if (group == "barrel")
         {

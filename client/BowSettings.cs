@@ -4,16 +4,29 @@ namespace Hawks.HighTableBattlePass;
 
 internal static class BowSettings
 {
+    static ConfigEntry<bool> disableAutoReload;
+    internal static bool DisableAutoReload => disableAutoReload?.Value ?? false;
     static ConfigEntry<int> speed,
         gravity,
         damage;
-    internal static float Speed => speed?.Value ?? 110;
-    internal static float Damage => (damage?.Value ?? 100) / 100f;
-    internal static float Gravity => (gravity?.Value ?? 40) / 100f;
+    internal static (int Speed, int Gravity, int Damage)? Remote;
+    internal static System.Action Changed;
+    internal static (int, int, int) Local => (speed.Value, gravity.Value, damage.Value);
+    internal static float Speed => Remote?.Speed ?? speed?.Value ?? 110;
+    internal static float Damage => (Remote?.Damage ?? damage?.Value ?? 100) / 100f;
+    internal static float Gravity => (Remote?.Gravity ?? gravity?.Value ?? 40) / 100f;
 
     internal static void Bind(ConfigFile config)
     {
         const string section = "Compound Bow";
+        disableAutoReload = config.Bind(
+            section,
+            "Disable automatic reload",
+            false,
+            new ConfigDescription(
+                "取消自动装填。开启后，射击后按 R 手动搭箭。RX8 箭匣仍会正常供箭。"
+            )
+        );
         speed = config.Bind(
             section,
             "Arrow velocity (m per s)",
@@ -41,5 +54,7 @@ internal static class BowSettings
                 new AcceptableValueRange<int>(1, 500)
             )
         );
+        foreach (var entry in new[] { speed, gravity, damage })
+            entry.SettingChanged += (_, _) => Changed?.Invoke();
     }
 }

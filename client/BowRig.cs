@@ -321,6 +321,7 @@ internal sealed partial class BowRig
         if (thirdView)
         {
             PresentThird();
+            RemoteInfrared();
             return;
         }
         if (hands != null && optical && !variable)

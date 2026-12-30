@@ -56,7 +56,7 @@ internal static partial class CompoundBow
             _ => null,
         };
 
-    static float Length(string template) =>
+    internal static float Length(string template) =>
         template switch
         {
             "553d91e681e6ea9fee9bb4af" => 0.8572091f,
@@ -238,6 +238,8 @@ internal static partial class CompoundBow
                 )
             )
                 name = "AimFullChangeClip";
+            if (Controller._player.IsYourPlayer)
+                SendAction(Controller._player, name, 0);
             aimedReleaseFrame = -10;
             if (Controller._player.IsYourPlayer)
                 log.LogInfo("Bow action ht_compound_" + (Third ? "3P_" : "1P_") + name);
@@ -256,6 +258,11 @@ internal static partial class CompoundBow
         {
             if (!autoNock)
                 return;
+            if (BowSettings.DisableAutoReload)
+            {
+                autoNock = false;
+                return;
+            }
             var player = Controller._player;
             if (
                 stowing
@@ -478,6 +485,7 @@ internal static partial class CompoundBow
             float now = Time.time;
             if (Power < .01f)
             {
+                SendAction(Controller._player, "CancelFullBow", 0);
                 Rig?.Pose(Rig.Find("FullBowOn"), 0, false);
                 Play("Idle");
                 return false;
@@ -496,7 +504,11 @@ internal static partial class CompoundBow
                 Controller.SetTriggerPressed(false);
                 ResetTrigger = false;
             }
-            if (Drawing && (!Loaded || Controller._isInventoryOpened || !Application.isFocused))
+            if (
+                Drawing
+                && !IsReplica(Controller._player)
+                && (!Loaded || Controller._isInventoryOpened || !Application.isFocused)
+            )
                 Cancel();
             if (Pending && Time.time - Released > 1f)
                 Cancel();
@@ -513,6 +525,8 @@ internal static partial class CompoundBow
             if (FinishDraw())
                 return;
             if (AdvanceRemoval())
+                return;
+            if (AdvanceInsertion())
                 return;
             FinishRX8Shot();
             if (!stowing && !Swapping && Rig != null && Time.time >= nextCheck)
@@ -532,17 +546,15 @@ internal static partial class CompoundBow
                 }
             }
             if (Rig == null)
-            {
                 Bind();
-                if (Rig == null)
-                    return;
-            }
-            if (AdvanceSwap())
+            if (AdvanceSwap() || Rig == null)
                 return;
             if (
                 rxDraw == IntPtr.Zero
                 && Controller._player.IsYourPlayer
                 && !Controller.IsInSpawnOperation()
+                && !Controller.IsInReloadOperation()
+                && !Swapping
                 && !stowing
                 && !Loaded
                 && !Pending
@@ -583,7 +595,7 @@ internal static partial class CompoundBow
                     log.LogWarning("Bow automatic reload: " + ex);
                 }
             }
-            Rig.Loaded = Loaded;
+            Rig.Loaded = Loaded || (Drawing && IsReplica(Controller._player));
             if (Loaded)
                 Rig.SelectArrow(ArrowKey(Controller.Weapon.Chambers[0].ContainedItem.TemplateId));
             Rig.RangeEnabled = RangeOn && !Controller._isInventoryOpened && !stowing;
@@ -613,6 +625,17 @@ internal static partial class CompoundBow
                 }
                 return;
             }
+            if (replicaDuration > 0 && Time.time - replicaAt < replicaDuration)
+            {
+                Rig.Pose(
+                    Rig.Find("FullBowOn"),
+                    0,
+                    false,
+                    "RX8Swap",
+                    Time.time - replicaAt + replicaOffset
+                );
+                return;
+            }
             if (Action == "Idle")
             {
                 Rig.Pose(Rig.Find("FullBowOn"), 0, false);
@@ -631,6 +654,7 @@ internal static partial class CompoundBow
                 nocking
                 && elapsed > .12f
                 && !Loaded
+                && !IsReplica(Controller._player)
                 && Controller.CurrentOperation?.TryCast<FC.ReloadSingleBarrelOperation>() == null
                 && Controller.CurrentOperation?.TryCast<FC.ReloadMultiBarrelOperation>() == null
             )
@@ -684,7 +708,11 @@ internal static partial class CompoundBow
             Drawing = false;
             Pending = false;
             bool fed = magazine != IntPtr.Zero;
-            autoNock = !fed && !stowing && Controller._player.IsYourPlayer;
+            autoNock =
+                !BowSettings.DisableAutoReload
+                && !fed
+                && !stowing
+                && Controller._player.IsYourPlayer;
             shotOperation = fed
                 ? (Controller.CurrentOperation?.Pointer ?? IntPtr.Zero)
                 : IntPtr.Zero;
@@ -782,26 +810,35 @@ internal static partial class CompoundBow
             if (gun == null || gun.TemplateId != Bow)
                 return;
             var c = __instance.Controller;
-            if (c._player.IsYourPlayer && localBow != null)
-                Clear(localBow.Controller);
-            Clear(c);
-            var parent = c._weaponPrefab ? c._weaponPrefab.transform : c.WeaponRoot;
-            if (!parent)
-                return;
-            var state = new State
-            {
-                Parent = parent,
-                Controller = c,
-                Weapon = gun.Pointer,
-                Third = !c._player.IsYourPlayer || !c._player.FirstPersonPointOfView,
-            };
-            state.Driver = parent.gameObject.AddComponent<BowDriver>();
-            controllers[c.Pointer] = drivers[state.Driver.Pointer] = weapons[gun.Pointer] = state;
-            if (c._player.IsYourPlayer)
-                localBow = state;
-            state.WatchDraw(__instance);
-            state.Bind();
+            BindController(c, __instance);
         }
+    }
+
+    static void BindController(FC c, FC.SpawnOperation op)
+    {
+        var gun = c.Weapon;
+        if (c._player.IsYourPlayer && localBow != null)
+            Clear(localBow.Controller);
+        Clear(c);
+        var parent = c._weaponPrefab ? c._weaponPrefab.transform : c.WeaponRoot;
+        if (!parent)
+            return;
+        var state = new State
+        {
+            Parent = parent,
+            Controller = c,
+            Weapon = gun.Pointer,
+            Third = !c._player.IsYourPlayer || !c._player.FirstPersonPointOfView,
+        };
+        state.Driver = parent.gameObject.AddComponent<BowDriver>();
+        controllers[c.Pointer] = drivers[state.Driver.Pointer] = weapons[gun.Pointer] = state;
+        if (c._player.IsYourPlayer)
+            localBow = state;
+        if (op != null)
+            state.WatchDraw(op);
+        else
+            state.Action = "Idle";
+        state.Bind();
     }
 
     sealed class BowEnd : ModulePatch
@@ -831,6 +868,21 @@ internal static partial class CompoundBow
                 || state.Controller.Weapon?.TemplateId != Bow
             )
                 return true;
+            // OnlyBarrel treats a second reload as an ejection, even for a live arrow.
+            // Keep explicit inventory changes, empty chambers and RX8 swaps native.
+            if (
+                (
+                    __0
+                    is EFT.InputSystem.ECommand.ReloadWeapon
+                        or EFT.InputSystem.ECommand.QuickReloadWeapon
+                )
+                && state.Loaded
+                && state.Controller.Weapon.GetCurrentMagazine() == null
+            )
+            {
+                __result = EFT.InputSystem.InputNode.ETranslateResult.Block;
+                return false;
+            }
             if (
                 __0
                 is EFT.InputSystem.ECommand.LeftStanceToggle
@@ -852,6 +904,7 @@ internal static partial class CompoundBow
             {
                 state.ToggleFrame = Time.frameCount;
                 state.RangeOn = !state.RangeOn;
+                SendAction(state.Controller._player, state.RangeOn ? "RangeOn" : "RangeOff", 0);
                 state.Rig.RangeEnabled = state.RangeOn;
                 return true; // pass through to any other tactical devices
             }
@@ -873,6 +926,8 @@ internal static partial class CompoundBow
             if (__0 && __instance.Weapon?.TemplateId == Bow && !Strung(__instance.Weapon))
                 return false;
             if (!controllers.TryGetValue(__instance.Pointer, out var s))
+                return true;
+            if (IsReplica(__instance._player))
                 return true;
             if (!__instance._player.IsYourPlayer)
             {
@@ -1016,19 +1071,41 @@ internal static partial class CompoundBow
         protected override MethodBase GetTargetMethod() =>
             AccessTools.Method(typeof(FC), nameof(FC.InitiateShot));
 
-        [PatchPrefix]
+        [PatchPrefix, HarmonyPriority(Priority.First)]
         static bool Prefix(FC __instance, Ammo __1, Vector3 __2, ref Vector3 __3, out int __state)
         {
             __state = -1;
             if (__instance.Weapon?.TemplateId == Bow && !Strung(__instance.Weapon))
                 return false;
             if (
-                !controllers.TryGetValue(__instance.Pointer, out var s)
-                || __1 == null
-                || ArrowKey(__1.TemplateId) == null
-                || (!s.Pending && s.Controller._player.IsYourPlayer)
+                __instance.Weapon?.TemplateId == Bow
+                && IsReplica(__instance._player)
+                && !controllers.ContainsKey(__instance.Pointer)
             )
+                BindController(__instance, null);
+            if (__1 == null || ArrowKey(__1.TemplateId) == null)
                 return true;
+            if (!controllers.TryGetValue(__instance.Pointer, out var s))
+            {
+                // A dedicated host may have no view model or animation driver.
+                if (
+                    HostRaid
+                    && __instance.Weapon?.TemplateId == Bow
+                    && __instance.BallisticsCalculator != null
+                )
+                    __state = __instance.BallisticsCalculator.ActiveShotsCount;
+                return true;
+            }
+            if (!s.Pending && s.Controller._player.IsYourPlayer)
+                return true;
+            if (IsReplica(__instance._player))
+            {
+                s.Power = s.TakePower();
+                __state = __instance.BallisticsCalculator.ActiveShotsCount;
+                return true;
+            }
+            if (__instance._player.IsYourPlayer)
+                SendAction(__instance._player, "Release", s.Power);
             if (s.Rig != null)
             {
                 var axis = __instance.WeaponDirection;
@@ -1052,12 +1129,35 @@ internal static partial class CompoundBow
         [PatchPostfix]
         static void Postfix(FC __instance, Ammo __1, int __state)
         {
-            if (__state < 0 || !controllers.TryGetValue(__instance.Pointer, out var s))
+            if (__state < 0)
                 return;
             var calculator = __instance.BallisticsCalculator;
+            if (!controllers.TryGetValue(__instance.Pointer, out var s))
+            {
+                if (!HostRaid || __instance.Weapon?.TemplateId != Bow)
+                    return;
+                var gameplay = new BowGameplay(__instance.Weapon);
+                var rates = BowGameplay.Rates(
+                    TakePower(__instance.Weapon.Id, 1f),
+                    ArrowKey(__1.TemplateId) == "arrowmulti"
+                );
+                for (int i = __state; i < calculator.ActiveShotsCount; i++)
+                {
+                    var shot = calculator.GetActiveShot(i);
+                    if (
+                        shot?.Ammo?.Pointer != __1.Pointer
+                        || shot.Weapon?.Pointer != __instance.Weapon.Pointer
+                    )
+                        continue;
+                    ApplyArrowVelocity(shot, gameplay.LaunchSpeed * rates.speed);
+                    shot.Damage *= rates.damage * BowSettings.Damage;
+                    TrackArrow(shot, null, __1.TemplateId, __instance._player);
+                }
+                return;
+            }
             bool fired = false;
             var (scale, damage) = BowGameplay.Rates(
-                s.Pending ? s.Power : 1f,
+                (s.Pending || IsReplica(s.Controller._player)) ? s.Power : 1f,
                 ArrowKey(__1.TemplateId) == "arrowmulti"
             );
             for (int i = __state; i < calculator.ActiveShotsCount; i++)
@@ -1065,7 +1165,7 @@ internal static partial class CompoundBow
                 var shot = calculator.GetActiveShot(i);
                 if (shot?.Ammo?.Pointer != __1.Pointer || shot.Weapon?.Pointer != s.Weapon)
                     continue;
-                if (!s.Pending)
+                if (!s.Pending && !IsReplica(s.Controller._player))
                     s.Power = 1;
                 s.Prone = s.Controller._player.IsInPronePose;
 

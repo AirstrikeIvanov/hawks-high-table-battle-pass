@@ -78,6 +78,7 @@ public sealed partial class JohnWick
         g.WeapClass = templates.Items[pistol].Properties!.WeapClass;
         g.AmmoCaliber = "Caliber762x51";
         g.DefAmmo = "58dd3ad986f77403051cba8f";
+        g.Ergonomics = 42 - (b.Ergonomics ?? 0);
         g.CanSellOnRagfair = false;
         var ammo = templates
             .Items.Values.Where(t =>

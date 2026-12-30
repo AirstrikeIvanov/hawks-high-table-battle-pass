@@ -15,11 +15,12 @@ using UnityEngine.UI;
 
 namespace Hawks.HighTableBattlePass;
 
-[BepInPlugin("team.aminus.high-table-battle-pass", "Hawks's Battlepass : The High Table", "0.1.0")]
+[BepInDependency("com.fika.core", BepInDependency.DependencyFlags.SoftDependency)]
+[BepInPlugin("team.aminus.high-table-battle-pass", "Hawks's Battlepass : The High Table", "0.2.0")]
 public sealed class Plugin : BepInEx.Unity.IL2CPP.BasePlugin
 {
-    const string Extra = "745a2fe79a592c82ed841af6",
-        BaseId = "6a27da69f3610ccfe5e71ab5";
+    const string Extra = PassPage.High;
+    static string pairedId;
     static bool selected;
     static BepInEx.Logging.ManualLogSource logger;
     static Switcher current;
@@ -35,6 +36,26 @@ public sealed class Plugin : BepInEx.Unity.IL2CPP.BasePlugin
         BowSettings.Bind(Config);
         CoinRates.Bind(Config);
         CompoundBow.Load(Log);
+        if (BepInEx.Unity.IL2CPP.IL2CPPChainloader.Instance.Plugins.ContainsKey("com.fika.core"))
+        {
+            try
+            {
+                var path = Path.Combine(
+                    Path.GetDirectoryName(typeof(Plugin).Assembly.Location),
+                    "Hawks.HighTableBattlePass.Fika.bytes"
+                );
+                Assembly
+                    .Load(File.ReadAllBytes(path))
+                    .GetType("Hawks.HighTableBattlePass.Sync.Link", true)
+                    .GetMethod("Start")
+                    .Invoke(null, null);
+            }
+            catch (Exception e)
+            {
+                CompoundBow.NetworkRequired = true;
+                Log.LogError("Fika sync unavailable. Raid arrow spawning disabled: " + e);
+            }
+        }
         Il2CppInterop.Runtime.Injection.ClassInjector.RegisterTypeInIl2Cpp<PageLifetime>();
         Il2CppInterop.Runtime.Injection.ClassInjector.RegisterTypeInIl2Cpp<GoldGlow>();
         Il2CppInterop.Runtime.Injection.ClassInjector.RegisterTypeInIl2Cpp<ReceiptLifetime>();
@@ -71,8 +92,25 @@ public sealed class Plugin : BepInEx.Unity.IL2CPP.BasePlugin
         {
             PassPage.Reset();
             CoinPayment.Prepare();
-            if (selected && __0?.Id.ToString() == BaseId)
-                __0 = Find(__1, Extra) ?? __0;
+            if (
+                pairedId != null
+                && __1?._battlePasses?.Count == 2
+                && (__0?.Id.ToString() == pairedId || __0?.Id.ToString() == Extra)
+                && Find(__1, pairedId) != null
+                && Find(__1, Extra) != null
+            )
+                __0 = Find(__1, selected ? Extra : pairedId) ?? __0;
+            if (__0?.Id.ToString() == Extra && !GoldTheme.Metal)
+            {
+                try
+                {
+                    GoldTheme.Build(LoadArt());
+                }
+                catch (Exception ex)
+                {
+                    logger.LogError(ex);
+                }
+            }
         }
 
         [PatchPostfix]
@@ -112,26 +150,31 @@ public sealed class Plugin : BepInEx.Unity.IL2CPP.BasePlugin
         try
         {
             var controller = profile?.BattlePass;
-            var original = Find(controller, BaseId);
+            var list = controller?._battlePasses;
             var extra = Find(controller, Extra);
-            if (original == null || extra == null)
+            // SeasonBackport owns selection and loads only the selected pass.
+            BattlePass original = null;
+            if (
+                extra != null
+                && list.Count == 2
+                && !BepInEx.Unity.IL2CPP.IL2CPPChainloader.Instance.Plugins.ContainsKey(
+                    "com.sptushonka.seasonbackport.client"
+                )
+            )
+                original = list[0].Id.ToString() == Extra ? list[1] : list[0];
+
+            var id = original?.Id.ToString();
+            if (id != pairedId || current?.Widget != widget)
+                selected = false;
+            pairedId = id;
+            if (extra == null || (original == null && list.Count != 1))
             {
                 selected = false;
                 if (current?.Widget == widget)
                     current.Hide();
                 return;
             }
-            if (!art)
-            {
-                var file = Path.Combine(
-                    Path.GetDirectoryName(typeof(Plugin).Assembly.Location),
-                    "HighTable_336x112.png"
-                );
-                art = new Texture2D(2, 2, TextureFormat.RGBA32, false);
-                if (!ImageConversion.LoadImage(art, File.ReadAllBytes(file), false))
-                    throw new IOException(file);
-                art.wrapMode = TextureWrapMode.Clamp;
-            }
+            LoadArt();
             if (current?.Widget != widget)
                 current = new Switcher(widget);
             current.Show(original, extra);
@@ -141,6 +184,21 @@ public sealed class Plugin : BepInEx.Unity.IL2CPP.BasePlugin
             selected = false;
             logger.LogError(ex);
         }
+    }
+
+    static Texture2D LoadArt()
+    {
+        if (art)
+            return art;
+        var file = Path.Combine(
+            Path.GetDirectoryName(typeof(Plugin).Assembly.Location),
+            "HighTable_336x112.png"
+        );
+        var texture = new Texture2D(2, 2, TextureFormat.RGBA32, false);
+        if (!ImageConversion.LoadImage(texture, File.ReadAllBytes(file), false))
+            throw new IOException(file);
+        texture.wrapMode = TextureWrapMode.Clamp;
+        return art = texture;
     }
 
     internal static RectTransform Box(
@@ -260,8 +318,8 @@ public sealed class Plugin : BepInEx.Unity.IL2CPP.BasePlugin
         {
             normal = a;
             high = b;
-            left.SetActive(true);
-            right.SetActive(true);
+            left.SetActive(a != null);
+            right.SetActive(a != null);
             Render();
         }
 
@@ -289,7 +347,8 @@ public sealed class Plugin : BepInEx.Unity.IL2CPP.BasePlugin
 
         void Render()
         {
-            var pages = (selected ? high : normal)._pages;
+            bool showHigh = normal == null || selected;
+            var pages = (showHigh ? high : normal)._pages;
             int count = 0,
                 done = 0;
             for (int i = 0; i < pages.Count; i++)
@@ -299,7 +358,7 @@ public sealed class Plugin : BepInEx.Unity.IL2CPP.BasePlugin
             }
             Widget._data = new SeasonWidgetData(done, count, Widget._data.AvailableSeasonalRewards);
             Widget.UpdateBattlePassRewards();
-            SetLogo(selected);
+            SetLogo(showHigh);
         }
     }
 }

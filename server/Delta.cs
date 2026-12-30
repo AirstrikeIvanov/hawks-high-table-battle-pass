@@ -260,7 +260,7 @@ public sealed partial class JohnWick
             "limbs",
             "5b5f75c686f774094242f19f",
             "Standard bow limbs",
-            "Standard bow limbs",
+            "Std Limbs",
             "Standard bow limbs for compound archery.",
             14500
         );
@@ -268,7 +268,7 @@ public sealed partial class JohnWick
             "power",
             "5b5f75c686f774094242f19f",
             "Reinforced bow limbs",
-            "Reinforced bow limbs",
+            "Reinf Limbs",
             "Reinforced bow limbs for compound archery.",
             22000
         );
@@ -276,7 +276,7 @@ public sealed partial class JohnWick
             "dex",
             "5b5f75c686f774094242f19f",
             "Agility bow limbs",
-            "Agility bow limbs",
+            "Agile Limbs",
             "Agility bow limbs for compound archery.",
             18500
         );
@@ -284,7 +284,7 @@ public sealed partial class JohnWick
             "bowgrip",
             "5b5f755f86f77447ec5d770e",
             "Standard bow grip",
-            "Standard bow grip",
+            "Std Grip",
             "Standard bow grip for compound archery.",
             1700
         );
@@ -292,7 +292,7 @@ public sealed partial class JohnWick
             "stable",
             "5b5f755f86f77447ec5d770e",
             "Stability bow grip",
-            "Stability bow grip",
+            "Stable Grip",
             "Stability bow grip for compound archery.",
             3800
         );
@@ -300,7 +300,7 @@ public sealed partial class JohnWick
             "speed",
             "5b5f755f86f77447ec5d770e",
             "Speed bow grip",
-            "Speed bow grip",
+            "Speed Grip",
             "Speed bow grip for compound archery.",
             4100
         );
@@ -308,7 +308,7 @@ public sealed partial class JohnWick
             "string",
             "5b5f755f86f77447ec5d770e",
             "Standard cam and string set",
-            "Standard cam and string set",
+            "Std String",
             "Standard cam and string set for compound archery.",
             3600
         );
@@ -316,7 +316,7 @@ public sealed partial class JohnWick
             "enhanced",
             "5b5f755f86f77447ec5d770e",
             "Reinforced cam and string set",
-            "Reinforced cam and string set",
+            "Reinf String",
             "Reinforced cam and string set for compound archery.",
             6800
         );
@@ -324,7 +324,7 @@ public sealed partial class JohnWick
             "rest",
             "5b5f755f86f77447ec5d770e",
             "Standard arrow rest",
-            "Standard arrow rest",
+            "Std Rest",
             "Standard arrow rest for compound archery.",
             1900
         );
@@ -332,7 +332,7 @@ public sealed partial class JohnWick
             "lock",
             "5b5f755f86f77447ec5d770e",
             "Locking arrow rest",
-            "Locking arrow rest",
+            "Lock Rest",
             "Locking arrow rest for compound archery.",
             3300
         );
@@ -340,7 +340,7 @@ public sealed partial class JohnWick
             "rx8",
             "5b5f755f86f77447ec5d770e",
             "RX8 riser",
-            "RX8 riser",
+            "RX8 Body",
             "RX8 riser for compound archery.",
             6200
         );
@@ -348,7 +348,7 @@ public sealed partial class JohnWick
             "mag6",
             "5b5f754a86f774094242f19b",
             "RX8 six-arrow magazine",
-            "RX8 six-arrow magazine",
+            "RX8 Mag 6",
             "RX8 six-arrow magazine for compound archery.",
             9700
         );
@@ -356,7 +356,7 @@ public sealed partial class JohnWick
             "release",
             "5b5f755f86f77447ec5d770e",
             "Standard bow release",
-            "Standard bow release",
+            "Std Release",
             "Standard bow release for compound archery.",
             2600
         );
@@ -364,7 +364,7 @@ public sealed partial class JohnWick
             "bowmatch",
             "5b5f755f86f77447ec5d770e",
             "Competition bow release",
-            "Competition bow release",
+            "Match Rel",
             "Competition bow release for compound archery.",
             4400
         );
@@ -372,7 +372,7 @@ public sealed partial class JohnWick
             "rod",
             "5b5f755f86f77447ec5d770e",
             "Bow stabilizer",
-            "Bow stabilizer",
+            "Std Stab",
             "Bow stabilizer for compound archery.",
             3300
         );
@@ -380,7 +380,7 @@ public sealed partial class JohnWick
             "heavy",
             "5b5f755f86f77447ec5d770e",
             "Heavy bow stabilizer",
-            "Heavy bow stabilizer",
+            "Heavy Stab",
             "Heavy bow stabilizer for compound archery.",
             5100
         );
@@ -388,7 +388,7 @@ public sealed partial class JohnWick
             "side",
             "5b5f755f86f77447ec5d770e",
             "Side stabilizer",
-            "Side stabilizer",
+            "Side Stab",
             "Side stabilizer for compound archery.",
             4600
         );
@@ -396,7 +396,7 @@ public sealed partial class JohnWick
             "pin",
             "5b5f755f86f77447ec5d770e",
             "Bow pin sight",
-            "Bow pin sight",
+            "Pin Sight",
             "Bow pin sight for compound archery.",
             1100
         );
@@ -404,7 +404,7 @@ public sealed partial class JohnWick
             "smart",
             "5b5f755f86f77447ec5d770e",
             "Smart bow red dot 1x",
-            "Smart bow red dot 1x",
+            "Smart 1x",
             "Smart bow red dot 1x for compound archery.",
             14600
         );
@@ -412,7 +412,7 @@ public sealed partial class JohnWick
             "zoom",
             "5b5f755f86f77447ec5d770e",
             "Smart bow sight 2-4x",
-            "Smart bow sight 2-4x",
+            "Smart 2-4x",
             "Smart bow sight 2-4x for compound archery.",
             26400
         );
@@ -420,7 +420,7 @@ public sealed partial class JohnWick
             "opticrx",
             "5b5f755f86f77447ec5d770e",
             "RX8 frameless bow sight",
-            "RX8 frameless bow sight",
+            "RX8 FL",
             "RX8 frameless bow sight for compound archery.",
             24800
         );

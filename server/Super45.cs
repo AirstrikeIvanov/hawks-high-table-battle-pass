@@ -25,24 +25,24 @@ public sealed partial class JohnWick
                 {
                     ["en"] = new()
                     {
-                        Name = ".45 Super Xtreme Penetrator",
-                        ShortName = ".45 Super",
+                        Name = ".45 ACP Super Xtreme Penetrator",
+                        ShortName = ".45 ACP Super",
                         Description =
-                            "A .45 Super cartridge with a nickel-plated case and a copper projectile with a distinctive cross-shaped tip.",
+                            "A .45 ACP Super cartridge with a nickel-plated case and a copper projectile with a distinctive cross-shaped tip.",
                     },
                     ["ch"] = new()
                     {
-                        Name = ".45 Super Xtreme Penetrator 穿透弹",
-                        ShortName = ".45 Super",
+                        Name = ".45 ACP Super Xtreme Penetrator 穿透弹",
+                        ShortName = ".45 ACP Super",
                         Description =
-                            "一枚采用镀镍弹壳的 .45 Super 弹药，铜制弹头前端呈独特的十字形。",
+                            "一枚采用镀镍弹壳的 .45 ACP Super 弹药，铜制弹头前端呈独特的十字形。",
                     },
                     ["jp"] = new()
                     {
-                        Name = ".45 Super Xtreme Penetrator",
-                        ShortName = ".45 Super",
+                        Name = ".45 ACP Super Xtreme Penetrator",
+                        ShortName = ".45 ACP Super",
                         Description =
-                            "ニッケルメッキの薬莢を使用した.45 Super弾。銅製の弾頭は先端が十字形になっている。",
+                            "ニッケルメッキの薬莢を使用した.45 ACP Super弾。銅製の弾頭は先端が十字形になっている。",
                     },
                 },
             }

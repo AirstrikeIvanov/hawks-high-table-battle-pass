@@ -26,7 +26,86 @@ internal static partial class CompoundBow
 {
     static ArrowScene scene;
     static GameWorld world;
-    static Material white;
+    static Material white,
+        green;
+    static Mesh nockMesh;
+
+    // A loot prefab can return to the object pool without being destroyed.
+    static readonly List<(LootItem loot, string id, GameObject marker)> nocks = new();
+
+    static void EnsureArrowScene(GameWorld game)
+    {
+        if (!scene || game != world)
+        {
+            if (scene != null)
+                EndArrows(scene.Pointer);
+            world = game;
+            scene = game.gameObject.AddComponent<ArrowScene>();
+        }
+        scene.enabled = true;
+    }
+
+    static void LightNock(Transform shaft, Vector3 forward, LootItem loot = null)
+    {
+        if (!shaft || !world || !world.MainPlayer)
+            return;
+        if (!green)
+        {
+            var shader = Shader.Find("Sprites/Default");
+            if (!shader)
+                return;
+            green = new Material(shader) { color = new Color(.15f, 3.5f, .28f, 1f) };
+        }
+        if (!nockMesh)
+        {
+            // Closed luminous collar with a translucent outer glow. No light or collider.
+            const int sides = 12;
+            var vertices = new List<Vector3>();
+            var colors = new List<Color>();
+            var indices = new List<int>();
+            foreach (var (radius, alpha) in new[] { (.00375f, 1f), (.006f, .11f), (.0085f, .035f) })
+            {
+                int start = vertices.Count;
+                for (int i = 0; i < sides; i++)
+                {
+                    float angle = i * (2 * Mathf.PI / sides);
+                    float x = radius * Mathf.Cos(angle),
+                        y = radius * Mathf.Sin(angle);
+                    vertices.Add(new Vector3(x, y, -.011f));
+                    vertices.Add(new Vector3(x, y, .002f));
+                    colors.Add(new Color(1, 1, 1, alpha));
+                    colors.Add(new Color(1, 1, 1, alpha));
+                    int a = start + i * 2,
+                        b = start + ((i + 1) % sides) * 2;
+                    indices.AddRange(new[] { a, b, b + 1, a, b + 1, a + 1 });
+                    if (i > 0 && i < sides - 1)
+                        indices.AddRange(new[] { start, b, a, start + 1, a + 1, b + 1 });
+                }
+            }
+            nockMesh = new Mesh
+            {
+                name = "HT green nock",
+                vertices = vertices.ToArray(),
+                colors = colors.ToArray(),
+                triangles = indices.ToArray(),
+            };
+            nockMesh.RecalculateBounds();
+        }
+        var marker = new GameObject("HT green nock");
+        marker.transform.SetPositionAndRotation(
+            shaft.position,
+            Quaternion.FromToRotation(Vector3.forward, forward)
+        );
+        marker.transform.SetParent(shaft, true);
+        marker.AddComponent<MeshFilter>().sharedMesh = nockMesh;
+        var renderer = marker.AddComponent<MeshRenderer>();
+        renderer.sharedMaterial = green;
+        renderer.shadowCastingMode = UnityEngine.Rendering.ShadowCastingMode.Off;
+        renderer.receiveShadows = false;
+        if (loot)
+            nocks.Add((loot, loot.ItemId, marker));
+    }
+
     static readonly Dictionary<IntPtr, Flight> flying = new();
     static readonly List<Flight> effects = new();
     const float Fade = .22f;
@@ -46,14 +125,7 @@ internal static partial class CompoundBow
             var game = Singleton<GameWorld>.Instance;
             if (!game || !shooter || shot.Parent != null)
                 return;
-            if (!scene || game != world)
-            {
-                if (scene != null)
-                    EndArrows(scene.Pointer);
-                world = game;
-                scene = game.gameObject.AddComponent<ArrowScene>();
-            }
-            scene.enabled = true;
+            EnsureArrowScene(game);
             var key = ArrowKey(template);
             var asset = rig?.ArrowAsset(key) ?? default;
             var f = new Flight
@@ -65,9 +137,10 @@ internal static partial class CompoundBow
                 Source = shot.Weapon.Pointer,
                 Template = template,
                 Length = Length(template),
-                Recover = key is "arrow" or "arrow3" or "arrow4" or "arrow5",
+                Recover = ArrowRegistry.Recoverable(key),
                 Practice =
-                    game.MainPlayer == null || game.MainPlayer.TryCast<HideoutPlayer>() != null,
+                    (!NetworkRequired && game.MainPlayer == null)
+                    || game.MainPlayer?.TryCast<HideoutPlayer>() != null,
                 Mesh = asset.mesh,
                 Surface = asset.material,
                 Direction = shot.StartVelocity.normalized,
@@ -116,6 +189,16 @@ internal static partial class CompoundBow
             f.Dispose();
         effects.Clear();
         flying.Clear();
+        foreach (var n in nocks)
+            if (n.marker)
+                Object.Destroy(n.marker);
+        nocks.Clear();
+        if (green)
+            Object.Destroy(green);
+        if (nockMesh)
+            Object.Destroy(nockMesh);
+        green = null;
+        nockMesh = null;
         if (white)
             Object.Destroy(white);
         white = null;
@@ -144,7 +227,16 @@ internal static partial class CompoundBow
             f.Dispose();
             effects.RemoveAt(i);
         }
-        driver.enabled = effects.Count != 0;
+        for (int i = nocks.Count - 1; i >= 0; i--)
+        {
+            var n = nocks[i];
+            if (n.marker && n.loot && n.loot.gameObject.activeInHierarchy && n.loot.ItemId == n.id)
+                continue;
+            if (n.marker)
+                Object.Destroy(n.marker);
+            nocks.RemoveAt(i);
+        }
+        driver.enabled = effects.Count != 0 || nocks.Count != 0;
     }
 
     sealed class Flight
@@ -175,8 +267,8 @@ internal static partial class CompoundBow
             stationary,
             registered,
             shaftVisible;
-        Vector3 point,
-            localPoint,
+        internal Vector3 point;
+        Vector3 localPoint,
             localAxis;
         Collider hit;
         Transform anchor;
@@ -254,17 +346,22 @@ internal static partial class CompoundBow
                 point = anchor.TransformPoint(localPoint);
                 Direction = anchor.TransformDirection(localAxis).normalized;
                 if (visual)
-                {
                     Pose(visual.transform, true);
-                    if (!Practice && victim != null && victim.HealthController?.IsAlive == false)
+                // Dedicated hosts can own a hit even without a rendered shaft.
+                if (
+                    !Practice
+                    && !registered
+                    && victim != null
+                    && victim.HealthController?.IsAlive == false
+                )
+                {
+                    FollowCorpse();
+                    victim = null;
+                    bool hide = (NetworkRequired && !HostRaid) || (Pickup() && shaftVisible);
+                    if (hide && visual)
                     {
-                        FollowCorpse();
-                        victim = null;
-                        if (Pickup() && shaftVisible)
-                        {
-                            Object.Destroy(visual);
-                            visual = null;
-                        }
+                        Object.Destroy(visual);
+                        visual = null;
                     }
                 }
                 if (loot && loot.gameObject.activeInHierarchy && loot.ItemId == itemId)
@@ -284,7 +381,13 @@ internal static partial class CompoundBow
                 Object.Destroy(visual);
                 visual = null;
             }
-            return !Done || points.Count > 0 || (!stationary && anchor && (visual || loot));
+            return !Done
+                || points.Count > 0
+                || (
+                    !stationary
+                    && anchor
+                    && (visual || loot || (HostRaid && victim != null && !registered))
+                );
         }
 
         void Pose(Transform t, bool raw)
@@ -303,6 +406,8 @@ internal static partial class CompoundBow
             visual.AddComponent<MeshFilter>().sharedMesh = Mesh;
             visual.AddComponent<MeshRenderer>().sharedMaterial = Surface;
             Pose(visual.transform, true);
+            if (!registered)
+                LightNock(visual.transform, Direction);
         }
 
         void Embed()
@@ -321,6 +426,16 @@ internal static partial class CompoundBow
                 victim = player;
             if (victim != null && victim.HealthController?.IsAlive == false)
                 FollowCorpse();
+            if (
+                !Practice
+                && NetworkRequired
+                && !HostRaid
+                && (victim == null || victim.HealthController?.IsAlive == false)
+            )
+            {
+                anchor = null;
+                return;
+            }
             if (
                 !Practice
                 && (victim == null || victim.HealthController?.IsAlive == false)
@@ -353,12 +468,14 @@ internal static partial class CompoundBow
             }
         }
 
-        bool Pickup()
+        internal bool Pickup(string sharedId = null)
         {
             GameObject go = null;
             try
             {
-                itemId = MongoID.Generate().ToString();
+                if (NetworkRequired && sharedId == null && !HostRaid)
+                    return false;
+                itemId = sharedId ?? MongoID.Generate().ToString();
                 var arrow = Singleton<ItemFactory>
                     .Instance.CreateItem(itemId, Template, null)
                     .Cast<Ammo>();
@@ -399,6 +516,17 @@ internal static partial class CompoundBow
                     return false;
                 }
                 registered = true;
+                if (HostRaid && sharedId == null)
+                {
+                    try
+                    {
+                        ShareArrow?.Invoke(itemId, Template, point, Direction);
+                    }
+                    catch (Exception ex)
+                    {
+                        log.LogError("Arrow broadcast failed: " + ex);
+                    }
+                }
                 go.SetActive(true);
                 bool visible = false;
                 foreach (var mf in go.GetComponentsInChildren<MeshFilter>(true))
@@ -430,6 +558,13 @@ internal static partial class CompoundBow
                         new Vector3(Mathf.Abs(span.x), Mathf.Abs(span.y), Mathf.Abs(span.z))
                         + Vector3.one * .045f;
                 }
+                // Transfer the marker when a living target becomes loot, even if the
+                // fallback shaft remains visible on the corpse.
+                var prior = visual ? visual.transform.Find("HT green nock") : null;
+                if (prior)
+                    Object.Destroy(prior.gameObject);
+                if (ArrowRegistry.Recoverable(ArrowKey(Template)))
+                    LightNock(loot.transform, Direction, loot);
                 return true;
             }
             catch (Exception e)

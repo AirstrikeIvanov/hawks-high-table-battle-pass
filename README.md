@@ -1,6 +1,6 @@
 # Hawks's Battlepass : The High Table
 
-A second, four-page battle pass for SPT 5.0.0. Collect Continental coins in raids and exchange them for progress. Coins can spawn alongside valuables and on bosses and guards. The default chances are 75% per boss and 15% per guard.
+A second, six-page battle pass for SPT 5.0.1. Collect Continental coins in raids and exchange them for progress. Coins can spawn alongside valuables and on bosses and guards. The default chances are 75% per boss and 15% per guard.
 
 ## Rewards
 
@@ -12,11 +12,15 @@ Claiming a weapon card unlocks the corresponding weapon and compatible High Tabl
 | 2 | HK Mark 23, Kimber LAPD, Standard Manufacturing DP-12 in black and FDE |
 | 3 | TTI Pit Viper, compound bow, TTI Sand Viper |
 | 4 | Italian stiletto, Thompson/Center Contender, QBZ-95 |
+| 5 | Luger P08, pencil, HK P30L, HK 437 |
+| 6 | AMB-17, CMMG Banshee 5.7, Detonics 1911, Wildey, RM277 |
+
+Claiming the stiletto or pencil unlocks its offer and delivers one by mail.
 
 ## Compound bow
 
-Hold fire to draw and release to shoot. Use the shoulder swap control to cancel a draw. The configuration menu includes arrow velocity, damage and gravity. The default full-draw speed is 110 m/s before attachment bonuses.
+Hold fire to draw and release to shoot. Use the shoulder swap control to cancel a draw. The configuration menu includes arrow velocity, damage and gravity. The default full-draw speed is 110 m/s before attachment bonuses. Recoverable arrows have green nocks that light up on impact. You can disable automatic reloading in the configuration menu.
 
 ## Project layout
 
-The client project contains the BepInEx plugin and its embedded resources. The server project contains the item definitions, trader rules and pass data. Both target .NET 10. Set the MSBuild property `SPTRoot` to the SPT 5.0.0 game directory when building the server. Use the matching release for external Unity bundles and UI assets. These are separate from the two compiled assemblies.
+The client project contains the BepInEx plugin and its embedded resources. The server project contains the item definitions, trader rules and pass data. Both target .NET 10. Set the MSBuild property `SPTRoot` to the SPT 5.0.1 game directory when building the server. Use the matching release for external Unity bundles and UI assets. The optional Fika project uses the FikaCore build property to locate Fika.Core.dll. Its assembly ships as Hawks.HighTableBattlePass.Fika.bytes and loads only with Fika.

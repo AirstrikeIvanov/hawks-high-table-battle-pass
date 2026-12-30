@@ -133,7 +133,12 @@ public sealed partial class JohnWick
                 key,
                 tube,
                 $"QBZ-95 {title} barrel",
-                $"95 {title} barrel",
+                key switch
+                {
+                    "short" => "95 Bbl-S",
+                    "long" => "95 Bbl-L",
+                    _ => "95 Bbl",
+                },
                 $"A {title} profile 5.8x42 barrel.",
                 cost,
                 mass,
@@ -170,7 +175,7 @@ public sealed partial class JohnWick
             "rail",
             "5b7be4895acfc400170e2dd5",
             "QBZ-95 lower accessory rail",
-            "95 lower rail",
+            "95 Low Rail",
             "A detachable lower rail for mounting a foregrip.",
             4800,
             .08,
@@ -293,8 +298,8 @@ public sealed partial class JohnWick
             .ToList();
         gun.CanSellOnRagfair = false;
         gun.BFirerate = 650;
-        gun.RecoilForceUp = 75;
-        gun.RecoilForceBack = 215;
+        gun.RecoilForceUp = 70;
+        gun.RecoilForceBack = 215 * (70.0 / 75.0);
         gun.RecoilCamera = reference.RecoilCamera;
         gun.RecoilReturnSpeedHandRotation = reference.RecoilReturnSpeedHandRotation;
         gun.RecoilDampingHandRotation = reference.RecoilDampingHandRotation;

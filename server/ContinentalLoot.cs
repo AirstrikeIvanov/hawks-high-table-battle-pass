@@ -1,36 +1,18 @@
-using HarmonyLib;
 using SPTarkov.DI.Annotations;
 using SPTarkov.Server.Core.DI;
-using SPTarkov.Server.Core.Generators.Loot;
 using SPTarkov.Server.Core.Models.Common;
 using SPTarkov.Server.Core.Models.Eft.Common;
 using SPTarkov.Server.Core.Models.Eft.Common.Tables;
-using SPTarkov.Server.Core.Models.Enums;
-using SPTarkov.Server.Core.Models.Spt.Bots;
 using SPTarkov.Server.Core.Models.Spt.Config;
 using SPTarkov.Server.Core.Models.Spt.Mod;
 using SPTarkov.Server.Core.Models.Spt.Tables;
-using SPTarkov.Server.Core.Services.Bot;
 
 namespace Hawks.HighTableBattlePass;
 
 [Injectable(TypePriority = OnLoadOrder.TraderRegistration + 2)]
-public sealed class ContinentalLoot(
-    BotConfig bots,
-    BotInventoryContainerService containers,
-    LocationTable locations,
-    TemplateTable templates
-) : IOnLoad
+public sealed class ContinentalLoot(LocationTable locations, TemplateTable templates) : IOnLoad
 {
     static readonly MongoId Bitcoin = "59faff1d86f7746c51718c9c";
-    static ContinentalLoot active = null!;
-    readonly BotInventoryContainerService inventoryService = containers;
-    static readonly EquipmentSlots[] Slots =
-    [
-        EquipmentSlots.Pockets,
-        EquipmentSlots.TacticalVest,
-        EquipmentSlots.Backpack,
-    ];
 
     public Task OnLoadAsync(CancellationToken token)
     {
@@ -40,7 +22,6 @@ public sealed class ContinentalLoot(
         var props = templates.Items[SidePass.Coin].Properties!;
         props.StackMinRandom = 1;
         props.StackMaxRandom = 1;
-        active = this;
         foreach (
             var location in locations
                 .GetDictionary()
@@ -50,10 +31,6 @@ public sealed class ContinentalLoot(
             location.LooseLoot?.AddTransformer(AddLoose);
             location.StaticLoot?.AddTransformer(AddStatic);
         }
-        var h = new Harmony("team.aminus.high-table-battle-pass.continental-loot");
-        var target = AccessTools.DeclaredMethod(typeof(BotLootGenerator), "GenerateLoot");
-        if (Harmony.GetPatchInfo(target)?.Owners.Contains(h.Id) != true)
-            h.Patch(target, postfix: new HarmonyMethod(typeof(ContinentalLoot), nameof(Bot)));
         return Task.CompletedTask;
     }
 
@@ -108,15 +85,6 @@ public sealed class ContinentalLoot(
         return loot;
     }
 
-    static Item Coin() =>
-        new()
-        {
-            Id = new MongoId(),
-            Template = SidePass.Coin,
-            Upd = new() { StackObjectsCount = 1, SpawnedInSession = true },
-        };
-
-    // Local server and F12 share the same config. Only read it for eligible bots.
     internal static readonly string SettingsPath = System.IO.Path.GetFullPath(
         System.IO.Path.Combine(
             System.IO.Path.GetDirectoryName(typeof(ContinentalLoot).Assembly.Location)!,
@@ -153,42 +121,106 @@ public sealed class ContinentalLoot(
         catch (UnauthorizedAccessException) { }
         return (boss, guard);
     }
+}
 
-    internal int Chance(string role) =>
-        bots.Bosses.Contains(role, StringComparer.OrdinalIgnoreCase) ? Rates(SettingsPath).Boss
-        : role.StartsWith("follower", StringComparison.OrdinalIgnoreCase)
-            ? Rates(SettingsPath).Guard
-        : 0;
+// Use the native guaranteed roll before ordinary loot consumes the available cells.
+[Injectable(TypePriority = OnLoadOrder.PostLoad + 1)]
+public sealed class ContinentalBotLoot(BotTable table, BotConfig bots, TemplateTable templates)
+    : IOnLoad,
+        IOnUpdate
+{
+    // SPT may resolve load and update interfaces as distinct instances.
+    private static ContinentalBotLoot? loaded;
+    private readonly Dictionary<string, bool> roles = new(StringComparer.OrdinalIgnoreCase);
+    private DateTime lastWrite;
+    private (int Boss, int Guard)? applied;
 
-    static void Bot(
-        MongoId botId,
-        BotGenerationDetails botGenerationDetails,
-        BotBaseInventory botInventory
-    )
+    public Task OnLoadAsync(CancellationToken token)
     {
-        var role = botGenerationDetails.RoleLowercase;
-        if (string.IsNullOrEmpty(role) || botGenerationDetails.IsPmc)
-            return;
-        int chance = active.Chance(role);
-        if (
-            botInventory.Items == null
-            || chance == 0
-            || Random.Shared.Next(100) >= chance
-            || botInventory.Items.Any(i => i.Template == SidePass.Coin)
-        )
-            return;
-        var coin = Coin();
-        foreach (var slot in Slots)
-            if (
-                active.inventoryService.TryAddItemToBotContainer(
-                    botId,
-                    slot,
-                    [coin],
-                    botInventory,
-                    1,
-                    1
-                ) == ItemAddedResult.SUCCESS
-            )
-                return;
+        if (!templates.Items.ContainsKey(SidePass.Coin))
+            return Task.CompletedTask;
+        var stacks = new Dictionary<string, Dictionary<string, Dictionary<string, double>>>(
+            bots.CurrencyStackSize,
+            bots.CurrencyStackSize.Comparer
+        );
+        var defaults = stacks.TryGetValue("default", out var previous)
+            ? new Dictionary<string, Dictionary<string, double>>(previous, previous.Comparer)
+            : new Dictionary<string, Dictionary<string, double>>();
+        defaults[SidePass.Coin] = new() { ["1"] = 1 };
+        stacks["default"] = defaults;
+        bots.CurrencyStackSize = stacks;
+
+        foreach (var (name, bot) in table.Types)
+        {
+            if (bot == null)
+                continue;
+            var role = name.ToLowerInvariant();
+            bool boss =
+                bots.Bosses.Contains(role, StringComparer.OrdinalIgnoreCase)
+                || role.StartsWith("boss", StringComparison.Ordinal);
+            if (!boss && !role.StartsWith("follower", StringComparison.Ordinal))
+                continue;
+            Register(role, boss, bot.BotInventory.Items, bot.BotGeneration);
+            if (bot.DifficultyVariants == null)
+                continue;
+            foreach (var (level, variant) in bot.DifficultyVariants)
+                Register(
+                    $"{role}/{level}",
+                    boss,
+                    variant.BotInventory.Items,
+                    variant.BotGeneration
+                );
+        }
+        Refresh();
+        loaded = this;
+        return Task.CompletedTask;
+    }
+
+    private void Register(string key, bool boss, ItemPools pools, Generation generation)
+    {
+        // Roll before consumables fill the pockets. Keep the regular pool as a fallback
+        // for generators that replace the special pool with a tier whitelist.
+        pools.SpecialLoot.TryAdd(SidePass.Coin, 1);
+        var whitelist = generation.Items?.Currency?.Whitelist;
+        if (whitelist is { Count: > 0 })
+            whitelist.TryAdd(SidePass.Coin, 1);
+        else
+            pools.Pockets.TryAdd(SidePass.Coin, 1);
+        roles[key] = boss;
+    }
+
+    private void Refresh()
+    {
+        var stamp = File.GetLastWriteTimeUtc(ContinentalLoot.SettingsPath);
+        var rates = ContinentalLoot.Rates(ContinentalLoot.SettingsPath);
+        if (rates != applied)
+        {
+            var next = new Dictionary<string, Dictionary<MongoId, double>>(
+                bots.GuaranteedLoot,
+                bots.GuaranteedLoot.Comparer
+            );
+            foreach (var (key, boss) in roles)
+            {
+                var row = next.TryGetValue(key, out var prior)
+                    ? new Dictionary<MongoId, double>(prior, prior.Comparer)
+                    : new Dictionary<MongoId, double>();
+                // Keep zero entries so the generator removes the coin from random rolls too.
+                row[SidePass.Coin] = boss ? rates.Boss : rates.Guard;
+                next[key] = row;
+            }
+            bots.GuaranteedLoot = next;
+            applied = rates;
+        }
+        lastWrite = stamp;
+    }
+
+    public Task<bool> OnUpdateAsync(long secondsSinceLastRun, CancellationToken cancellationToken)
+    {
+        var owner = loaded;
+        if (owner == null || owner.roles.Count == 0)
+            return Task.FromResult(false);
+        if (File.GetLastWriteTimeUtc(ContinentalLoot.SettingsPath) != owner.lastWrite)
+            owner.Refresh();
+        return Task.FromResult(true);
     }
 }

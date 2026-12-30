@@ -19,6 +19,15 @@ internal sealed class StilettoInspect : ModulePatch
             Type.EmptyTypes
         );
 
+    internal static void Remote(KnifeController controller, bool alternate)
+    {
+        if (!controller || controller.Item?.TemplateId != Stiletto)
+            return;
+        var hands = controller.FirearmsAnimator;
+        if (hands != null && hands.HasParameter(Alternate))
+            hands.Animator?.SetBool(Alternate, alternate);
+    }
+
     [PatchPrefix]
     static void Prefix(KnifeController __instance)
     {
@@ -28,6 +37,11 @@ internal sealed class StilettoInspect : ModulePatch
         if (hands == null || !hands.HasParameter(Alternate))
             return;
         // The source selector has two valid options with weights 2 and 1.
-        hands.Animator?.SetBool(Alternate, System.Random.Shared.Next(3) == 0);
+        if (CompoundBow.IsReplica(__instance._player))
+            return;
+        bool alt = System.Random.Shared.Next(3) == 0;
+        hands.Animator?.SetBool(Alternate, alt);
+        if (__instance._player.IsYourPlayer)
+            CompoundBow.SendAction(__instance._player, alt ? "StilettoAlt" : "Stiletto", 0);
     }
 }

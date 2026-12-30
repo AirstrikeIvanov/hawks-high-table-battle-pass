@@ -33,6 +33,8 @@ internal static partial class CompoundBow
                 || s.stowing
             )
                 return;
+            if (IsReplica(s.Controller._player))
+                return;
             s.Cancel();
             s.swapAt = Time.time;
             s.swap = __instance;
@@ -107,12 +109,103 @@ internal static partial class CompoundBow
         internal int stage;
         IntPtr shotOperation;
         float shotEnd;
+        const string RxMagazine = "53e1102880c1ff94caf4d74e";
+        FC.InsertMagOperation inserting;
+        float insertAt;
+        int insertStage;
+
+        // An in-place reload may chain PullOutMag -> InsertMag without a swap Start.
+        // Follow the actual operation even while the visual rig is being rebuilt.
+        bool AdvanceInsertion()
+        {
+            if (!Controller._player.IsYourPlayer)
+                return false;
+            var current = Controller.CurrentOperation;
+            var op = current?.TryCast<FC.InsertMagOperation>();
+            if (inserting != null && current?.Pointer != inserting.Pointer)
+            {
+                log.LogInfo(
+                    $"RX8 insertion ended: next={current?.GetIl2CppType()?.Name}, loaded={Loaded}"
+                );
+                inserting = null;
+                nextCheck = 0;
+                if (!stowing && Action == "RX8Insert")
+                    Play("Idle");
+            }
+            if (op == null)
+                return false;
+            if (inserting == null)
+            {
+                if (op._insertMagResult?.Magazine?.TemplateId != RxMagazine)
+                    return false;
+                Cancel();
+                afterRelax = null;
+                shotEnd = nextRxDraw = 0;
+                swap = null;
+                inserting = op;
+                insertAt = Time.time;
+                insertStage = 0;
+                if (!stowing)
+                    Play("RX8Insert");
+            }
+            bool Active() => Controller.CurrentOperation?.Pointer == op.Pointer;
+            float time = 1.9333333f + Time.time - insertAt;
+            if (Active() && insertStage == 0)
+            {
+                insertStage = 1;
+                if (!op._magAppeared)
+                    op.OnMagAppeared();
+            }
+            if (Active() && insertStage == 1 && time >= 2.2666392f)
+            {
+                insertStage = 2;
+                if (!op._magInserted)
+                    op.OnMagInsertedToWeapon();
+                if (!stowing)
+                    PlayCue("MagIn");
+            }
+            if (Active() && insertStage < 3 && (stowing || time >= 3.0464823f))
+            {
+                insertStage = 3;
+                op.FastForward();
+            }
+            if (Active() && insertStage == 3 && time >= 116f / 30f && op._magInserted)
+            {
+                insertStage = 4;
+                op.SwitchToIdlingState();
+            }
+            // A removal can have detached the visual carrier on this same rig.
+            var fitted = Controller.Weapon.GetCurrentMagazine();
+            if (
+                !stowing
+                && fitted?.TemplateId == RxMagazine
+                && (Rig == null || magazine != fitted.Pointer)
+            )
+            {
+                if (Rig != null)
+                {
+                    Rig.Dispose();
+                    Rig = null;
+                    Attempts = 0;
+                }
+                Bind();
+            }
+            if (!stowing && Rig != null && time < 116f / 30f)
+            {
+                Rig.Aiming = false;
+                Rig.Pose(Rig.Find("FullBowOn"), 0, false, "RX8Swap", time);
+            }
+            return !stowing;
+        }
+
         FC.PullOutMagOperation removing;
         float removeAt;
         bool removeCue;
 
         bool AdvanceRemoval()
         {
+            if (IsReplica(Controller._player))
+                return false;
             if (removing == null && magazine == IntPtr.Zero && Rig != null)
                 return false;
             var op = Controller.CurrentOperation?.TryCast<FC.PullOutMagOperation>();
@@ -155,8 +248,13 @@ internal static partial class CompoundBow
                 }
             }
             // Complete the real inventory operation, never manufacture a replacement item.
+            if (Active() && removing._isMagPulledOut && !removing._isMagPutToRig)
+                removing.OnMagPuttedToRig();
             if (Active())
                 removing.FastForward();
+            log.LogInfo(
+                $"RX8 removal ended: next={Controller.CurrentOperation?.GetIl2CppType()?.Name}"
+            );
             removing = null;
             if (!stowing && Rig != null && Controller.Weapon.GetCurrentMagazine() == null)
             {
@@ -166,12 +264,12 @@ internal static partial class CompoundBow
             }
             else
                 nextCheck = 0;
-            if (!stowing)
+            if (!stowing && Action == "RX8Remove")
                 Play("Idle");
             return false;
         }
 
-        bool Swapping => swap != null || removing != null;
+        bool Swapping => swap != null || removing != null || inserting != null;
 
         bool AdvanceSwap()
         {
@@ -219,7 +317,12 @@ internal static partial class CompoundBow
                 stage++;
                 swap.FastForward();
             }
-            if (Rig == null || time >= 116f / 30f)
+            if (time >= 116f / 30f && Active() && stage == 4)
+            {
+                stage = 5;
+                swap.OnIdleStartEvent();
+            }
+            if (time >= 116f / 30f)
             {
                 var next = Controller.Weapon.GetCurrentMagazine();
                 if (magazine != IntPtr.Zero && next?.TemplateId == "53e1102880c1ff94caf4d74e")
@@ -228,6 +331,8 @@ internal static partial class CompoundBow
                 Play("Idle");
                 return false;
             }
+            if (Rig == null)
+                return true;
             Rig.Aiming = false;
             Rig.Pose(Rig.Find("FullBowOn"), 0, false, "RX8Swap", time);
             return true;

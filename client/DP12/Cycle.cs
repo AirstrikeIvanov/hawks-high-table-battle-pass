@@ -107,7 +107,13 @@ namespace Hawks.DP12
             }
         }
 
-        static Ammo Feed(Weapon w, Player p, int index)
+        internal static StackSlot DeferredFeed
+        {
+            get => Draw.Deferred;
+            set => Draw.Deferred = value;
+        }
+
+        internal static Ammo Feed(Weapon w, Player p, int index)
         {
             var mag = w.GetCurrentMagazine();
             var slot = w.Chambers[index];
