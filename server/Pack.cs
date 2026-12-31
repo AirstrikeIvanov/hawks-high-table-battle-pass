@@ -906,11 +906,17 @@ public sealed partial class JohnWick(
                                         ],
                                         _ when !competition =>
                                         [
+                                            // Slots without a Shared entry keep the donor filter instead of throwing.
                                             .. f.Filter!.Concat(ColtFilter(s.Name!))
-                                                .Concat(Shared[s.Name!])
+                                                .Concat(Shared.GetValueOrDefault(s.Name!) ?? [])
                                                 .Distinct(),
                                         ],
-                                        _ => [Id(family + s.Name![4..])],
+                                        "mod_barrel" or "mod_pistol_grip" or "mod_sight_front" =>
+                                        [
+                                            Id(family + s.Name![4..]),
+                                        ],
+                                        // Slots from other mods keep their own filter.
+                                        _ => [.. f.Filter ?? []],
                                     },
                                 }
                             )

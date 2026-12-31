@@ -68,7 +68,20 @@ public sealed partial class JohnWick
                                 .Properties.Filters!.Select(f =>
                                     f with
                                     {
-                                        Filter = [Id("mk23_" + s.Name![4..])],
+                                        // Only rewrite our own slots; slots from other mods keep their filter.
+                                        Filter = s.Name
+                                            is "mod_barrel"
+                                                or "mod_reciever"
+                                                or "mod_sight_rear"
+                                                or "mod_sight_front"
+                                                or "mod_magazine"
+                                                or "mod_trigger"
+                                                or "mod_hammer"
+                                                or "mod_catch"
+                                                or "mod_muzzle"
+                                                or "mod_mount_000"
+                                            ? [Id("mk23_" + s.Name![4..])]
+                                            : [.. f.Filter ?? []],
                                     }
                                 )
                                 .ToList(),
